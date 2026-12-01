@@ -1,0 +1,58 @@
+{
+  "schema": "qk_multilanguage_benchmark_v2_paired",
+  "projects": {
+    "ai-memory": "0a05a18803320baf68ebf48b198fd0683ae79fdf",
+    "traccar": "419e0f93785f4ec12e4935c0c61a963eda9a22bc",
+    "werkzeug": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f"
+  },
+  "cases": {
+    "bit-full-width.json": "8262671b733bf833d528f973fa4c13fbd3f23a43de5b87ce29b4876f1616428e",
+    "date-surrounding-space.json": "691961dc8100173ffb5d1ababc4eb1ac48be4d10dedfa163db7235fae2c288c0",
+    "endpoint-port-range.json": "a6072836598dfd0d50f98a31ec1583c91b1f5ad9f4f586cc3095f9239998eb79",
+    "hex-null.json": "6bd2c74225d2f42184f710a2ff7f3678b3e7ff1073134d2fb1f403b441e581bc",
+    "immutable-values.json": "ab5cdcf3aca121fa1400b0e9293a3155a2fb41bc120168b941591f1a43642d82",
+    "language-padding.json": "a1f0db982042569da5105ae07ccb419b9881bb354ea6bce8d805b43c614309e2",
+    "latency-saturating-total.json": "2b130e21160e3b93013024fa0f3de1bf1761edcacaa7c8ee4715fbca86496de8",
+    "marker-blank-delimiter.json": "12b0ee17f41151f76d34845ec556cb8a755822f72526a49028bf45f990eb72ad",
+    "minutes-overflow.json": "762975248c3c93d4d363bd81aec06ec5d3ab0435f69e2ae5fe4623e3716f229b",
+    "reclaim-invalid-size.json": "f5c7f64b9a247eb05ae2529d5806c7eaceb83bacd9b8df94df729e32c4bda071",
+    "stream-descriptor.json": "cd9771573906a4dd8732a73dc11989f487a0d18eb44274e59b6d1b3d3eb0d921",
+    "truncate-small-budget.json": "15d30f118ab17ea2d1e9b046bf2da842caedc871733fa0800cc6dc4c3f981a8f"
+  },
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "repair_cap": 1,
+  "bootstrap_call_cap_per_project": 8,
+  "controls_sha256": "cd9b4fe92d032b5712136c720f6a641544f231f5a69c16d224c90f9e90382aab",
+  "engine_commit": "d6227034f38d1788657aef34b4fd6d7461fbeaf4",
+  "external_ai_memory": false,
+  "tiers": [
+    "surgical",
+    "open_symptom"
+  ],
+  "artifacts": {
+    "open_symptoms.json": "fb200b15c3a0999dd7d9ce1949f265dadb8203003283f70dfece2e30660fb975",
+    "expansion/prior.lock.json": "51081993bd031bb8246f58c6d141767d10c572a08221efb1bef355dae3b4182d",
+    "bench.py": "f6387ac5b09e342a093cf6e09898f31b897ef24dfdf3ce8d6927d188c5ea195b",
+    "expansion_support.py": "10fd6440713c460fa38f742eb9152937a9bd3f016e50a1df01936b934471e35e",
+    "runner.py": "a8ab902278d79639662f12ed106f6cb21f37e7329f016b6c9835c514aed21892",
+    "worker.py": "e9bac2746ccb97033f2023298bdf3aace90eb40d41d10917705597c99892ac19",
+    "agent_transport.py": "7acaa73d99984f9d81156033f45a9cde7c3e9de4e28558c0a11f03c7cf76f66e",
+    "expansion/probe.py": "5c33c79de31f1362ba20d6ece415a7e15bd19df1a11c3dbdc0a22286f1db026d",
+    "expansion/werk_controls.py": "b994ea3ecabf235cbffaf6cbfe8ef990fa5098d8cdc1cc0ce04321810ec888f5",
+    "diagnostics-v1.1-fatia2/simulate.py": "9961648059336102d082735a887536c8146566b6c9ba5c0fc34b9185a5df7d14",
+    "bootstrap/werkzeug/manifest.json": "900d0b14b7f75af5ed4c9717096bbe9c950f017fe44579765376ff57c5591f0b",
+    "bootstrap/werkzeug/knowledge.json": "107aff132668f0414a7904b23fccc4ecb7c1a2e192256e0866432a184afe0436",
+    "expansion/controls-endpoint-port-range.json": "c135e8062b21433e6e6c53dad0147efb9f1a7918f1352d1eb4475068a7cecfab",
+    "expansion/controls-immutable-values.json": "895c893558e4c9a8e307388c342cd9e0d6958305b6fd69db72de5331e16fbd49",
+    "expansion/controls-language-padding.json": "7c303bcec934400af0f4370e0a6268e44367e43b0ba68b768f1753c059b35948",
+    "expansion/controls-stream-descriptor.json": "84c2223b979307143fc6a466e5aacff7b700a35617c71f98848fa7f8e4d5bb06",
+    "expansion/probe-ai-memory.json": "316c4703e62312f91c3f703fa45a1c76ff790f0c8ce02c305e67abcd7d185c03",
+    "expansion/probe-traccar.json": "ff1f9828dae182d774a4c1d3224387516ce17015dd06d472e0a531622d3d8a7f",
+    "expansion/probe-werkzeug.json": "33f8fd804d46d2a45d78c009d4e1f0236c891f21e253534a3bbd44c7498f038a",
+    "bootstrap/ai-memory/manifest.json": "c4b5c008c412a3fb0a6e301911efe57690eba8aaa62ed9129221192c8800a3c3",
+    "bootstrap/ai-memory/knowledge.json": "e854bc31bba16a9c2636c9f1da05aa75e18c038d30b8e2b3610e985503cbcca6",
+    "bootstrap/traccar/manifest.json": "bde407bcc16ee82339db5176fb5ef64da4b6385843b9cc889fd86b58f63fab4b",
+    "bootstrap/traccar/knowledge.json": "6ef04b98a168df51c8571dbfb9c3002988722b9860c6fceecc8c8f86a91a74f4"
+  }
+}

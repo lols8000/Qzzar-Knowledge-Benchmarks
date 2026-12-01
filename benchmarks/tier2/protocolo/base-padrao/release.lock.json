@@ -1,0 +1,24 @@
+{
+  "release": "base-padrao-v1.2",
+  "files": {
+    "AGENTS.md": "d90da535f45aafdc2793d38a67c97e9e94f17dfa7cc227140bc8ce3777a103d6",
+    "README.md": "9883e45141b02a9524723a09da383b37d921cc3652fddd57e236d39d9173d455",
+    "VALIDATION.json": "ee9e5170ba78c61f205b5109d13108aad82348c8710cb2c182eb9bbf48374557",
+    "bench.py": "0a51f522963a5377432e851af75639fe8a465c4d4f4d290a21a50e1849649b7a",
+    "calibrate.py": "f81fc1ba1f68673fe361cd14b66dbaa6e87439f7e4c2ca2a752ba4d9014b8111",
+    "checks.py": "13695dfa25a223150972ecfe5901de201a924a69987408a0e6d69c040ce69a87",
+    "configs/c435-vs-c436.json": "6fad74a56c562ba9105c5b0fadaff90cef21ab5b32bf28d7d920edf02f8d541d",
+    "lib.py": "c338d209d3199b0d825e9c40d9805b106df5f6ae9d155e00c9b148a1b64fecda",
+    "metrics.py": "0fd31bc7b38b53fa5a8598ac76cc4e226be6933189912d63e265139d9ee330cd",
+    "report.py": "50fe71fbd70e8f43c47c52587a8e2d247e3efd6e969318dbd2a0d9c074427989",
+    "suite.lock.json": "946ce4cce741ace4cb620de0b4f45caaf8aa4e5f80ffb5e26f589e03f638517d",
+    "support/benchmark_resume.py": "ba4e5e8b89e9d28a31ee5fb3f676e073b392d055c9eb32e5803dd887ec4fae25",
+    "support/codex_no_connectors.py": "a9fc5349c24260e05817c2b42083de85725bd9be7714e437a358c47720865ec6",
+    "support/grading.py": "53b7284972e8527dcb51febd57445777a6ea399cbdb27b59e2804bb6b8a83163",
+    "support/host_benchmark_metrics.py": "a778451e0f774e93b1fdf4bb7687f8c7d39b64e40a44f02d93fdfb98d09fb41b",
+    "support/run_fullflow.py": "708f6d9c52a8c84347e80df87ae532cab7209b9e91e8508390075ae0bef0dd53",
+    "support/sandbox.py": "975ca5848b1faf0805ef6184c0f23d6e3945ae96765f8ae66e2657c8d66fd3e6",
+    "tests/test_base.py": "04c3648f59bb2a4b96a0ae3662a8d59b9158f46ddad51cbb6d8fc74b5a8b7c33",
+    "tests/test_memory_isolation.py": "2d8509b39313f60659162b5e98335b511ff10ddbd2af1ccf0a1a0db7d2bb7f23"
+  }
+}

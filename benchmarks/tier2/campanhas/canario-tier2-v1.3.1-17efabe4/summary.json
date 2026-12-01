@@ -1,0 +1,115 @@
+{
+  "projects": {
+    "ai-memory": {
+      "restored": {
+        "restored": 55,
+        "skipped": 1,
+        "skip_reasons": {
+          "RELATIONS_CHANGED": 1
+        },
+        "reanalysis": {
+          "state": "PENDING",
+          "paths": [
+            "crates/ai-memory-core/locales/en/cli.ftl"
+          ],
+          "affected": {
+            "crates/ai-memory-core/locales/en/cli.ftl": [
+              "RELATIONS_CHANGED"
+            ]
+          },
+          "model_calls": 0
+        },
+        "can_implement": false
+      },
+      "indexed_files": 1323,
+      "database": "/workspace/reports/v2-offline-e3d9ce30/ai-memory.sqlite3",
+      "revision": "0a05a18803320baf68ebf48b198fd0683ae79fdf",
+      "sha256": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+      "bytes": 266358784,
+      "project_setup_s": 88.23072939400117,
+      "verified_copy_s": 0.9191260120005609,
+      "regenerated": false
+    },
+    "werkzeug": {
+      "restored": {
+        "restored": 76,
+        "skipped": 0,
+        "skip_reasons": {},
+        "reanalysis": {
+          "state": "NOT_NEEDED",
+          "paths": [],
+          "affected": {},
+          "model_calls": 0
+        },
+        "can_implement": false
+      },
+      "indexed_files": 256,
+      "database": "/workspace/reports/v2-offline-e3d9ce30/werkzeug.sqlite3",
+      "revision": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "sha256": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+      "bytes": 8044544,
+      "project_setup_s": 3.5247103680012515,
+      "regenerated": false
+    },
+    "traccar": {
+      "restored": {
+        "restored": 109,
+        "skipped": 0,
+        "skip_reasons": {},
+        "reanalysis": {
+          "state": "NOT_NEEDED",
+          "paths": [],
+          "affected": {},
+          "model_calls": 0
+        },
+        "can_implement": false
+      },
+      "indexed_files": 1560,
+      "database": "/workspace/reports/v2-offline-e24c471b/traccar.sqlite3",
+      "revision": "419e0f93785f4ec12e4935c0c61a963eda9a22bc",
+      "sha256": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6",
+      "bytes": 148021248,
+      "project_setup_s": 28.2253259709978,
+      "regenerated": true,
+      "project_setup_timing_status": "MEASURED_IN_DISPOSABLE_REPLAY_ORIGINAL_PRESERVED"
+    }
+  },
+  "groups": [
+    {
+      "tier": "open_symptom",
+      "arm": "pure",
+      "cells": 4,
+      "first_pass": 2,
+      "pass": 2,
+      "input_tokens": 734834,
+      "cached_input_tokens": 672640,
+      "non_cached_input_tokens": 62194,
+      "output_tokens": 3595,
+      "total_tokens": 738429,
+      "equivalent_cost": 244734.0,
+      "project_setup_s": 119.98076573300023,
+      "cell_setup_s": 12.13543158000175,
+      "inference_and_orchestration_s": 104.81676248299482,
+      "host_runner_s": 22.855550839001808,
+      "external_evaluation_s": 2.1947798550027073
+    },
+    {
+      "tier": "open_symptom",
+      "arm": "qk",
+      "cells": 4,
+      "first_pass": 2,
+      "pass": 3,
+      "input_tokens": 423285,
+      "cached_input_tokens": 332288,
+      "non_cached_input_tokens": 90997,
+      "output_tokens": 2690,
+      "total_tokens": 425975,
+      "equivalent_cost": 184829.0,
+      "project_setup_s": 119.98076573300023,
+      "cell_setup_s": 51.30764084200564,
+      "inference_and_orchestration_s": 193.82051154700093,
+      "host_runner_s": 43.54799410900159,
+      "external_evaluation_s": 3.3211562620017503
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "campanha-tier2-v1.2.1-6858d163": {
+    "ai-memory": {
+      "database": {
+        "sha256": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+        "bytes": 266358784
+      }
+    },
+    "werkzeug": {
+      "database": {
+        "sha256": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+        "bytes": 8044544
+      }
+    },
+    "traccar": {
+      "database": {
+        "sha256": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6",
+        "bytes": 148021248
+      }
+    }
+  },
+  "campanha-tier2-v1.3.1-17efabe4": {
+    "ai-memory": {
+      "database": {
+        "sha256": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+        "bytes": 266358784
+      },
+      "fabric_snap": {
+        "sha256": "588b7670f04f1b717a7e47cbba087efeb9a6f79b4d49e340aed4cd7f8319bb3f",
+        "bytes": 231670731
+      }
+    },
+    "werkzeug": {
+      "database": {
+        "sha256": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+        "bytes": 8044544
+      },
+      "fabric_snap": {
+        "sha256": "d424ccaadad4f0c567bfca389a8f8d5e2a1ac99f4c4ee68bbcfe21e80b532c4d",
+        "bytes": 6875058
+      }
+    },
+    "traccar": {
+      "database": {
+        "sha256": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6",
+        "bytes": 148021248
+      },
+      "fabric_snap": {
+        "sha256": "52861246b1a9894db45b866d19eac260424431d3690f2338de7c1f927b355cd8",
+        "bytes": 119497297
+      }
+    }
+  },
+  "campanha-tier2-v1.3.2-53847b98": {
+    "ai-memory": {
+      "database": {
+        "sha256": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+        "bytes": 266358784
+      },
+      "fabric_snap": {
+        "sha256": "588b7670f04f1b717a7e47cbba087efeb9a6f79b4d49e340aed4cd7f8319bb3f",
+        "bytes": 231670731
+      }
+    },
+    "werkzeug": {
+      "database": {
+        "sha256": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+        "bytes": 8044544
+      },
+      "fabric_snap": {
+        "sha256": "d424ccaadad4f0c567bfca389a8f8d5e2a1ac99f4c4ee68bbcfe21e80b532c4d",
+        "bytes": 6875058
+      }
+    },
+    "traccar": {
+      "database": {
+        "sha256": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6",
+        "bytes": 148021248
+      },
+      "fabric_snap": {
+        "sha256": "52861246b1a9894db45b866d19eac260424431d3690f2338de7c1f927b355cd8",
+        "bytes": 119497297
+      }
+    }
+  },
+  "canario-tier2-v1.3-f1-c3906eac": {
+    "ai-memory": {
+      "database": {
+        "sha256": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+        "bytes": 266358784
+      }
+    },
+    "werkzeug": {
+      "database": {
+        "sha256": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+        "bytes": 8044544
+      }
+    },
+    "traccar": {
+      "database": {
+        "sha256": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6",
+        "bytes": 148021248
+      }
+    }
+  },
+  "canario-tier2-v1.3.1-17efabe4": {
+    "ai-memory": {
+      "database": {
+        "sha256": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+        "bytes": 266358784
+      }
+    },
+    "werkzeug": {
+      "database": {
+        "sha256": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+        "bytes": 8044544
+      }
+    },
+    "traccar": {
+      "database": {
+        "sha256": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6",
+        "bytes": 148021248
+      }
+    }
+  }
+}

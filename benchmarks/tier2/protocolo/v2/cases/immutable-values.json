@@ -1,0 +1,11 @@
+{
+  "id": "immutable-values",
+  "project": "werkzeug",
+  "path": "src/werkzeug/datastructures/structures.py",
+  "symbol": "iter_multi_items",
+  "params": null,
+  "request": "Em iter_multi_items() em src/werkzeug/datastructures/structures.py, edite apenas o corpo. Ao converter valores múltiplos em pares, um conjunto imutável sai como um único valor. Expanda os seus elementos como ocorre com um conjunto mutável; um conjunto vazio não produz pares e textos continuam sendo valores únicos.",
+  "positive_body": "    \"\"\"Iterates over the items of a mapping yielding keys and values\n    without dropping any from more complex structures.\n    \"\"\"\n    if isinstance(mapping, MultiDict):\n        yield from mapping.items(multi=True)\n    elif isinstance(mapping, cabc.Mapping):\n        for key, value in mapping.items():\n            if isinstance(value, (list, tuple, set, frozenset)):\n                for v in value:\n                    yield key, v\n            else:\n                yield key, value\n    else:\n        yield from mapping",
+  "public": "assert sorted(f({\"x\": frozenset([2,1])})) == [(\"x\",1),(\"x\",2)]",
+  "hidden": "assert list(f({\"x\":frozenset(), \"y\":\"ab\"})) == [(\"y\",\"ab\")]\nassert list(f([(\"a\",1),(\"a\",2)])) == [(\"a\",1),(\"a\",2)]"
+}

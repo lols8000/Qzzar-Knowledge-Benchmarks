@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "cells": 8,
+  "complete_receipts": 8,
+  "incomplete_cells": [],
+  "groups": [
+    {
+      "tier": "open_symptom",
+      "arm": "pure",
+      "complete": 4,
+      "cells": 4,
+      "first_pass": 3,
+      "pass": 3,
+      "input_tokens": 966149,
+      "cached_input_tokens": 857472,
+      "non_cached_input_tokens": 108677,
+      "output_tokens": 5756,
+      "total_tokens": 971905,
+      "project_setup_s": 119.98076573300023,
+      "cell_setup_s": 11.296766012997978,
+      "inference_and_orchestration_s": 144.87240711300183,
+      "host_runner_s": 25.119584076994215,
+      "external_evaluation_s": 3.486233595005615,
+      "equivalent_cost": 346069.0
+    },
+    {
+      "tier": "open_symptom",
+      "arm": "qk",
+      "complete": 4,
+      "cells": 4,
+      "first_pass": 2,
+      "pass": 3,
+      "input_tokens": 544675,
+      "cached_input_tokens": 444544,
+      "non_cached_input_tokens": 100131,
+      "output_tokens": 3180,
+      "total_tokens": 547855,
+      "project_setup_s": 119.98076573300023,
+      "cell_setup_s": 41.188081665004574,
+      "inference_and_orchestration_s": 171.14387230100328,
+      "host_runner_s": 41.503585302998545,
+      "external_evaluation_s": 3.962061663001805,
+      "equivalent_cost": 223987.0
+    }
+  ],
+  "schema": "qk_report_verification_v1",
+  "origin": "generated_for_this_package",
+  "engine_commit": "c3906eacdea6899f68972dbf8956e68887768f70",
+  "original_receipts_tar_sha256": "889fe6c1e58e43061ed060ece84a26b8fb30f14aac3a4cd39acc3b8141d73f75",
+  "original_json_sha256": {
+    "cells.json": "5db7e83faa8bb2e641f87ab05707ac13345247d8a051530267dbe788816e822d",
+    "summary.json": "fe4673b13e0b3b4ecd9a677d1dd2d9e58540ef4555b233362f0188cb070e4898",
+    "failure-diagnostics.json": "c16c3cf67b1eb614b434f0dae7d3fe384a2ed4e89f94eccf3efd265ab8ad1508",
+    "campaign-manifest.json": "e7c80398250e8bedc51826134cafe8ad53173f6fd2d962f3efe28eaf36a3a010"
+  },
+  "checks": [
+    "manifest/cell/receipt identity",
+    "failure inventory",
+    "receipt-to-cell counters",
+    "counter arithmetic",
+    "summary reaggregation including timing and cost"
+  ],
+  "scope": "Archived measurements only. Model, host tests and oracles were not rerun."
+}

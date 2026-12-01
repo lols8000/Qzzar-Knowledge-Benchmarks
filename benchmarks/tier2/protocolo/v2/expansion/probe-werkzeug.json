@@ -1,0 +1,93 @@
+{
+  "project": "werkzeug",
+  "indexed_files": 256,
+  "index_s": 1.883488193998346,
+  "peak_rss_index_kib": 59756,
+  "packets": [
+    {
+      "bytes": 3725,
+      "ms": 16.14035199600039,
+      "sha256": "67b7117a55c7bacb43ad4f5f1253c48c3a2cf3e7352b15b0370767d00bf5bdc1"
+    },
+    {
+      "bytes": 3725,
+      "ms": 11.920732002181467,
+      "sha256": "67b7117a55c7bacb43ad4f5f1253c48c3a2cf3e7352b15b0370767d00bf5bdc1"
+    }
+  ],
+  "cases": [
+    {
+      "task": "endpoint-port-range",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/werkzeug/wsgi.py",
+      "symbol": "_get_server",
+      "correct_target": true
+    },
+    {
+      "task": "endpoint-port-range",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "immutable-values",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/werkzeug/datastructures/structures.py",
+      "symbol": "iter_multi_items",
+      "correct_target": true
+    },
+    {
+      "task": "immutable-values",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "language-padding",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/werkzeug/datastructures/accept.py",
+      "symbol": "_normalize_lang",
+      "correct_target": true
+    },
+    {
+      "task": "language-padding",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "stream-descriptor",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/werkzeug/datastructures/file_storage.py",
+      "symbol": "_guess_filename",
+      "correct_target": true
+    },
+    {
+      "task": "stream-descriptor",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    }
+  ],
+  "restored": 76
+}

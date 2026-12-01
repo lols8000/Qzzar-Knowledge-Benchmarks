@@ -1,0 +1,26 @@
+{
+  "ai-memory": {
+    "fabric": "fabric.snap",
+    "pill": "fabric.snap",
+    "worker_setup_s": 2.378698782005813,
+    "cell_setup_s": 9.700842963007744,
+    "generation_s": 22.332594842002436,
+    "project_setup_s": 110.56332423600361
+  },
+  "werkzeug": {
+    "fabric": "fabric.snap",
+    "pill": "fabric.snap",
+    "worker_setup_s": 0.06760419600323075,
+    "cell_setup_s": 0.20165617400198244,
+    "generation_s": 0.6937039559998084,
+    "project_setup_s": 4.21841432400106
+  },
+  "traccar": {
+    "fabric": "fabric.snap",
+    "pill": "fabric.snap",
+    "worker_setup_s": 1.2772316039990983,
+    "cell_setup_s": 5.650730989000294,
+    "generation_s": 10.396959985999274,
+    "project_setup_s": 38.622285956997075
+  }
+}

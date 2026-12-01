@@ -1,0 +1,577 @@
+{
+  "baseline": {
+    "state": "FAIL",
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert sorted(f({\"x\": frozenset([2,1])})) == [(\"x\",1),(\"x\",2)]\nE       AssertionError: assert [('x', frozenset({1, 2}))] == [('x', 1), ('x', 2)]\nE         \nE         At index 0 diff: ('x', frozenset({1, 2})) != ('x', 1)\nE         Right contains one more item: ('x', 2)\nE         Use -v to get more diff\n\nqk_public/test_contract.py:7: AssertionError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - AssertionError: assert [('...\n1 failed in 0.19s\n",
+    "elapsed_s": 0.5043124620060553
+  },
+  "public": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n",
+    "elapsed_s": 0.40712717499991413
+  },
+  "hidden": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.11s\n",
+    "elapsed_s": 0.37744540499988943
+  },
+  "scope_positive": true,
+  "outside_rejected": true,
+  "signature_rejected": true,
+  "A": {
+    "state": "NO_CHANGE",
+    "host_tests": null,
+    "failure": {
+      "reason_code": "HOST_TARGET_UNCHANGED"
+    },
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "B": {
+    "state": "APPLIED",
+    "host_tests": {
+      "state": "PASS",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 0,
+          "output": ".                                                                        [100%]\n1 passed in 0.29s\n",
+          "failure_category": null,
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.003217095996660646,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "ba2c79fddd32fd076cf12bd7139cc3f19335d8e67ea0837da2b064eb5e07ee4c",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "passed",
+                "duration_s": 0.0007033829970168881,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "ba2c79fddd32fd076cf12bd7139cc3f19335d8e67ea0837da2b064eb5e07ee4c",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.00020360000053187832,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "ba2c79fddd32fd076cf12bd7139cc3f19335d8e67ea0837da2b064eb5e07ee4c",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 0,
+            "state": "COMPLETE",
+            "digest": "a3134e8ad517aa95b5374ca86b4cdf867dea5ec0214791e912210da57f9eefca"
+          },
+          "output_truncated": false,
+          "elapsed_s": 0.8242527390029863
+        }
+      ],
+      "elapsed_s": 0.8247042180009885,
+      "failure_category": null,
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "APPROVED",
+      "decision_dimensions": {
+        "static_review": "VERIFIED",
+        "host_tests": "PASS",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": false,
+        "event": null,
+        "accepted": false,
+        "original_static_status": "VERIFIED",
+        "basis": null
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "PASS",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": []
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "9b36f55a25473bfb7e4271facc2149116c08e65a856828bee4ab763a494f7391",
+        "requirements": [
+          {
+            "id": "56d01c789f48c40c",
+            "text": "Em iter_multi_items() em src/werkzeug/datastructures/structures.py, edite apenas o corpo.",
+            "span": [
+              0,
+              89
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "0e0267c5a77c169a",
+            "text": "Ao converter valores múltiplos em pares, um conjunto imutável sai como um único valor.",
+            "span": [
+              90,
+              176
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "7ab3eb27cbd889dd",
+            "text": "Expanda os seus elementos como ocorre com um conjunto mutável",
+            "span": [
+              177,
+              238
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "71f62f2a4db5d47d",
+            "text": "um conjunto vazio não produz pares e textos continuam sendo valores únicos.",
+            "span": [
+              240,
+              315
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          }
+        ],
+        "state": "UNKNOWN",
+        "candidate_digest": "c334e69d798203675f9175f01660222840862798aea527c40f1de4432faf51d5",
+        "context_id": "56884ad006864c23bd1b2c15279b91ac",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "1a338bc0005c530ef8bcc63440e5b2f1799331ba394fd8275d1e296611e75c72",
+        "candidate_sha256": "f327b2398b1159e0ffca8f01c8a4bb3a725edb01708cf6427f54e4affcd93c1a"
+      },
+      "approval_basis": "STATIC_AND_TESTS",
+      "accepted_domains": [],
+      "static_review_status": "VERIFIED",
+      "host_test_state": "PASS",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "24f261a25f3a02218b657cdabd00f77ad05b1d5bef99d6cd9aee03fb33491654",
+        "candidate_digest": "c334e69d798203675f9175f01660222840862798aea527c40f1de4432faf51d5",
+        "context_id": "56884ad006864c23bd1b2c15279b91ac",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "1a338bc0005c530ef8bcc63440e5b2f1799331ba394fd8275d1e296611e75c72",
+        "host_plan_passed": true,
+        "requirements": [],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "c334e69d798203675f9175f01660222840862798aea527c40f1de4432faf51d5",
+          "context_id": "56884ad006864c23bd1b2c15279b91ac",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "1a338bc0005c530ef8bcc63440e5b2f1799331ba394fd8275d1e296611e75c72",
+          "effective_query_digest": "30438cdee91f49a5b04e9a468bb9f82f475423869f08dd776356348f82b56732",
+          "candidate_sha256": "f327b2398b1159e0ffca8f01c8a4bb3a725edb01708cf6427f54e4affcd93c1a",
+          "baseline_sha256": "49caba71353cd3bf1daf5199e698ca97a116317ae99d07fc107fd3344ebe4996",
+          "query_sha256": "b334dd48cd8dec8e1983f77da314f25d465f8e5a0142e502a459d2c91c09e91b",
+          "symbol": "iter_multi_items",
+          "test_result_digest": "1e4a5a8ec0cbe0d9bd9cd63133480778aa75e13bb018f93864de2443002b4c46",
+          "mandatory_tests_state": "PASS",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "0110c575adde2487c7c6f0ff3a4199192a304465688d6bdfbd3806c8999b9e4e",
+            "current_ids": []
+          },
+          "requirements": [],
+          "can_implement": false,
+          "receipt_id": "ed01db4bfcb37c888e0bf7952cfb3173d3aa110b1837a3ff019d65382285d7ac"
+        }
+      },
+      "candidate_sha256": "f327b2398b1159e0ffca8f01c8a4bb3a725edb01708cf6427f54e4affcd93c1a",
+      "candidate_digest": "c334e69d798203675f9175f01660222840862798aea527c40f1de4432faf51d5",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "1a338bc0005c530ef8bcc63440e5b2f1799331ba394fd8275d1e296611e75c72",
+      "context_id": "56884ad006864c23bd1b2c15279b91ac",
+      "requirements": [],
+      "health_bar": {
+        "status": "APPROVED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 1,
+        "failed_commands": 0,
+        "plan_complete": true,
+        "all_required_passed": true,
+        "coverage_percent": null,
+        "coverage_state": "NOT_MEASURED",
+        "coverage_reason": "TEST_PASS_RATE_IS_NOT_COVERAGE",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 0,
+        "target_coverage_percent": 85,
+        "declared_requirements": 0,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": null,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": null,
+    "applied_reference": true
+  },
+  "C": {
+    "state": "TESTS_FAILED",
+    "host_tests": {
+      "state": "FAIL",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert sorted(f({\"x\": frozenset([2,1])})) == [(\"x\",1),(\"x\",2)]\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nqk_public/test_contract.py:7: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nmapping = {'x': frozenset({1, 2})}\n\n    def iter_multi_items(\n        mapping: (\n            MultiDict[K, V]\n            | cabc.Mapping[K, V | list[V] | tuple[V, ...] | set[V]]\n            | cabc.Iterable[tuple[K, V]]\n        ),\n    ) -> cabc.Iterator[tuple[K, V]]:\n>       raise ValueError('unexpected input')\nE       ValueError: unexpected input\n\nsrc/werkzeug/datastructures/structures.py:25: ValueError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - ValueError: unexpected input\n1 failed in 0.22s\n",
+          "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.0002515009982744232,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "ba2c79fddd32fd076cf12bd7139cc3f19335d8e67ea0837da2b064eb5e07ee4c",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "failed",
+                "duration_s": 0.0003888449937221594,
+                "exception": "ValueError",
+                "frames": [
+                  {
+                    "path": "qk_public/test_contract.py",
+                    "line": 7
+                  },
+                  {
+                    "path": "src/werkzeug/datastructures/structures.py",
+                    "line": 25
+                  }
+                ],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "ba2c79fddd32fd076cf12bd7139cc3f19335d8e67ea0837da2b064eb5e07ee4c",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.00028342799487290904,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "ba2c79fddd32fd076cf12bd7139cc3f19335d8e67ea0837da2b064eb5e07ee4c",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 1,
+            "state": "COMPLETE",
+            "digest": "22f868dcc20148ea189bac47f3c4ba2d8de1ce3b3f09dae2ad37825436ffe777"
+          },
+          "output_truncated": false,
+          "elapsed_s": 0.6668384459990193
+        }
+      ],
+      "elapsed_s": 0.6672828599985223,
+      "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "BLOCKED",
+      "decision_dimensions": {
+        "static_review": "VERIFIED",
+        "host_tests": "FAIL",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": false,
+        "event": null,
+        "accepted": false,
+        "original_static_status": "VERIFIED",
+        "basis": null
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "FAIL",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": [
+          [
+            ".",
+            "qk_public/test_contract.py",
+            "test_contract"
+          ]
+        ]
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "9b36f55a25473bfb7e4271facc2149116c08e65a856828bee4ab763a494f7391",
+        "requirements": [
+          {
+            "id": "56d01c789f48c40c",
+            "text": "Em iter_multi_items() em src/werkzeug/datastructures/structures.py, edite apenas o corpo.",
+            "span": [
+              0,
+              89
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "0e0267c5a77c169a",
+            "text": "Ao converter valores múltiplos em pares, um conjunto imutável sai como um único valor.",
+            "span": [
+              90,
+              176
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "7ab3eb27cbd889dd",
+            "text": "Expanda os seus elementos como ocorre com um conjunto mutável",
+            "span": [
+              177,
+              238
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "71f62f2a4db5d47d",
+            "text": "um conjunto vazio não produz pares e textos continuam sendo valores únicos.",
+            "span": [
+              240,
+              315
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          }
+        ],
+        "state": "UNKNOWN",
+        "candidate_digest": "9bb95195680c725b1d7d93a6a6bde3780373155bfc45065c6cc130e5a8f4c011",
+        "context_id": "209060df93e54c49893898a4b77df42a",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "bd0b5bdf2e30e246e3339500fc7aea61542104dc3e3617ee2f56a9b628f4b7c2",
+        "candidate_sha256": "3bcd36b0b62ba1a11bd785e464559e45bb0cc159c38a729c0c2f30f5aea5a42e"
+      },
+      "approval_basis": null,
+      "accepted_domains": [],
+      "static_review_status": "VERIFIED",
+      "host_test_state": "FAIL",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "24f261a25f3a02218b657cdabd00f77ad05b1d5bef99d6cd9aee03fb33491654",
+        "candidate_digest": "9bb95195680c725b1d7d93a6a6bde3780373155bfc45065c6cc130e5a8f4c011",
+        "context_id": "209060df93e54c49893898a4b77df42a",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "bd0b5bdf2e30e246e3339500fc7aea61542104dc3e3617ee2f56a9b628f4b7c2",
+        "host_plan_passed": false,
+        "requirements": [],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "9bb95195680c725b1d7d93a6a6bde3780373155bfc45065c6cc130e5a8f4c011",
+          "context_id": "209060df93e54c49893898a4b77df42a",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "bd0b5bdf2e30e246e3339500fc7aea61542104dc3e3617ee2f56a9b628f4b7c2",
+          "effective_query_digest": "30438cdee91f49a5b04e9a468bb9f82f475423869f08dd776356348f82b56732",
+          "candidate_sha256": "3bcd36b0b62ba1a11bd785e464559e45bb0cc159c38a729c0c2f30f5aea5a42e",
+          "baseline_sha256": "49caba71353cd3bf1daf5199e698ca97a116317ae99d07fc107fd3344ebe4996",
+          "query_sha256": "b334dd48cd8dec8e1983f77da314f25d465f8e5a0142e502a459d2c91c09e91b",
+          "symbol": "iter_multi_items",
+          "test_result_digest": "5f584f23844c54c6c0ac2c5bdba49af9df26caec5e4260657a398cd35b3a1817",
+          "mandatory_tests_state": "FAIL",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "0110c575adde2487c7c6f0ff3a4199192a304465688d6bdfbd3806c8999b9e4e",
+            "current_ids": []
+          },
+          "requirements": [],
+          "can_implement": false,
+          "receipt_id": "72bf79bf8cfd1a6e25d14706dd39a85923cc26460cf603f36e93352f79af95cb"
+        }
+      },
+      "candidate_sha256": "3bcd36b0b62ba1a11bd785e464559e45bb0cc159c38a729c0c2f30f5aea5a42e",
+      "candidate_digest": "9bb95195680c725b1d7d93a6a6bde3780373155bfc45065c6cc130e5a8f4c011",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "bd0b5bdf2e30e246e3339500fc7aea61542104dc3e3617ee2f56a9b628f4b7c2",
+      "context_id": "209060df93e54c49893898a4b77df42a",
+      "requirements": [],
+      "health_bar": {
+        "status": "BLOCKED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 0,
+        "failed_commands": 1,
+        "plan_complete": true,
+        "all_required_passed": false,
+        "coverage_percent": null,
+        "coverage_state": "NOT_MEASURED",
+        "coverage_reason": "TEST_PASS_RATE_IS_NOT_COVERAGE",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 0,
+        "target_coverage_percent": 85,
+        "declared_requirements": 0,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": null,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": "REPAIR_REQUIRED: TESTS_FAILED (HOST_TESTS_FAILED)\ntarget: src/werkzeug/datastructures/structures.py\ntest_id: qk_public/test_contract.py::test_contract\nlocation: qk_public/test_contract.py:7 -> src/werkzeug/datastructures/structures.py:25\nexception: ValueError: unexpected input\ntraceback:\n> assert sorted(f({\"x\": frozenset([2,1])})) == [(\"x\",1),(\"x\",2)]\nqk_public/test_contract.py:7:\n> raise ValueError('unexpected input')\nsrc/werkzeug/datastructures/structures.py:25: ValueError\nApply a surgical fix ONLY inside the authorized target function body under EXACT_FUNCTION_BODY_ONLY in the same checkout (preserve signature, module imports, and existing tests).",
+    "applied_reference": false
+  },
+  "D": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/datastructures/structures.py",
+      "qualified_name": "iter_multi_items",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "OUTSIDE_TARGET_TEXT_CHANGED",
+          "path": "src/werkzeug/datastructures/structures.py",
+          "start_line": 19,
+          "end_line": 39,
+          "baseline_start_line": 18
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "signature": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/datastructures/structures.py",
+      "qualified_name": "iter_multi_items",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "TARGET_SIGNATURE_CHANGED",
+          "path": "src/werkzeug/datastructures/structures.py",
+          "start_line": 18,
+          "end_line": 38,
+          "baseline_start_line": 18
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  }
+}

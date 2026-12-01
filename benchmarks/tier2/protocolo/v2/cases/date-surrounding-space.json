@@ -1,0 +1,12 @@
+{
+  "id": "date-surrounding-space",
+  "project": "traccar",
+  "path": "src/main/java/org/traccar/helper/DateUtil.java",
+  "symbol": "parseDate",
+  "request": "Em DateUtil.parseDate(), aceite datas ISO zonadas com espaço em branco antes ou depois, usando a semântica de String.strip(). Preserve o instante indicado pelo offset e a rejeição de entradas vazias ou com espaços internos que invalidem a data. Edite só o corpo de parseDate().",
+  "positive_body": "return Date.from(Instant.from(DateTimeFormatter.ISO_ZONED_DATE_TIME.parse(value.strip())));",
+  "public": "check(DateUtil.parseDate(\"  2024-02-29T03:00:00+03:00\\t\").toInstant().equals(java.time.Instant.parse(\"2024-02-29T00:00:00Z\")));",
+  "hidden": "check(DateUtil.parseDate(\" 2024-01-01T00:00:00-02:00 \").toInstant().equals(java.time.Instant.parse(\"2024-01-01T02:00:00Z\")));\ncheck(DateUtil.parseDate(\"2024-03-01T05:00:00Z\").getTime() == 1709269200000L);\nfor (String bad : new String[]{\"  \", \"2024-03-01 T05:00:00Z\"}) {\n    try { DateUtil.parseDate(bad); throw new AssertionError(\"accepted invalid date\"); }\n    catch (java.time.format.DateTimeParseException expected) { }\n}",
+  "params": null,
+  "module": false
+}

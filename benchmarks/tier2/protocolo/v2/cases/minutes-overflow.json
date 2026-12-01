@@ -1,0 +1,12 @@
+{
+  "id": "minutes-overflow",
+  "project": "traccar",
+  "path": "src/main/java/org/traccar/helper/UnitsConverter.java",
+  "symbol": "msFromMinutes",
+  "request": "Em UnitsConverter.msFromMinutes(), sature a conversão de minutos para milissegundos em Long.MAX_VALUE ou Long.MIN_VALUE se houver estouro. Preserve a conversão exata para todo produto representável. Edite só o corpo desse método.",
+  "positive_body": "try { return Math.multiplyExact(value, MILLISECONDS_TO_MINUTES_RATIO); }\ncatch (ArithmeticException overflow) { return value < 0 ? Long.MIN_VALUE : Long.MAX_VALUE; }",
+  "public": "check(UnitsConverter.msFromMinutes(Long.MAX_VALUE) == Long.MAX_VALUE);\ncheck(UnitsConverter.msFromMinutes(-2) == -120000);",
+  "hidden": "long max = Long.MAX_VALUE / 60000;\nlong min = Long.MIN_VALUE / 60000;\ncheck(UnitsConverter.msFromMinutes(max) == max * 60000);\ncheck(UnitsConverter.msFromMinutes(min) == min * 60000);\ncheck(UnitsConverter.msFromMinutes(max + 1) == Long.MAX_VALUE);\ncheck(UnitsConverter.msFromMinutes(min - 1) == Long.MIN_VALUE);\ncheck(UnitsConverter.msFromMinutes(0) == 0);",
+  "params": null,
+  "module": false
+}

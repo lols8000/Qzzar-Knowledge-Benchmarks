@@ -1,0 +1,12 @@
+{
+  "id": "marker-blank-delimiter",
+  "project": "ai-memory",
+  "path": "crates/ai-memory-core/src/routing_snippet.rs",
+  "symbol": "find_marker_line",
+  "request": "Em find_marker_line(), rejeite marcadores compostos exclusivamente de espaços em branco, inclusive Unicode. Preserve a correspondência literal dos demais marcadores e a semântica atual do deslocamento em bytes. Edite apenas o corpo.",
+  "positive_body": "if marker.trim().is_empty() || from > haystack.len() || !haystack.is_char_boundary(from) { return None; }\nlet mut idx = from;\nwhile let Some(rel) = haystack[idx..].find(marker) {\n    let pos = idx + rel;\n    let line_start = haystack[..pos].rfind('\\n').map_or(0, |n| n + 1);\n    if haystack[line_start..pos].trim().is_empty()\n        && haystack[pos + marker.len()..].split('\\n').next().unwrap_or(\"\").trim().is_empty() {\n        return Some(pos);\n    }\n    idx = pos + marker.len();\n}\nNone",
+  "public": "assert_eq!(find_marker_line(\"  \", \" \", 0), None);\nassert_eq!(find_marker_line(\"x M\\n M \\n\", \"M\", 0), Some(5));",
+  "hidden": "assert_eq!(find_marker_line(\"　\", \"　\", 0), None);\nassert_eq!(find_marker_line(\"é\\nM\", \"M\", 1), None);\nassert_eq!(find_marker_line(\"é\\nM\\nM\", \"M\", 4), Some(5));\nassert_eq!(find_marker_line(\" X \\n\", \" X \", 0), Some(0));",
+  "params": null,
+  "module": false
+}

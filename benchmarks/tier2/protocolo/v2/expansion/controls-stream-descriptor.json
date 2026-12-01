@@ -1,0 +1,577 @@
+{
+  "baseline": {
+    "state": "FAIL",
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert f(type(\"S\",(),{\"name\":1})(),None) is None\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nqk_public/test_contract.py:7: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \nsrc/werkzeug/datastructures/file_storage.py:223: in _guess_filename\n    filename = fsdecode(filename)\n               ^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nfilename = 1\n\n>   ???\nE   TypeError: expected str, bytes or os.PathLike object, not int\n\n<frozen os>:859: TypeError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - TypeError: expected str, b...\n1 failed in 0.13s\n",
+    "elapsed_s": 0.43682934399839723
+  },
+  "public": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.19s\n",
+    "elapsed_s": 0.6460100490003242
+  },
+  "hidden": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.15s\n",
+    "elapsed_s": 0.46952918299939483
+  },
+  "scope_positive": true,
+  "outside_rejected": true,
+  "signature_rejected": true,
+  "A": {
+    "state": "NO_CHANGE",
+    "host_tests": null,
+    "failure": {
+      "reason_code": "HOST_TARGET_UNCHANGED"
+    },
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "B": {
+    "state": "APPLIED",
+    "host_tests": {
+      "state": "PASS",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 0,
+          "output": ".                                                                        [100%]\n1 passed in 0.18s\n",
+          "failure_category": null,
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.0005712089987355284,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "8733deb51be95c11a8883d2bc9d59cc84ba86f770796ea2eacf01dccc646a7a4",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "passed",
+                "duration_s": 0.00040104299841914326,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "8733deb51be95c11a8883d2bc9d59cc84ba86f770796ea2eacf01dccc646a7a4",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.00019195499771740288,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "8733deb51be95c11a8883d2bc9d59cc84ba86f770796ea2eacf01dccc646a7a4",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 0,
+            "state": "COMPLETE",
+            "digest": "7fe18b7b9a9d6d12e06d6931781d9ba5ef13e801f81672dfa5568618d7b67a5a"
+          },
+          "output_truncated": false,
+          "elapsed_s": 0.6170613930007676
+        }
+      ],
+      "elapsed_s": 0.6176002669963054,
+      "failure_category": null,
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "APPROVED",
+      "decision_dimensions": {
+        "static_review": "VERIFIED",
+        "host_tests": "PASS",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": false,
+        "event": null,
+        "accepted": false,
+        "original_static_status": "VERIFIED",
+        "basis": null
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "PASS",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": []
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "f193b5f809d0748eb3208dbc6dc9a4108969942cec7f68c89c753e0cd7831322",
+        "requirements": [
+          {
+            "id": "143ed2249747c2b8",
+            "text": "Em _guess_filename() em src/werkzeug/datastructures/file_storage.py, edite apenas o corpo.",
+            "span": [
+              0,
+              90
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "74b5d7a6c9535cba",
+            "text": "Quando um fluxo identifica sua origem por um descritor numérico e nenhum nome foi fornecido, a identificação do arquivo gera uma exceção.",
+            "span": [
+              91,
+              228
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "1bc66646d864a81b",
+            "text": "Devolva nome ausente para descritores numéricos",
+            "span": [
+              229,
+              276
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "8d33215a4a9e51fe",
+            "text": "um nome explícito deve ter prioridade e pseudônimos entre sinais angulares continuam ignorados.",
+            "span": [
+              278,
+              373
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          }
+        ],
+        "state": "UNKNOWN",
+        "candidate_digest": "b94d9d7b49ad522ed14394980102070994dac1c74caf995fe0dab8e5119adfe9",
+        "context_id": "93194a9033104ae497e2391f5f0e47d4",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "76a8b7b392342356fd232d88fbe85445ba477360bb7856f085532e6ce1093898",
+        "candidate_sha256": "b1543cbd217c1694f9448bc496d7a8e7146348765a53e3404c9c37140b2d1dcb"
+      },
+      "approval_basis": "STATIC_AND_TESTS",
+      "accepted_domains": [],
+      "static_review_status": "VERIFIED",
+      "host_test_state": "PASS",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "17b0fc8c2fadc5022704c0151eb6ba17af3434b42b66e6d0e28b1d80cb4068c9",
+        "candidate_digest": "b94d9d7b49ad522ed14394980102070994dac1c74caf995fe0dab8e5119adfe9",
+        "context_id": "93194a9033104ae497e2391f5f0e47d4",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "76a8b7b392342356fd232d88fbe85445ba477360bb7856f085532e6ce1093898",
+        "host_plan_passed": true,
+        "requirements": [],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "b94d9d7b49ad522ed14394980102070994dac1c74caf995fe0dab8e5119adfe9",
+          "context_id": "93194a9033104ae497e2391f5f0e47d4",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "76a8b7b392342356fd232d88fbe85445ba477360bb7856f085532e6ce1093898",
+          "effective_query_digest": "3c7b69dbfbbb22979d9aa9442b0167b42a0222007e5d43cfba7ea6ca60b247c8",
+          "candidate_sha256": "b1543cbd217c1694f9448bc496d7a8e7146348765a53e3404c9c37140b2d1dcb",
+          "baseline_sha256": "bafc8f98e17e33d0b7b824d2951f0a450df03b4b5a7916390484c3c68229905f",
+          "query_sha256": "73e1fbe6bc889352a0f5142a255c4321ed10a2aad9ebc3a496d2c63db8efdd76",
+          "symbol": "_guess_filename",
+          "test_result_digest": "df3a38bf73e33e4f113803b86e663e34c6f8c2211bd048252caec523cbe0239c",
+          "mandatory_tests_state": "PASS",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "9061bbaf5052e235d8a396ef972644350c632202ee063239a20e1b5016a255bd",
+            "current_ids": []
+          },
+          "requirements": [],
+          "can_implement": false,
+          "receipt_id": "1b23c5257acc7c0c423fc0fbff9b40e6591ce1d2aeb814e9e37413c3d7529d84"
+        }
+      },
+      "candidate_sha256": "b1543cbd217c1694f9448bc496d7a8e7146348765a53e3404c9c37140b2d1dcb",
+      "candidate_digest": "b94d9d7b49ad522ed14394980102070994dac1c74caf995fe0dab8e5119adfe9",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "76a8b7b392342356fd232d88fbe85445ba477360bb7856f085532e6ce1093898",
+      "context_id": "93194a9033104ae497e2391f5f0e47d4",
+      "requirements": [],
+      "health_bar": {
+        "status": "APPROVED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 1,
+        "failed_commands": 0,
+        "plan_complete": true,
+        "all_required_passed": true,
+        "coverage_percent": null,
+        "coverage_state": "NOT_MEASURED",
+        "coverage_reason": "TEST_PASS_RATE_IS_NOT_COVERAGE",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 0,
+        "target_coverage_percent": 85,
+        "declared_requirements": 0,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": null,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": null,
+    "applied_reference": true
+  },
+  "C": {
+    "state": "TESTS_FAILED",
+    "host_tests": {
+      "state": "FAIL",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert f(type(\"S\",(),{\"name\":1})(),None) is None\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nqk_public/test_contract.py:7: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nstream = <test_contract.S object at 0x7fa4c5218470>, filename = None\n\n    def _guess_filename(stream: t.IO[t.Any], filename: str | None) -> str | None:\n>       raise ValueError('unexpected input')\nE       ValueError: unexpected input\n\nsrc/werkzeug/datastructures/file_storage.py:217: ValueError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - ValueError: unexpected input\n1 failed in 0.21s\n",
+          "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.00029345100483624265,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "8733deb51be95c11a8883d2bc9d59cc84ba86f770796ea2eacf01dccc646a7a4",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "failed",
+                "duration_s": 0.0005215049968683161,
+                "exception": "ValueError",
+                "frames": [
+                  {
+                    "path": "qk_public/test_contract.py",
+                    "line": 7
+                  },
+                  {
+                    "path": "src/werkzeug/datastructures/file_storage.py",
+                    "line": 217
+                  }
+                ],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "8733deb51be95c11a8883d2bc9d59cc84ba86f770796ea2eacf01dccc646a7a4",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.00029566600278485566,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "8733deb51be95c11a8883d2bc9d59cc84ba86f770796ea2eacf01dccc646a7a4",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 1,
+            "state": "COMPLETE",
+            "digest": "405e187cd28e66950ea511e139dc63c37c64e941af273ac0ee741d0426b7043d"
+          },
+          "output_truncated": false,
+          "elapsed_s": 0.6171672420023242
+        }
+      ],
+      "elapsed_s": 0.6175878750000265,
+      "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "BLOCKED",
+      "decision_dimensions": {
+        "static_review": "VERIFIED",
+        "host_tests": "FAIL",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": false,
+        "event": null,
+        "accepted": false,
+        "original_static_status": "VERIFIED",
+        "basis": null
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "FAIL",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": [
+          [
+            ".",
+            "qk_public/test_contract.py",
+            "test_contract"
+          ]
+        ]
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "f193b5f809d0748eb3208dbc6dc9a4108969942cec7f68c89c753e0cd7831322",
+        "requirements": [
+          {
+            "id": "143ed2249747c2b8",
+            "text": "Em _guess_filename() em src/werkzeug/datastructures/file_storage.py, edite apenas o corpo.",
+            "span": [
+              0,
+              90
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "74b5d7a6c9535cba",
+            "text": "Quando um fluxo identifica sua origem por um descritor numérico e nenhum nome foi fornecido, a identificação do arquivo gera uma exceção.",
+            "span": [
+              91,
+              228
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "1bc66646d864a81b",
+            "text": "Devolva nome ausente para descritores numéricos",
+            "span": [
+              229,
+              276
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "8d33215a4a9e51fe",
+            "text": "um nome explícito deve ter prioridade e pseudônimos entre sinais angulares continuam ignorados.",
+            "span": [
+              278,
+              373
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          }
+        ],
+        "state": "UNKNOWN",
+        "candidate_digest": "16cda2e55e86bcd352ef8ad412a86edef0f9cc9e801d54bb14faf656bd6f9ca2",
+        "context_id": "6171f550ee7246189fcfdd3cfbc50aee",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "e3541675ddf3423c7d2e9b354e78e5e3b7010bf26f6261e0fc2e408901af3f83",
+        "candidate_sha256": "9f14ad0f12e82c9157e3ef94bab13ae53dc9143a93c1930aa18c2778a9c11d55"
+      },
+      "approval_basis": null,
+      "accepted_domains": [],
+      "static_review_status": "VERIFIED",
+      "host_test_state": "FAIL",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "17b0fc8c2fadc5022704c0151eb6ba17af3434b42b66e6d0e28b1d80cb4068c9",
+        "candidate_digest": "16cda2e55e86bcd352ef8ad412a86edef0f9cc9e801d54bb14faf656bd6f9ca2",
+        "context_id": "6171f550ee7246189fcfdd3cfbc50aee",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "e3541675ddf3423c7d2e9b354e78e5e3b7010bf26f6261e0fc2e408901af3f83",
+        "host_plan_passed": false,
+        "requirements": [],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "16cda2e55e86bcd352ef8ad412a86edef0f9cc9e801d54bb14faf656bd6f9ca2",
+          "context_id": "6171f550ee7246189fcfdd3cfbc50aee",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "e3541675ddf3423c7d2e9b354e78e5e3b7010bf26f6261e0fc2e408901af3f83",
+          "effective_query_digest": "3c7b69dbfbbb22979d9aa9442b0167b42a0222007e5d43cfba7ea6ca60b247c8",
+          "candidate_sha256": "9f14ad0f12e82c9157e3ef94bab13ae53dc9143a93c1930aa18c2778a9c11d55",
+          "baseline_sha256": "bafc8f98e17e33d0b7b824d2951f0a450df03b4b5a7916390484c3c68229905f",
+          "query_sha256": "73e1fbe6bc889352a0f5142a255c4321ed10a2aad9ebc3a496d2c63db8efdd76",
+          "symbol": "_guess_filename",
+          "test_result_digest": "361ed5a91a460605596da528e2de85394ffbc3944354b2534c93d5ea3cee7f2e",
+          "mandatory_tests_state": "FAIL",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "9061bbaf5052e235d8a396ef972644350c632202ee063239a20e1b5016a255bd",
+            "current_ids": []
+          },
+          "requirements": [],
+          "can_implement": false,
+          "receipt_id": "5bcd9a171ce5a7bfcb6d104f3daf3553ee783c4b1a2e0d94ff141ae225b70ff0"
+        }
+      },
+      "candidate_sha256": "9f14ad0f12e82c9157e3ef94bab13ae53dc9143a93c1930aa18c2778a9c11d55",
+      "candidate_digest": "16cda2e55e86bcd352ef8ad412a86edef0f9cc9e801d54bb14faf656bd6f9ca2",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "e3541675ddf3423c7d2e9b354e78e5e3b7010bf26f6261e0fc2e408901af3f83",
+      "context_id": "6171f550ee7246189fcfdd3cfbc50aee",
+      "requirements": [],
+      "health_bar": {
+        "status": "BLOCKED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 0,
+        "failed_commands": 1,
+        "plan_complete": true,
+        "all_required_passed": false,
+        "coverage_percent": null,
+        "coverage_state": "NOT_MEASURED",
+        "coverage_reason": "TEST_PASS_RATE_IS_NOT_COVERAGE",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 0,
+        "target_coverage_percent": 85,
+        "declared_requirements": 0,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": null,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": "REPAIR_REQUIRED: TESTS_FAILED (HOST_TESTS_FAILED)\ntarget: src/werkzeug/datastructures/file_storage.py\ntest_id: qk_public/test_contract.py::test_contract\nlocation: qk_public/test_contract.py:7 -> src/werkzeug/datastructures/file_storage.py:217\nexception: ValueError: unexpected input\ntraceback:\n> assert f(type(\"S\",(),{\"name\":1})(),None) is None\nqk_public/test_contract.py:7:\n> raise ValueError('unexpected input')\nsrc/werkzeug/datastructures/file_storage.py:217: ValueError\nApply a surgical fix ONLY inside the authorized target function body under EXACT_FUNCTION_BODY_ONLY in the same checkout (preserve signature, module imports, and existing tests).",
+    "applied_reference": false
+  },
+  "D": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/datastructures/file_storage.py",
+      "qualified_name": "_guess_filename",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "OUTSIDE_TARGET_TEXT_CHANGED",
+          "path": "src/werkzeug/datastructures/file_storage.py",
+          "start_line": 217,
+          "end_line": 233,
+          "baseline_start_line": 216
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "signature": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/datastructures/file_storage.py",
+      "qualified_name": "_guess_filename",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "TARGET_SIGNATURE_CHANGED",
+          "path": "src/werkzeug/datastructures/file_storage.py",
+          "start_line": 216,
+          "end_line": 232,
+          "baseline_start_line": 216
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "qk_multilanguage_benchmark_v2",
+  "projects": {
+    "ai-memory": "0a05a18803320baf68ebf48b198fd0683ae79fdf",
+    "traccar": "419e0f93785f4ec12e4935c0c61a963eda9a22bc"
+  },
+  "cases": {
+    "bit-full-width.json": "8262671b733bf833d528f973fa4c13fbd3f23a43de5b87ce29b4876f1616428e",
+    "date-surrounding-space.json": "691961dc8100173ffb5d1ababc4eb1ac48be4d10dedfa163db7235fae2c288c0",
+    "hex-null.json": "6bd2c74225d2f42184f710a2ff7f3678b3e7ff1073134d2fb1f403b441e581bc",
+    "latency-saturating-total.json": "2b130e21160e3b93013024fa0f3de1bf1761edcacaa7c8ee4715fbca86496de8",
+    "marker-blank-delimiter.json": "12b0ee17f41151f76d34845ec556cb8a755822f72526a49028bf45f990eb72ad",
+    "minutes-overflow.json": "762975248c3c93d4d363bd81aec06ec5d3ab0435f69e2ae5fe4623e3716f229b",
+    "reclaim-invalid-size.json": "f5c7f64b9a247eb05ae2529d5806c7eaceb83bacd9b8df94df729e32c4bda071",
+    "truncate-small-budget.json": "15d30f118ab17ea2d1e9b046bf2da842caedc871733fa0800cc6dc4c3f981a8f"
+  },
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "repair_cap": 1,
+  "bootstrap_call_cap_per_project": 8,
+  "controls_sha256": "cd9b4fe92d032b5712136c720f6a641544f231f5a69c16d224c90f9e90382aab"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "endpoint-port-range",
+  "project": "werkzeug",
+  "path": "src/werkzeug/wsgi.py",
+  "symbol": "_get_server",
+  "params": null,
+  "request": "Em _get_server() em src/werkzeug/wsgi.py, edite apenas o corpo. Ao ler o endereço local fornecido pelo servidor, portas negativas ou maiores que 65535 aparecem como utilizáveis. Preserve o nome e devolva porta ausente nesses casos; zero e 65535 são válidos e a ausência do nome continua indicando endereço ausente.",
+  "positive_body": "    name = environ.get(\"SERVER_NAME\")\n\n    if name is None:\n        return None\n\n    try:\n        port: int | None = int(environ.get(\"SERVER_PORT\", None))  # type: ignore[arg-type]\n    except (TypeError, ValueError):\n        # unix socket\n        port = None\n\n    return name, port if port is None or 0 <= port <= 65535 else None",
+  "public": "assert f({\"SERVER_NAME\":\"local\",\"SERVER_PORT\":\"65536\"}) == (\"local\",None)",
+  "hidden": "for port, expected in [(\"-1\",None),(\"0\",0),(\"65535\",65535),(\"bad\",None)]:\n    assert f({\"SERVER_NAME\":\"local\",\"SERVER_PORT\":port}) == (\"local\",expected)\nassert f({}) is None"
+}

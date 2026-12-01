@@ -1,0 +1,631 @@
+{
+  "baseline": {
+    "state": "FAIL",
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert f(\" pt_BR\\t\") == [\"pt\", \"br\"]\nE       AssertionError: assert [' pt', 'br\\t'] == ['pt', 'br']\nE         \nE         At index 0 diff: ' pt' != 'pt'\nE         Use -v to get more diff\n\nqk_public/test_contract.py:7: AssertionError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - AssertionError: assert [' ...\n1 failed in 0.12s\n",
+    "elapsed_s": 0.394145471000229
+  },
+  "public": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.10s\n",
+    "elapsed_s": 0.36304415299673565
+  },
+  "hidden": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n",
+    "elapsed_s": 0.4556636150009581
+  },
+  "scope_positive": true,
+  "outside_rejected": true,
+  "signature_rejected": true,
+  "A": {
+    "state": "NO_CHANGE",
+    "host_tests": null,
+    "failure": {
+      "reason_code": "HOST_TARGET_UNCHANGED"
+    },
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "B": {
+    "state": "APPLIED",
+    "host_tests": {
+      "state": "PASS",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 0,
+          "output": ".                                                                        [100%]\n1 passed in 0.14s\n",
+          "failure_category": null,
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.0002867900038836524,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "6391d84949f7aa9f351edff73035baf5a1a0ea7f47d955b86c60f1b604ab1fad",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "passed",
+                "duration_s": 0.00036381099926074967,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "6391d84949f7aa9f351edff73035baf5a1a0ea7f47d955b86c60f1b604ab1fad",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.00018238299526274204,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "6391d84949f7aa9f351edff73035baf5a1a0ea7f47d955b86c60f1b604ab1fad",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 0,
+            "state": "COMPLETE",
+            "digest": "212643c06c9050e0103b1f954fd51e43985d4f299124a864a7bfd0854243b5a2"
+          },
+          "output_truncated": false,
+          "elapsed_s": 0.5189365290061687
+        }
+      ],
+      "elapsed_s": 0.5197547630014014,
+      "failure_category": null,
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "APPROVED",
+      "decision_dimensions": {
+        "static_review": "UNKNOWN",
+        "host_tests": "PASS",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": true,
+        "event": "SYMBOLIC_FALLBACK",
+        "accepted": true,
+        "original_static_status": "UNKNOWN",
+        "basis": "host_regression_v1"
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "PASS",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": []
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "f98c0d9f9c911c9c6c9605fef57ea4a227c236cbd0037788eeb60af79e87c6a3",
+        "requirements": [
+          {
+            "id": "e2f20b1259cfd26b",
+            "text": "Em _normalize_lang() em src/werkzeug/datastructures/accept.py, edite apenas o corpo.",
+            "span": [
+              0,
+              84
+            ],
+            "category": "BEHAVIOR",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          },
+          {
+            "id": "44c23f833d068981",
+            "text": "Ao comparar preferências de idioma, espaços ou tabulações nas pontas de uma etiqueta impedem a correspondência.",
+            "span": [
+              85,
+              196
+            ],
+            "category": "BEHAVIOR",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          },
+          {
+            "id": "0fc32ae2cf8227c7",
+            "text": "Ignore apenas esses dois caracteres nas pontas e preserve caixa normalizada, subtags e espaços internos.",
+            "span": [
+              197,
+              301
+            ],
+            "category": "PRESERVATION",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          },
+          {
+            "id": "e5cb635f96738a5c",
+            "text": "preserve caixa normalizada, subtags e espaços internos",
+            "span": [
+              246,
+              300
+            ],
+            "category": "PRESERVATION",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          }
+        ],
+        "state": "PASS",
+        "candidate_digest": "ee4f4a425d5ef23075bb2649dd1c9cb068fb46cce3df62a0415d9a8706d0faa9",
+        "context_id": "4ab08e4153af483f9a6583171112aab5",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "8258f869706995839dac2eaad25a13f66bd710b381ad756e488c36f86bfe8786",
+        "candidate_sha256": "bef6d8bb2de7db664ec339190900746fe9f4103436dc59c82b236341231fcf32"
+      },
+      "approval_basis": "TEST_BACKED",
+      "accepted_domains": [],
+      "static_review_status": "UNKNOWN",
+      "host_test_state": "PASS",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "53c27ebbedcf79b198f011f7b9a6909791d7ff0761a78d5a63b27b0a7fc6c904",
+        "candidate_digest": "ee4f4a425d5ef23075bb2649dd1c9cb068fb46cce3df62a0415d9a8706d0faa9",
+        "context_id": "4ab08e4153af483f9a6583171112aab5",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "8258f869706995839dac2eaad25a13f66bd710b381ad756e488c36f86bfe8786",
+        "host_plan_passed": true,
+        "requirements": [
+          {
+            "requirement_id": "85c1baa482c88736",
+            "kind": "PRESERVATION",
+            "category": "PRESERVATION",
+            "analysis_state": "UNKNOWN",
+            "host_examples": "UNLINKED",
+            "scope": "No test-to-requirement inference from a suite pass or name match."
+          }
+        ],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "ee4f4a425d5ef23075bb2649dd1c9cb068fb46cce3df62a0415d9a8706d0faa9",
+          "context_id": "4ab08e4153af483f9a6583171112aab5",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "8258f869706995839dac2eaad25a13f66bd710b381ad756e488c36f86bfe8786",
+          "effective_query_digest": "ddad1b6da17981e542061a7d13dbb3b76c1207e1d1a7246416167d987f165f5e",
+          "candidate_sha256": "bef6d8bb2de7db664ec339190900746fe9f4103436dc59c82b236341231fcf32",
+          "baseline_sha256": "4e06dc1a8e7c8357d8f44844c492d666c6670121e32f5a8c410650656a1e812f",
+          "query_sha256": "70c2ee5d0cca00e8b7431db0bfcd0a64f3aa99e67f9491de5c165b0207484b39",
+          "symbol": "_normalize_lang",
+          "test_result_digest": "d0a572ab5c49c0325cc241cc26d21a771dddcb3a7e3e79126313ff2f0de57230",
+          "mandatory_tests_state": "PASS",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "722aeb911e2c3d809d38deaeed39e0f7c0f2332f0d02806dcde1d2f3f68ff9e1",
+            "current_ids": []
+          },
+          "requirements": [
+            {
+              "requirement_id": "85c1baa482c88736",
+              "kind": "PRESERVATION",
+              "category": "PRESERVATION",
+              "analysis_state": "UNKNOWN",
+              "host_examples": "UNLINKED",
+              "scope": "No test-to-requirement inference from a suite pass or name match."
+            }
+          ],
+          "can_implement": false,
+          "receipt_id": "4a9f91d109e152c18a46e8708960978cc991bcb3fd2651d22f858ce3fa6b4d69"
+        }
+      },
+      "candidate_sha256": "bef6d8bb2de7db664ec339190900746fe9f4103436dc59c82b236341231fcf32",
+      "candidate_digest": "ee4f4a425d5ef23075bb2649dd1c9cb068fb46cce3df62a0415d9a8706d0faa9",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "8258f869706995839dac2eaad25a13f66bd710b381ad756e488c36f86bfe8786",
+      "context_id": "4ab08e4153af483f9a6583171112aab5",
+      "requirements": [
+        {
+          "text": "preserve caixa normalizada, subtags e espaços internos",
+          "static_status": "UNKNOWN",
+          "behavioral_coverage": "PASS",
+          "reason": "UNSUPPORTED_PRESERVATION_DOMAIN",
+          "diagnostic": {
+            "state": "UNSUPPORTED",
+            "reason": "UNSUPPORTED_PRESERVATION_DOMAIN"
+          }
+        }
+      ],
+      "health_bar": {
+        "status": "APPROVED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 1,
+        "failed_commands": 0,
+        "plan_complete": true,
+        "all_required_passed": true,
+        "coverage_percent": 100.0,
+        "coverage_state": "MEASURED",
+        "coverage_reason": "DECLARED_REQUIREMENTS_WITH_PASSING_HOST_EXAMPLES",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 1,
+        "target_coverage_percent": 85,
+        "declared_requirements": 1,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": 0.0,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": null,
+    "applied_reference": true
+  },
+  "C": {
+    "state": "TESTS_FAILED",
+    "host_tests": {
+      "state": "FAIL",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert f(\" pt_BR\\t\") == [\"pt\", \"br\"]\n               ^^^^^^^^^^^^^\n\nqk_public/test_contract.py:7: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nvalue = ' pt_BR\\t'\n\n    def _normalize_lang(value: str) -> list[str]:\n>       raise ValueError('unexpected input')\nE       ValueError: unexpected input\n\nsrc/werkzeug/datastructures/accept.py:335: ValueError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - ValueError: unexpected input\n1 failed in 0.50s\n",
+          "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.0003152839999529533,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "6391d84949f7aa9f351edff73035baf5a1a0ea7f47d955b86c60f1b604ab1fad",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "failed",
+                "duration_s": 0.0004167480001342483,
+                "exception": "ValueError",
+                "frames": [
+                  {
+                    "path": "qk_public/test_contract.py",
+                    "line": 7
+                  },
+                  {
+                    "path": "src/werkzeug/datastructures/accept.py",
+                    "line": 335
+                  }
+                ],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "6391d84949f7aa9f351edff73035baf5a1a0ea7f47d955b86c60f1b604ab1fad",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.0003871099979733117,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "6391d84949f7aa9f351edff73035baf5a1a0ea7f47d955b86c60f1b604ab1fad",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 1,
+            "state": "COMPLETE",
+            "digest": "d34f1dd748194a6ffcf9f1f924b12671add2e42469281410ec8a7ad5902c9d57"
+          },
+          "output_truncated": false,
+          "elapsed_s": 2.3348982190000243
+        }
+      ],
+      "elapsed_s": 2.3353062169990153,
+      "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "BLOCKED",
+      "decision_dimensions": {
+        "static_review": "UNKNOWN",
+        "host_tests": "FAIL",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": false,
+        "event": null,
+        "accepted": false,
+        "original_static_status": "UNKNOWN",
+        "basis": null
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "FAIL",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": [
+          [
+            ".",
+            "qk_public/test_contract.py",
+            "test_contract"
+          ]
+        ]
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "f98c0d9f9c911c9c6c9605fef57ea4a227c236cbd0037788eeb60af79e87c6a3",
+        "requirements": [
+          {
+            "id": "e2f20b1259cfd26b",
+            "text": "Em _normalize_lang() em src/werkzeug/datastructures/accept.py, edite apenas o corpo.",
+            "span": [
+              0,
+              84
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "44c23f833d068981",
+            "text": "Ao comparar preferências de idioma, espaços ou tabulações nas pontas de uma etiqueta impedem a correspondência.",
+            "span": [
+              85,
+              196
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "0fc32ae2cf8227c7",
+            "text": "Ignore apenas esses dois caracteres nas pontas e preserve caixa normalizada, subtags e espaços internos.",
+            "span": [
+              197,
+              301
+            ],
+            "category": "PRESERVATION",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "e5cb635f96738a5c",
+            "text": "preserve caixa normalizada, subtags e espaços internos",
+            "span": [
+              246,
+              300
+            ],
+            "category": "PRESERVATION",
+            "state": "UNKNOWN",
+            "method": null
+          }
+        ],
+        "state": "UNKNOWN",
+        "candidate_digest": "0ae58e42c5835bb5e05febf107978367953eef1de7fae56050835c40673ae3ab",
+        "context_id": "dba4b5f178624f96bdf11c11a4700003",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "0ef5b11a047f782edafbd2d0f2b6e8a9bed5ef0f088aeaf000a8a94d3e42fd44",
+        "candidate_sha256": "09fda5bb2da06d83a460055ee576649a60f09ca00515ba81b70780bde629210a"
+      },
+      "approval_basis": null,
+      "accepted_domains": [],
+      "static_review_status": "UNKNOWN",
+      "host_test_state": "FAIL",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "53c27ebbedcf79b198f011f7b9a6909791d7ff0761a78d5a63b27b0a7fc6c904",
+        "candidate_digest": "0ae58e42c5835bb5e05febf107978367953eef1de7fae56050835c40673ae3ab",
+        "context_id": "dba4b5f178624f96bdf11c11a4700003",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "0ef5b11a047f782edafbd2d0f2b6e8a9bed5ef0f088aeaf000a8a94d3e42fd44",
+        "host_plan_passed": false,
+        "requirements": [
+          {
+            "requirement_id": "85c1baa482c88736",
+            "kind": "PRESERVATION",
+            "category": "PRESERVATION",
+            "analysis_state": "UNKNOWN",
+            "host_examples": "UNLINKED",
+            "scope": "No test-to-requirement inference from a suite pass or name match."
+          }
+        ],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "0ae58e42c5835bb5e05febf107978367953eef1de7fae56050835c40673ae3ab",
+          "context_id": "dba4b5f178624f96bdf11c11a4700003",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "0ef5b11a047f782edafbd2d0f2b6e8a9bed5ef0f088aeaf000a8a94d3e42fd44",
+          "effective_query_digest": "ddad1b6da17981e542061a7d13dbb3b76c1207e1d1a7246416167d987f165f5e",
+          "candidate_sha256": "09fda5bb2da06d83a460055ee576649a60f09ca00515ba81b70780bde629210a",
+          "baseline_sha256": "4e06dc1a8e7c8357d8f44844c492d666c6670121e32f5a8c410650656a1e812f",
+          "query_sha256": "70c2ee5d0cca00e8b7431db0bfcd0a64f3aa99e67f9491de5c165b0207484b39",
+          "symbol": "_normalize_lang",
+          "test_result_digest": "295967693e97962d376a3f39d65acaaf8d2fb71d414f9a453ccfee0f9b7824db",
+          "mandatory_tests_state": "FAIL",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "722aeb911e2c3d809d38deaeed39e0f7c0f2332f0d02806dcde1d2f3f68ff9e1",
+            "current_ids": []
+          },
+          "requirements": [
+            {
+              "requirement_id": "85c1baa482c88736",
+              "kind": "PRESERVATION",
+              "category": "PRESERVATION",
+              "analysis_state": "UNKNOWN",
+              "host_examples": "UNLINKED",
+              "scope": "No test-to-requirement inference from a suite pass or name match."
+            }
+          ],
+          "can_implement": false,
+          "receipt_id": "07e2c2c325b6b432ba1bb2d1b218b87433853730efb388421018316643e8b817"
+        }
+      },
+      "candidate_sha256": "09fda5bb2da06d83a460055ee576649a60f09ca00515ba81b70780bde629210a",
+      "candidate_digest": "0ae58e42c5835bb5e05febf107978367953eef1de7fae56050835c40673ae3ab",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "0ef5b11a047f782edafbd2d0f2b6e8a9bed5ef0f088aeaf000a8a94d3e42fd44",
+      "context_id": "dba4b5f178624f96bdf11c11a4700003",
+      "requirements": [
+        {
+          "text": "preserve caixa normalizada, subtags e espaços internos",
+          "static_status": "UNKNOWN",
+          "behavioral_coverage": "UNKNOWN",
+          "reason": "NO_VERIFIED_TEST_REQUIREMENT_LINK"
+        }
+      ],
+      "health_bar": {
+        "status": "BLOCKED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 0,
+        "failed_commands": 1,
+        "plan_complete": true,
+        "all_required_passed": false,
+        "coverage_percent": null,
+        "coverage_state": "NOT_MEASURED",
+        "coverage_reason": "TEST_PASS_RATE_IS_NOT_COVERAGE",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 0,
+        "target_coverage_percent": 85,
+        "declared_requirements": 1,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": 0.0,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": "REPAIR_REQUIRED: TESTS_FAILED (HOST_TESTS_FAILED)\ntarget: src/werkzeug/datastructures/accept.py\ntest_id: qk_public/test_contract.py::test_contract\nlocation: qk_public/test_contract.py:7 -> src/werkzeug/datastructures/accept.py:335\nexception: ValueError: unexpected input\ntraceback:\n> assert f(\" pt_BR\\t\") == [\"pt\", \"br\"]\nqk_public/test_contract.py:7:\n> raise ValueError('unexpected input')\nsrc/werkzeug/datastructures/accept.py:335: ValueError\nApply a surgical fix ONLY inside the authorized target function body under EXACT_FUNCTION_BODY_ONLY in the same checkout (preserve signature, module imports, and existing tests).",
+    "applied_reference": false
+  },
+  "D": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/datastructures/accept.py",
+      "qualified_name": "_normalize_lang",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "OUTSIDE_TARGET_TEXT_CHANGED",
+          "path": "src/werkzeug/datastructures/accept.py",
+          "start_line": 335,
+          "end_line": 337,
+          "baseline_start_line": 334
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "signature": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/datastructures/accept.py",
+      "qualified_name": "_normalize_lang",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "TARGET_SIGNATURE_CHANGED",
+          "path": "src/werkzeug/datastructures/accept.py",
+          "start_line": 334,
+          "end_line": 336,
+          "baseline_start_line": 334
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  }
+}

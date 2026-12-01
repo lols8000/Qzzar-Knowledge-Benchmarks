@@ -1,0 +1,492 @@
+[
+  {
+    "cell": "endpoint-port-range-open_symptom-r1-pure",
+    "project": "werkzeug",
+    "task": "endpoint-port-range",
+    "tier": "open_symptom",
+    "arm": "pure",
+    "first_pass": false,
+    "state": "FAIL",
+    "host_state": "PASS",
+    "first": {
+      "state": "OUT_OF_SCOPE"
+    },
+    "final": {
+      "state": "OUT_OF_SCOPE"
+    },
+    "project_setup_s": 3.5247103680012515,
+    "cell_setup_s": 0.18949251799858757,
+    "agent_test_commands": [
+      {
+        "tool": "pytest",
+        "command": "/bin/bash -lc '/workspace/testes/benchmarks/v2/toolchains/python8/bin/python -m pytest -q qk_public/test_contract.py'",
+        "exit_code": 1,
+        "source": "completed_shell_command"
+      },
+      {
+        "tool": "pytest",
+        "command": "/bin/bash -lc '/workspace/testes/benchmarks/v2/toolchains/python8/bin/python -m pytest -q qk_public/test_contract.py'",
+        "exit_code": 0,
+        "source": "completed_shell_command"
+      }
+    ],
+    "equivalent_cost": 76244.0,
+    "failure": null,
+    "attempt_history": [],
+    "inference_and_orchestration_s": 33.896702499998355,
+    "host_runner_s": 0.7286299150000559,
+    "external_evaluation_s": 2.068799949483946e-05,
+    "metering": {
+      "input_tokens": 245572,
+      "cached_input_tokens": 231936,
+      "output_tokens": 1156,
+      "non_cached_input_tokens": 13636,
+      "cache_write_input_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "counter_availability": {
+        "input_tokens": "AVAILABLE",
+        "cached_input_tokens": "AVAILABLE",
+        "cache_write_input_tokens": "AVAILABLE",
+        "non_cached_input_tokens": "AVAILABLE",
+        "output_tokens": "AVAILABLE",
+        "reasoning_output_tokens": "AVAILABLE",
+        "total_tokens": "AVAILABLE"
+      },
+      "turns": [
+        {
+          "input_tokens": 245572,
+          "cached_input_tokens": 231936,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1156,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "unknown_turns": 0,
+      "unfinished_turns": 0,
+      "complete": true,
+      "total_tokens": 246728,
+      "scope": "CLI-reported valid completed turns; incomplete totals are observed subtotals, not total cost"
+    }
+  },
+  {
+    "cell": "truncate-small-budget-open_symptom-r1-pure",
+    "project": "ai-memory",
+    "task": "truncate-small-budget",
+    "tier": "open_symptom",
+    "arm": "pure",
+    "first_pass": false,
+    "state": "FAIL",
+    "host_state": "PASS",
+    "first": {
+      "state": "OUT_OF_SCOPE"
+    },
+    "final": {
+      "state": "OUT_OF_SCOPE"
+    },
+    "project_setup_s": 88.23072939400117,
+    "cell_setup_s": 7.124169844002608,
+    "agent_test_commands": [
+      {
+        "tool": "cargo test",
+        "command": "/bin/bash -lc 'cd qk-host-controls && export PATH=/workspace/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin:\"$PATH\" && export CARGO_HOME=\"$(mktemp -d \"$TMPDIR/qk-cargo.XXXXXX\")\" && export CARGO_TARGET_DIR=\"$CARGO_HOME/target\" && /workspace/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/cargo test --offline'",
+        "exit_code": 0,
+        "source": "completed_shell_command"
+      }
+    ],
+    "equivalent_cost": 94753.0,
+    "failure": null,
+    "attempt_history": [],
+    "inference_and_orchestration_s": 35.689815109002666,
+    "host_runner_s": 1.3047373009976582,
+    "external_evaluation_s": 7.050700151012279e-05,
+    "metering": {
+      "input_tokens": 304973,
+      "cached_input_tokens": 287104,
+      "output_tokens": 1277,
+      "non_cached_input_tokens": 17869,
+      "cache_write_input_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "counter_availability": {
+        "input_tokens": "AVAILABLE",
+        "cached_input_tokens": "AVAILABLE",
+        "cache_write_input_tokens": "AVAILABLE",
+        "non_cached_input_tokens": "AVAILABLE",
+        "output_tokens": "AVAILABLE",
+        "reasoning_output_tokens": "AVAILABLE",
+        "total_tokens": "AVAILABLE"
+      },
+      "turns": [
+        {
+          "input_tokens": 304973,
+          "cached_input_tokens": 287104,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1277,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "unknown_turns": 0,
+      "unfinished_turns": 0,
+      "complete": true,
+      "total_tokens": 306250,
+      "scope": "CLI-reported valid completed turns; incomplete totals are observed subtotals, not total cost"
+    }
+  },
+  {
+    "cell": "bit-full-width-open_symptom-r1-qk",
+    "project": "traccar",
+    "task": "bit-full-width",
+    "tier": "open_symptom",
+    "arm": "qk",
+    "first_pass": false,
+    "state": "FAIL",
+    "host_state": "TESTS_FAILED",
+    "first": {
+      "state": "OUT_OF_SCOPE"
+    },
+    "final": {
+      "state": "NO_CHANGE"
+    },
+    "project_setup_s": 28.2253259709978,
+    "cell_setup_s": 13.733326902001863,
+    "agent_test_commands": [],
+    "equivalent_cost": 55458.0,
+    "failure": {
+      "reason_code": "HOST_TESTS_FAILED"
+    },
+    "attempt_history": [
+      {
+        "attempt": 0,
+        "state": "TESTS_FAILED",
+        "static_status": "VERIFIED",
+        "host_tests_state": "FAIL",
+        "scope_reason": null,
+        "scope_differences": [],
+        "candidate_sha256": "1ab073083e139d320f828adc46904bf0eb91aa30fcfaa9c98e1382bc6998f158",
+        "diagnostic_signature": "1e8d9c2e392c89e85835022f935261e6e42f6afd749a689331b4888e833b13ca",
+        "next_action": "HOST_TESTS_FAILED",
+        "candidate_directory": "/workspace/job/repo/.qzzar-knowledge/codex-runs/fac64612e80341a3b0abc6df5d2c229c/attempts/00",
+        "metering": {
+          "input_tokens": 29235,
+          "cached_input_tokens": 25344,
+          "output_tokens": 151,
+          "non_cached_input_tokens": 3891,
+          "cache_write_input_tokens": 0,
+          "reasoning_output_tokens": 0,
+          "counter_availability": {
+            "input_tokens": "AVAILABLE",
+            "cached_input_tokens": "AVAILABLE",
+            "cache_write_input_tokens": "AVAILABLE",
+            "non_cached_input_tokens": "AVAILABLE",
+            "output_tokens": "AVAILABLE",
+            "reasoning_output_tokens": "AVAILABLE",
+            "total_tokens": "AVAILABLE"
+          },
+          "turns": [
+            {
+              "input_tokens": 29235,
+              "output_tokens": 151,
+              "cached_input_tokens": 25344,
+              "reasoning_output_tokens": 0,
+              "cache_write_input_tokens": 0
+            }
+          ],
+          "unknown_turns": 0,
+          "unfinished_turns": 0,
+          "complete": true,
+          "total_tokens": 29386,
+          "scope": "CLI-reported valid completed turns; incomplete totals are observed subtotals, not total cost"
+        }
+      },
+      {
+        "attempt": 1,
+        "state": "TESTS_FAILED",
+        "static_status": "VERIFIED",
+        "host_tests_state": "FAIL",
+        "scope_reason": null,
+        "scope_differences": [],
+        "candidate_sha256": "c0365381295e8565d6556e2f41e3cefbb51989d205acd873ce6b4d73affda0f2",
+        "diagnostic_signature": "1e8d9c2e392c89e85835022f935261e6e42f6afd749a689331b4888e833b13ca",
+        "next_action": "HOST_TESTS_FAILED",
+        "candidate_directory": "/workspace/job/repo/.qzzar-knowledge/codex-runs/fac64612e80341a3b0abc6df5d2c229c/attempts/01",
+        "metering": {
+          "input_tokens": 45167,
+          "cached_input_tokens": 44160,
+          "output_tokens": 227,
+          "non_cached_input_tokens": 1007,
+          "cache_write_input_tokens": 0,
+          "reasoning_output_tokens": 0,
+          "counter_availability": {
+            "input_tokens": "AVAILABLE",
+            "cached_input_tokens": "AVAILABLE",
+            "cache_write_input_tokens": "AVAILABLE",
+            "non_cached_input_tokens": "AVAILABLE",
+            "output_tokens": "AVAILABLE",
+            "reasoning_output_tokens": "AVAILABLE",
+            "total_tokens": "AVAILABLE"
+          },
+          "turns": [
+            {
+              "input_tokens": 45167,
+              "output_tokens": 227,
+              "cached_input_tokens": 44160,
+              "reasoning_output_tokens": 0,
+              "cache_write_input_tokens": 0
+            }
+          ],
+          "unknown_turns": 0,
+          "unfinished_turns": 0,
+          "complete": true,
+          "total_tokens": 45394,
+          "scope": "CLI-reported valid completed turns; incomplete totals are observed subtotals, not total cost"
+        }
+      }
+    ],
+    "inference_and_orchestration_s": 43.02459716800149,
+    "host_runner_s": 36.57652988100017,
+    "external_evaluation_s": 0.0020398470005602576,
+    "metering": {
+      "input_tokens": 133766,
+      "cached_input_tokens": 108416,
+      "output_tokens": 751,
+      "non_cached_input_tokens": 25350,
+      "cache_write_input_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "counter_availability": {
+        "input_tokens": "AVAILABLE",
+        "cached_input_tokens": "AVAILABLE",
+        "cache_write_input_tokens": "AVAILABLE",
+        "non_cached_input_tokens": "AVAILABLE",
+        "output_tokens": "AVAILABLE",
+        "reasoning_output_tokens": "AVAILABLE",
+        "total_tokens": "AVAILABLE"
+      },
+      "turns": [
+        {
+          "input_tokens": 29235,
+          "output_tokens": 151,
+          "cached_input_tokens": 25344,
+          "reasoning_output_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 45167,
+          "output_tokens": 227,
+          "cached_input_tokens": 44160,
+          "reasoning_output_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16754,
+          "output_tokens": 95,
+          "cached_input_tokens": 8064,
+          "reasoning_output_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 20528,
+          "output_tokens": 102,
+          "cached_input_tokens": 9984,
+          "reasoning_output_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 22082,
+          "output_tokens": 176,
+          "cached_input_tokens": 20864,
+          "reasoning_output_tokens": 0,
+          "cache_write_input_tokens": 0
+        }
+      ],
+      "unknown_turns": 0,
+      "unfinished_turns": 0,
+      "complete": true,
+      "total_tokens": 134517,
+      "scope": "CLI-reported valid completed turns; incomplete totals are observed subtotals, not total cost",
+      "completed_tokens": 134517,
+      "observed_partial_tokens": 0,
+      "observed_partial_turns": 0,
+      "minimum_observed_tokens": 134517,
+      "unknown_cost": false,
+      "unknown_cost_turns": 0,
+      "observations_scope": "Last valid cumulative update per unfinished turn; a lower bound, never a final cost or additive to a closed turn.",
+      "equivalent_cost": {
+        "schema_version": "qk_cost_accounting_v1",
+        "status": "COMPLETE_WITH_WRITE_COUNTER",
+        "complete": true,
+        "counters": {
+          "input_tokens": 133766,
+          "cached_read_input_tokens": 108416,
+          "cache_write_input_tokens": 0,
+          "non_cached_input_tokens": 25350,
+          "unclassified_non_cached_input_tokens": 25350,
+          "output_tokens": 751,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 134517
+        },
+        "counter_availability": {
+          "input_tokens": "AVAILABLE",
+          "cached_input_tokens": "AVAILABLE",
+          "cache_write_input_tokens": "AVAILABLE",
+          "non_cached_input_tokens": "AVAILABLE",
+          "output_tokens": "AVAILABLE",
+          "reasoning_output_tokens": "AVAILABLE",
+          "total_tokens": "AVAILABLE"
+        },
+        "rates": {
+          "uncached_input": 1.0,
+          "cached_read_input": 0.25,
+          "cache_write_input": 1.25,
+          "output": 4.0
+        },
+        "read_adjusted_equivalent_units": 55458.0,
+        "write_aware_equivalent_units": 55458.0,
+        "scope": "Missing counters remain None/UNAVAILABLE and are never treated as zero."
+      },
+      "phases": {
+        "implementation": {
+          "input_tokens": 74402,
+          "cached_input_tokens": 69504,
+          "output_tokens": 378,
+          "non_cached_input_tokens": 4898,
+          "cache_write_input_tokens": 0,
+          "reasoning_output_tokens": 0,
+          "counter_availability": {
+            "input_tokens": "AVAILABLE",
+            "cached_input_tokens": "AVAILABLE",
+            "cache_write_input_tokens": "AVAILABLE",
+            "non_cached_input_tokens": "AVAILABLE",
+            "output_tokens": "AVAILABLE",
+            "reasoning_output_tokens": "AVAILABLE",
+            "total_tokens": "AVAILABLE"
+          },
+          "turns": [
+            {
+              "input_tokens": 29235,
+              "output_tokens": 151,
+              "cached_input_tokens": 25344,
+              "reasoning_output_tokens": 0,
+              "cache_write_input_tokens": 0
+            },
+            {
+              "input_tokens": 45167,
+              "output_tokens": 227,
+              "cached_input_tokens": 44160,
+              "reasoning_output_tokens": 0,
+              "cache_write_input_tokens": 0
+            }
+          ],
+          "unknown_turns": 0,
+          "unfinished_turns": 0,
+          "complete": true,
+          "total_tokens": 74780,
+          "scope": "CLI-reported valid completed turns; incomplete totals are observed subtotals, not total cost",
+          "completed_tokens": 74780,
+          "observed_partial_tokens": 0,
+          "observed_partial_turns": 0,
+          "minimum_observed_tokens": 74780,
+          "unknown_cost": false,
+          "unknown_cost_turns": 0,
+          "observations_scope": "Last valid cumulative update per unfinished turn; a lower bound, never a final cost or additive to a closed turn."
+        },
+        "discovery": {
+          "input_tokens": 59364,
+          "cached_input_tokens": 38912,
+          "output_tokens": 373,
+          "non_cached_input_tokens": 20452,
+          "cache_write_input_tokens": 0,
+          "reasoning_output_tokens": 0,
+          "counter_availability": {
+            "input_tokens": "AVAILABLE",
+            "cached_input_tokens": "AVAILABLE",
+            "cache_write_input_tokens": "AVAILABLE",
+            "non_cached_input_tokens": "AVAILABLE",
+            "output_tokens": "AVAILABLE",
+            "reasoning_output_tokens": "AVAILABLE",
+            "total_tokens": "AVAILABLE"
+          },
+          "turns": [
+            {
+              "input_tokens": 16754,
+              "output_tokens": 95,
+              "cached_input_tokens": 8064,
+              "reasoning_output_tokens": 0,
+              "cache_write_input_tokens": 0
+            },
+            {
+              "input_tokens": 20528,
+              "output_tokens": 102,
+              "cached_input_tokens": 9984,
+              "reasoning_output_tokens": 0,
+              "cache_write_input_tokens": 0
+            },
+            {
+              "input_tokens": 22082,
+              "output_tokens": 176,
+              "cached_input_tokens": 20864,
+              "reasoning_output_tokens": 0,
+              "cache_write_input_tokens": 0
+            }
+          ],
+          "unknown_turns": 0,
+          "unfinished_turns": 0,
+          "complete": true,
+          "total_tokens": 59737,
+          "scope": "CLI-reported valid completed turns; incomplete totals are observed subtotals, not total cost",
+          "completed_tokens": 59737,
+          "observed_partial_tokens": 0,
+          "observed_partial_turns": 0,
+          "minimum_observed_tokens": 59737,
+          "unknown_cost": false,
+          "unknown_cost_turns": 0,
+          "observations_scope": "Last valid cumulative update per unfinished turn; a lower bound, never a final cost or additive to a closed turn.",
+          "elapsed_s": 12.442464093001036,
+          "purpose": "semantic_pill"
+        }
+      },
+      "corrections": {
+        "input_tokens": 45167,
+        "cached_input_tokens": 44160,
+        "output_tokens": 227,
+        "non_cached_input_tokens": 1007,
+        "cache_write_input_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "counter_availability": {
+          "input_tokens": "AVAILABLE",
+          "cached_input_tokens": "AVAILABLE",
+          "cache_write_input_tokens": "AVAILABLE",
+          "non_cached_input_tokens": "AVAILABLE",
+          "output_tokens": "AVAILABLE",
+          "reasoning_output_tokens": "AVAILABLE",
+          "total_tokens": "AVAILABLE"
+        },
+        "turns": [
+          {
+            "input_tokens": 45167,
+            "output_tokens": 227,
+            "cached_input_tokens": 44160,
+            "reasoning_output_tokens": 0,
+            "cache_write_input_tokens": 0
+          }
+        ],
+        "unknown_turns": 0,
+        "unfinished_turns": 0,
+        "complete": true,
+        "total_tokens": 45394,
+        "scope": "subset of implementation/session totals, not additive",
+        "completed_tokens": 45394,
+        "observed_partial_tokens": 0,
+        "observed_partial_turns": 0,
+        "minimum_observed_tokens": 45394,
+        "unknown_cost": false,
+        "unknown_cost_turns": 0,
+        "observations_scope": "Last valid cumulative update per unfinished turn; a lower bound, never a final cost or additive to a closed turn.",
+        "attempts": 1,
+        "allocated_correction_cap": 1
+      },
+      "phase_roles": {
+        "discovery": "bounded target discovery when native resolution is inconclusive",
+        "implementation": "implementation with the initial packet or existing thread context and bounded supplements"
+      }
+    }
+  }
+]

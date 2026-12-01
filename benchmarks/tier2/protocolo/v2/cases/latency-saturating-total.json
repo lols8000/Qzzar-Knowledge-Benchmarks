@@ -1,0 +1,12 @@
+{
+  "id": "latency-saturating-total",
+  "project": "ai-memory",
+  "path": "crates/ai-memory-core/src/latency.rs",
+  "symbol": "observe",
+  "request": "Em LatencyHistogram.observe(), sature a soma de microssegundos em u64::MAX quando várias observações excederem a capacidade. Preserve as contagens, o enquadramento inclusivo nos buckets e as atualizações atômicas concorrentes. Edite somente o corpo de observe().",
+  "positive_body": "let us = u64::try_from(elapsed.as_micros()).unwrap_or(u64::MAX);\nlet idx = LATENCY_BUCKET_BOUNDS_US.iter().position(|bound| us <= *bound).unwrap_or(BUCKETS - 1);\nself.buckets[idx].fetch_add(1, Ordering::Relaxed);\nlet _ = self.sum_us.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |sum| Some(sum.saturating_add(us)));",
+  "public": "let h = LatencyHistogram::default();\nh.observe(std::time::Duration::from_micros(u64::MAX));\nh.observe(std::time::Duration::from_micros(1));\nlet result = h.snapshot();\nassert_eq!(result.sum_us, u64::MAX);\nassert_eq!(result.count(), 2);",
+  "hidden": "let h = LatencyHistogram::default();\nstd::thread::scope(|scope| {\n    for _ in 0..4 { scope.spawn(|| h.observe(std::time::Duration::from_micros(u64::MAX / 2))); }\n});\nlet result = h.snapshot();\nassert_eq!(result.sum_us, u64::MAX);\nassert_eq!(result.count(), 4);\nassert_eq!(result.buckets.last(), Some(&4));",
+  "params": null,
+  "module": true
+}

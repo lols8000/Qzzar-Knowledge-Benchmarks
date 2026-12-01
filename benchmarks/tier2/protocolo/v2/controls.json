@@ -1,0 +1,138 @@
+[
+  {
+    "id": "bit-full-width",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "Exception in thread \"main\" java.lang.AssertionError\n\tat org.traccar.helper.Probe.check(Probe.java:3)\n\tat org.traccar.helper.Probe.main(Probe.java:5)\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  },
+  {
+    "id": "date-surrounding-space",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "Exception in thread \"main\" java.time.format.DateTimeParseException: Text '  2024-02-29T03:00:00+03:00\t' could not be parsed at index 0\n\tat java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2108)\n\tat java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1936)\n\tat org.traccar.helper.DateUtil.parseDate(DateUtil.java:64)\n\tat org.traccar.helper.Probe.main(Probe.java:5)\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  },
+  {
+    "id": "hex-null",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "Exception in thread \"main\" java.lang.NullPointerException: Cannot invoke \"String.toCharArray()\" because \"<parameter1>\" is null\n\tat org.traccar.helper.StringUtil.containsHex(StringUtil.java:23)\n\tat org.traccar.helper.Probe.main(Probe.java:5)\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  },
+  {
+    "id": "latency-saturating-total",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "\nthread 'main' (28595) panicked at probe.rs:7:1:\nassertion `left == right` failed\n  left: 0\n right: 18446744073709551615\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  },
+  {
+    "id": "marker-blank-delimiter",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "\nthread 'main' (28650) panicked at probe.rs:23:1:\nassertion `left == right` failed\n  left: Some(0)\n right: None\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  },
+  {
+    "id": "minutes-overflow",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "Exception in thread \"main\" java.lang.AssertionError\n\tat org.traccar.helper.Probe.check(Probe.java:3)\n\tat org.traccar.helper.Probe.main(Probe.java:5)\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  },
+  {
+    "id": "reclaim-invalid-size",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "\nthread 'main' (28925) panicked at probe.rs:3:1:\nassertion failed: !reclaim_advised(80_000_000, 64_000_000)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  },
+  {
+    "id": "truncate-small-budget",
+    "baseline": {
+      "state": "FAIL",
+      "stderr": "\nthread 'main' (28976) panicked at probe.rs:23:1:\nassertion `left == right` failed\n  left: \"\"\n right: \"ab\"\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    "positive_public": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_hidden": {
+      "state": "PASS",
+      "stderr": ""
+    },
+    "positive_scope_valid": true,
+    "outside_scope_accepted": false
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "projects": {
+    "ai-memory": {
+      "restored": {
+        "restored": 55,
+        "skipped": 1,
+        "skip_reasons": {
+          "RELATIONS_CHANGED": 1
+        },
+        "reanalysis": {
+          "state": "PENDING",
+          "paths": [
+            "crates/ai-memory-core/locales/en/cli.ftl"
+          ],
+          "affected": {
+            "crates/ai-memory-core/locales/en/cli.ftl": [
+              "RELATIONS_CHANGED"
+            ]
+          },
+          "model_calls": 0
+        },
+        "can_implement": false
+      },
+      "indexed_files": 1323,
+      "database": "/workspace/testes/benchmarks/v2/campaigns/campanha-tier2-v1.3.1-17efabe4/fabric-cache/ai-memory.sqlite3",
+      "revision": "0a05a18803320baf68ebf48b198fd0683ae79fdf",
+      "sha256": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+      "bytes": 266358784,
+      "project_setup_s": 110.56332423600361,
+      "verified_copy_s": 0.9191260120005609,
+      "regenerated": false,
+      "fabric_snap": "/workspace/testes/benchmarks/v2/campaigns/campanha-tier2-v1.3.1-17efabe4/fabric-cache/ai-memory.fabric.snap",
+      "fabric_snap_sha256": "588b7670f04f1b717a7e47cbba087efeb9a6f79b4d49e340aed4cd7f8319bb3f",
+      "fabric_generation_s": 22.332594842002436
+    },
+    "werkzeug": {
+      "restored": {
+        "restored": 76,
+        "skipped": 0,
+        "skip_reasons": {},
+        "reanalysis": {
+          "state": "NOT_NEEDED",
+          "paths": [],
+          "affected": {},
+          "model_calls": 0
+        },
+        "can_implement": false
+      },
+      "indexed_files": 256,
+      "database": "/workspace/testes/benchmarks/v2/campaigns/campanha-tier2-v1.3.1-17efabe4/fabric-cache/werkzeug.sqlite3",
+      "revision": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "sha256": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+      "bytes": 8044544,
+      "project_setup_s": 4.21841432400106,
+      "regenerated": false,
+      "fabric_snap": "/workspace/testes/benchmarks/v2/campaigns/campanha-tier2-v1.3.1-17efabe4/fabric-cache/werkzeug.fabric.snap",
+      "fabric_snap_sha256": "d424ccaadad4f0c567bfca389a8f8d5e2a1ac99f4c4ee68bbcfe21e80b532c4d",
+      "fabric_generation_s": 0.6937039559998084
+    },
+    "traccar": {
+      "restored": {
+        "restored": 109,
+        "skipped": 0,
+        "skip_reasons": {},
+        "reanalysis": {
+          "state": "NOT_NEEDED",
+          "paths": [],
+          "affected": {},
+          "model_calls": 0
+        },
+        "can_implement": false
+      },
+      "indexed_files": 1560,
+      "database": "/workspace/testes/benchmarks/v2/campaigns/campanha-tier2-v1.3.1-17efabe4/fabric-cache/traccar.sqlite3",
+      "revision": "419e0f93785f4ec12e4935c0c61a963eda9a22bc",
+      "sha256": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6",
+      "bytes": 148021248,
+      "project_setup_s": 38.622285956997075,
+      "regenerated": true,
+      "project_setup_timing_status": "MEASURED_IN_DISPOSABLE_REPLAY_ORIGINAL_PRESERVED",
+      "fabric_snap": "/workspace/testes/benchmarks/v2/campaigns/campanha-tier2-v1.3.1-17efabe4/fabric-cache/traccar.fabric.snap",
+      "fabric_snap_sha256": "52861246b1a9894db45b866d19eac260424431d3690f2338de7c1f927b355cd8",
+      "fabric_generation_s": 10.396959985999274
+    }
+  },
+  "groups": [
+    {
+      "tier": "open_symptom",
+      "arm": "pure",
+      "cells": 36,
+      "first_pass": 23,
+      "pass": 23,
+      "input_tokens": 9893079,
+      "cached_input_tokens": 9231488,
+      "non_cached_input_tokens": 661591,
+      "output_tokens": 46664,
+      "total_tokens": 9939743,
+      "equivalent_cost": 3156119.0,
+      "project_setup_s": 153.40402451700174,
+      "cell_setup_s": 264.0378407370081,
+      "inference_and_orchestration_s": 1318.7388788959724,
+      "host_runner_s": 628.0416950170329,
+      "external_evaluation_s": 77.43309350500931
+    },
+    {
+      "tier": "open_symptom",
+      "arm": "qk",
+      "cells": 36,
+      "first_pass": 18,
+      "pass": 23,
+      "input_tokens": 2090988,
+      "cached_input_tokens": 1336704,
+      "non_cached_input_tokens": 754284,
+      "output_tokens": 17926,
+      "total_tokens": 2108914,
+      "equivalent_cost": 1160164.0,
+      "project_setup_s": 153.40402451700174,
+      "cell_setup_s": 372.1541114959764,
+      "inference_and_orchestration_s": 1697.9016170940522,
+      "host_runner_s": 626.1782619099686,
+      "external_evaluation_s": 91.83300370200595
+    }
+  ]
+}

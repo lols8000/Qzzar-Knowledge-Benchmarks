@@ -1,0 +1,12 @@
+{
+  "id": "bit-full-width",
+  "project": "traccar",
+  "path": "src/main/java/org/traccar/helper/BitUtil.java",
+  "symbol": "between",
+  "request": "No overload int de BitUtil.between(), a faixa [0, 32) deve devolver os 32 bits da entrada. Preserve as demais faixas válidas e os outros overloads. Edite somente o corpo do overload int.",
+  "positive_body": "if (from == 0 && to == Integer.SIZE) { return number; }\nreturn (number >> from) & ((1 << to - from) - 1);",
+  "public": "check(BitUtil.between(-2, 0, 32) == -2);\ncheck(BitUtil.between(0x1f, 1, 4) == 7);",
+  "hidden": "for (int value : new int[]{0, 1, -1, Integer.MIN_VALUE, Integer.MAX_VALUE}) {\n    check(BitUtil.between(value, 0, 32) == value);\n    check(BitUtil.between(value, 31, 32) == (value >>> 31));\n}\ncheck(BitUtil.between(511, 3, 3) == 0);",
+  "params": "(int number, int from, int to)",
+  "module": false
+}

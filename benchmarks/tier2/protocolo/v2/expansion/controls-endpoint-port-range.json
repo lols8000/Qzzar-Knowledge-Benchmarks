@@ -1,0 +1,631 @@
+{
+  "baseline": {
+    "state": "FAIL",
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert f({\"SERVER_NAME\":\"local\",\"SERVER_PORT\":\"65536\"}) == (\"local\",None)\nE       AssertionError: assert ('local', 65536) == ('local', None)\nE         \nE         At index 1 diff: 65536 != None\nE         Use -v to get more diff\n\nqk_public/test_contract.py:7: AssertionError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - AssertionError: assert ('l...\n1 failed in 0.17s\n",
+    "elapsed_s": 0.5972430129986606
+  },
+  "public": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n",
+    "elapsed_s": 0.43448424800590146
+  },
+  "hidden": {
+    "state": "PASS",
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n",
+    "elapsed_s": 0.43648392900649924
+  },
+  "scope_positive": true,
+  "outside_rejected": true,
+  "signature_rejected": true,
+  "A": {
+    "state": "NO_CHANGE",
+    "host_tests": null,
+    "failure": {
+      "reason_code": "HOST_TARGET_UNCHANGED"
+    },
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "B": {
+    "state": "APPLIED",
+    "host_tests": {
+      "state": "PASS",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 0,
+          "output": ".                                                                        [100%]\n1 passed in 0.14s\n",
+          "failure_category": null,
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.00024912600201787427,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "4faf36515724a8f88006e803e5a9adedbde1b2263f6fb488332825aa3cde398d",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "passed",
+                "duration_s": 0.00036093800008529797,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "4faf36515724a8f88006e803e5a9adedbde1b2263f6fb488332825aa3cde398d",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.00020572199719026685,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "4faf36515724a8f88006e803e5a9adedbde1b2263f6fb488332825aa3cde398d",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 0,
+            "state": "COMPLETE",
+            "digest": "e4dc0c46311e3a25d6a57315a94759e068b9cd83eefaa3f009086914d6f03c3b"
+          },
+          "output_truncated": false,
+          "elapsed_s": 0.6175286440047785
+        }
+      ],
+      "elapsed_s": 0.6181754019999062,
+      "failure_category": null,
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "APPROVED",
+      "decision_dimensions": {
+        "static_review": "UNKNOWN",
+        "host_tests": "PASS",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": true,
+        "event": "SYMBOLIC_FALLBACK",
+        "accepted": true,
+        "original_static_status": "UNKNOWN",
+        "basis": "host_regression_v1"
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "PASS",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": []
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "d341c9396216487c55be2c16089da456a80fd828ba97079368cafc8be1b846a4",
+        "requirements": [
+          {
+            "id": "90087206126083c3",
+            "text": "Em _get_server() em src/werkzeug/wsgi.py, edite apenas o corpo.",
+            "span": [
+              0,
+              63
+            ],
+            "category": "BEHAVIOR",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          },
+          {
+            "id": "01c7571b44533512",
+            "text": "Ao ler o endereço local fornecido pelo servidor, portas negativas ou maiores que 65535 aparecem como utilizáveis.",
+            "span": [
+              64,
+              177
+            ],
+            "category": "BEHAVIOR",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          },
+          {
+            "id": "4de02c1200316abf",
+            "text": "Preserve o nome e devolva porta ausente nesses casos",
+            "span": [
+              178,
+              230
+            ],
+            "category": "PRESERVATION",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          },
+          {
+            "id": "36e76189d8a9a33e",
+            "text": "zero e 65535 são válidos e a ausência do nome continua indicando endereço ausente.",
+            "span": [
+              232,
+              314
+            ],
+            "category": "BEHAVIOR",
+            "state": "PASS",
+            "method": "HOST_TEST_BACKED_EXECUTION"
+          }
+        ],
+        "state": "PASS",
+        "candidate_digest": "f07db6bfc04e6bbc15580af4c300451c65661a702e0935ad4f89d843817d195b",
+        "context_id": "31c14b7265be402d912f9d380018c0cc",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "0c9fd09b5a96a9a94451a8e573dcbdbcae462cec682b86fa4c6297c9c890b802",
+        "candidate_sha256": "b401e20c317bef066a925aa96ea522cf7ac69580f90f836e00b984ea468f250e"
+      },
+      "approval_basis": "TEST_BACKED",
+      "accepted_domains": [],
+      "static_review_status": "UNKNOWN",
+      "host_test_state": "PASS",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "cd026922bad5c591f2cc9008e9980c7cbb37108399c22bde0f82693f6304d391",
+        "candidate_digest": "f07db6bfc04e6bbc15580af4c300451c65661a702e0935ad4f89d843817d195b",
+        "context_id": "31c14b7265be402d912f9d380018c0cc",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "0c9fd09b5a96a9a94451a8e573dcbdbcae462cec682b86fa4c6297c9c890b802",
+        "host_plan_passed": true,
+        "requirements": [
+          {
+            "requirement_id": "d6b143b4bf01e527",
+            "kind": "PRESERVATION",
+            "category": "PRESERVATION",
+            "analysis_state": "UNKNOWN",
+            "host_examples": "UNLINKED",
+            "scope": "No test-to-requirement inference from a suite pass or name match."
+          }
+        ],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "f07db6bfc04e6bbc15580af4c300451c65661a702e0935ad4f89d843817d195b",
+          "context_id": "31c14b7265be402d912f9d380018c0cc",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "0c9fd09b5a96a9a94451a8e573dcbdbcae462cec682b86fa4c6297c9c890b802",
+          "effective_query_digest": "0f4bfefc200b2d528492fd1699a7b343a52cd6430e5b4613820dc454fcec9041",
+          "candidate_sha256": "b401e20c317bef066a925aa96ea522cf7ac69580f90f836e00b984ea468f250e",
+          "baseline_sha256": "25fe0af1245e925ade694d8380aeea1df72e44b8553fc3a7f84c389feada6235",
+          "query_sha256": "5e70758f7211c1dac5ae454a10f20af671832e51418103a661ff40e2f64c256b",
+          "symbol": "_get_server",
+          "test_result_digest": "f05378cb99f4124b3e384a6c09182c076e3a47b867a7a75d016ecc662d4bf1af",
+          "mandatory_tests_state": "PASS",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "09b3753bc7431c4867a0cfbed950b14425176bb44e61255171d3937069b5011b",
+            "current_ids": []
+          },
+          "requirements": [
+            {
+              "requirement_id": "d6b143b4bf01e527",
+              "kind": "PRESERVATION",
+              "category": "PRESERVATION",
+              "analysis_state": "UNKNOWN",
+              "host_examples": "UNLINKED",
+              "scope": "No test-to-requirement inference from a suite pass or name match."
+            }
+          ],
+          "can_implement": false,
+          "receipt_id": "1c494ebf2c17b8b02716f6303c50553172033cd55c7fcef38c65f4a15148fcba"
+        }
+      },
+      "candidate_sha256": "b401e20c317bef066a925aa96ea522cf7ac69580f90f836e00b984ea468f250e",
+      "candidate_digest": "f07db6bfc04e6bbc15580af4c300451c65661a702e0935ad4f89d843817d195b",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "0c9fd09b5a96a9a94451a8e573dcbdbcae462cec682b86fa4c6297c9c890b802",
+      "context_id": "31c14b7265be402d912f9d380018c0cc",
+      "requirements": [
+        {
+          "text": "Preserve o nome e devolva porta ausente nesses casos",
+          "static_status": "UNKNOWN",
+          "behavioral_coverage": "PASS",
+          "reason": "UNSUPPORTED_PRESERVATION_DOMAIN",
+          "diagnostic": {
+            "state": "UNSUPPORTED",
+            "reason": "UNSUPPORTED_PRESERVATION_DOMAIN"
+          }
+        }
+      ],
+      "health_bar": {
+        "status": "APPROVED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 1,
+        "failed_commands": 0,
+        "plan_complete": true,
+        "all_required_passed": true,
+        "coverage_percent": 100.0,
+        "coverage_state": "MEASURED",
+        "coverage_reason": "DECLARED_REQUIREMENTS_WITH_PASSING_HOST_EXAMPLES",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 1,
+        "target_coverage_percent": 85,
+        "declared_requirements": 1,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": 0.0,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": null,
+    "applied_reference": true
+  },
+  "C": {
+    "state": "TESTS_FAILED",
+    "host_tests": {
+      "state": "FAIL",
+      "reason": null,
+      "commands": [
+        {
+          "cwd": ".",
+          "args": [
+            "-m",
+            "pytest",
+            "-q",
+            "qk_public/test_contract.py"
+          ],
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_contract _________________________________\n\n    def test_contract():\n>       assert f({\"SERVER_NAME\":\"local\",\"SERVER_PORT\":\"65536\"}) == (\"local\",None)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nqk_public/test_contract.py:7: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nenviron = {'SERVER_NAME': 'local', 'SERVER_PORT': '65536'}\n\n    def _get_server(\n        environ: wt.WSGIEnvironment,\n    ) -> tuple[str, int | None] | None:\n>       raise ValueError('unexpected input')\nE       ValueError: unexpected input\n\nsrc/werkzeug/wsgi.py:76: ValueError\n=========================== short test summary info ============================\nFAILED qk_public/test_contract.py::test_contract - ValueError: unexpected input\n1 failed in 0.20s\n",
+          "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+          "test_report": {
+            "schema": "qk_test_report_v1",
+            "collected": [
+              "qk_public/test_contract.py::test_contract"
+            ],
+            "tests": [
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "setup",
+                "outcome": "passed",
+                "duration_s": 0.00028441900212783366,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "4faf36515724a8f88006e803e5a9adedbde1b2263f6fb488332825aa3cde398d",
+                "target_exercised": false,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "call",
+                "outcome": "failed",
+                "duration_s": 0.0005857580035808496,
+                "exception": "ValueError",
+                "frames": [
+                  {
+                    "path": "qk_public/test_contract.py",
+                    "line": 7
+                  },
+                  {
+                    "path": "src/werkzeug/wsgi.py",
+                    "line": 76
+                  }
+                ],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "4faf36515724a8f88006e803e5a9adedbde1b2263f6fb488332825aa3cde398d",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              },
+              {
+                "test_id": "qk_public/test_contract.py::test_contract",
+                "phase": "teardown",
+                "outcome": "passed",
+                "duration_s": 0.0002474709981470369,
+                "exception": null,
+                "frames": [],
+                "source_path": "qk_public/test_contract.py",
+                "source_sha256": "4faf36515724a8f88006e803e5a9adedbde1b2263f6fb488332825aa3cde398d",
+                "target_exercised": true,
+                "member_id": "test_contract"
+              }
+            ],
+            "errors": [],
+            "truncated": false,
+            "returncode": 1,
+            "state": "COMPLETE",
+            "digest": "145ebce8a8da67a2a3925c68aa57fb501b434b818e3cba2df7d8be77660c5031"
+          },
+          "output_truncated": false,
+          "elapsed_s": 0.6219217160032713
+        }
+      ],
+      "elapsed_s": 0.6226821710006334,
+      "failure_category": "TARGET_FUNCTIONAL_FAILURE",
+      "scope": "host-executed structured finite tests on the exact candidate tree"
+    },
+    "failure": null,
+    "scope_diagnostic": null,
+    "review_requirements": null,
+    "post_test_review": {
+      "schema_version": "qk_post_test_review_v1",
+      "status": "BLOCKED",
+      "decision_dimensions": {
+        "static_review": "UNKNOWN",
+        "host_tests": "FAIL",
+        "preservation_evidence": "UNBOUND",
+        "required_behavior": "NOT_APPLICABLE",
+        "behavior_analysis": "UNKNOWN"
+      },
+      "symbolic_fallback": {
+        "invoked": false,
+        "event": null,
+        "accepted": false,
+        "original_static_status": "UNKNOWN",
+        "basis": null
+      },
+      "reason_code": null,
+      "mandatory_test_comparison": {
+        "state": "FAIL",
+        "mandatory": 1,
+        "additional": 0,
+        "missing": [],
+        "altered": [],
+        "not_passed": [
+          [
+            ".",
+            "qk_public/test_contract.py",
+            "test_contract"
+          ]
+        ]
+      },
+      "obligation_matrix": {
+        "schema": "qk_obligation_matrix_v1",
+        "contract_digest": "d341c9396216487c55be2c16089da456a80fd828ba97079368cafc8be1b846a4",
+        "requirements": [
+          {
+            "id": "90087206126083c3",
+            "text": "Em _get_server() em src/werkzeug/wsgi.py, edite apenas o corpo.",
+            "span": [
+              0,
+              63
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "01c7571b44533512",
+            "text": "Ao ler o endereço local fornecido pelo servidor, portas negativas ou maiores que 65535 aparecem como utilizáveis.",
+            "span": [
+              64,
+              177
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "4de02c1200316abf",
+            "text": "Preserve o nome e devolva porta ausente nesses casos",
+            "span": [
+              178,
+              230
+            ],
+            "category": "PRESERVATION",
+            "state": "UNKNOWN",
+            "method": null
+          },
+          {
+            "id": "36e76189d8a9a33e",
+            "text": "zero e 65535 são válidos e a ausência do nome continua indicando endereço ausente.",
+            "span": [
+              232,
+              314
+            ],
+            "category": "BEHAVIOR",
+            "state": "UNKNOWN",
+            "method": null
+          }
+        ],
+        "state": "UNKNOWN",
+        "candidate_digest": "170db435538715f2bdf5720d4a768f64277cf18e8a22f38ad9842912db34fbc7",
+        "context_id": "66a6d03fb66d47b383b2a0a43022727b",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "b4b52ca3d35b97cba1d6faee59bba71bcd2ba29aa62da238f981ec6cb1d1d828",
+        "candidate_sha256": "71108a0f8663f6c9ef96fb72479c83bcc3bf82c99aaa4d4afa9057728c352811"
+      },
+      "approval_basis": null,
+      "accepted_domains": [],
+      "static_review_status": "UNKNOWN",
+      "host_test_state": "FAIL",
+      "required_behavior_state": "NOT_APPLICABLE",
+      "behavior_analysis_state": "UNKNOWN",
+      "requirement_evidence_links": {
+        "schema_version": "qk_behavior_test_links_v1",
+        "binding_state": "BOUND",
+        "context_digest": "cd026922bad5c591f2cc9008e9980c7cbb37108399c22bde0f82693f6304d391",
+        "candidate_digest": "170db435538715f2bdf5720d4a768f64277cf18e8a22f38ad9842912db34fbc7",
+        "context_id": "66a6d03fb66d47b383b2a0a43022727b",
+        "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+        "staged_tree_digest": "b4b52ca3d35b97cba1d6faee59bba71bcd2ba29aa62da238f981ec6cb1d1d828",
+        "host_plan_passed": false,
+        "requirements": [
+          {
+            "requirement_id": "d6b143b4bf01e527",
+            "kind": "PRESERVATION",
+            "category": "PRESERVATION",
+            "analysis_state": "UNKNOWN",
+            "host_examples": "UNLINKED",
+            "scope": "No test-to-requirement inference from a suite pass or name match."
+          }
+        ],
+        "can_implement": false,
+        "evidence_receipt": {
+          "schema": "qk_requirement_receipt_v1",
+          "binding_state": "BOUND",
+          "candidate_digest": "170db435538715f2bdf5720d4a768f64277cf18e8a22f38ad9842912db34fbc7",
+          "context_id": "66a6d03fb66d47b383b2a0a43022727b",
+          "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+          "staged_tree_digest": "b4b52ca3d35b97cba1d6faee59bba71bcd2ba29aa62da238f981ec6cb1d1d828",
+          "effective_query_digest": "0f4bfefc200b2d528492fd1699a7b343a52cd6430e5b4613820dc454fcec9041",
+          "candidate_sha256": "71108a0f8663f6c9ef96fb72479c83bcc3bf82c99aaa4d4afa9057728c352811",
+          "baseline_sha256": "25fe0af1245e925ade694d8380aeea1df72e44b8553fc3a7f84c389feada6235",
+          "query_sha256": "5e70758f7211c1dac5ae454a10f20af671832e51418103a661ff40e2f64c256b",
+          "symbol": "_get_server",
+          "test_result_digest": "7d6749998f861c7f0766bdf73e3cf88ea20e77a13362b31af2c3cbab885857e5",
+          "mandatory_tests_state": "FAIL",
+          "source_proof": {
+            "state": "ABSENT",
+            "digest": null,
+            "method": null
+          },
+          "knowledge": {
+            "state": "EXCLUDED",
+            "context_digest": "09b3753bc7431c4867a0cfbed950b14425176bb44e61255171d3937069b5011b",
+            "current_ids": []
+          },
+          "requirements": [
+            {
+              "requirement_id": "d6b143b4bf01e527",
+              "kind": "PRESERVATION",
+              "category": "PRESERVATION",
+              "analysis_state": "UNKNOWN",
+              "host_examples": "UNLINKED",
+              "scope": "No test-to-requirement inference from a suite pass or name match."
+            }
+          ],
+          "can_implement": false,
+          "receipt_id": "006cfed53c5d373f6211949003e85e8b1c43e976b4e8c65ead804fe0ac085f67"
+        }
+      },
+      "candidate_sha256": "71108a0f8663f6c9ef96fb72479c83bcc3bf82c99aaa4d4afa9057728c352811",
+      "candidate_digest": "170db435538715f2bdf5720d4a768f64277cf18e8a22f38ad9842912db34fbc7",
+      "test_plan_digest": "a0051684877265e80032072e6945f5645a59d92d498994f740f2d86991a4540d",
+      "staged_tree_digest": "b4b52ca3d35b97cba1d6faee59bba71bcd2ba29aa62da238f981ec6cb1d1d828",
+      "context_id": "66a6d03fb66d47b383b2a0a43022727b",
+      "requirements": [
+        {
+          "text": "Preserve o nome e devolva porta ausente nesses casos",
+          "static_status": "UNKNOWN",
+          "behavioral_coverage": "UNKNOWN",
+          "reason": "NO_VERIFIED_TEST_REQUIREMENT_LINK"
+        }
+      ],
+      "health_bar": {
+        "status": "BLOCKED",
+        "required_commands": 1,
+        "executed_commands": 1,
+        "passed_commands": 0,
+        "failed_commands": 1,
+        "plan_complete": true,
+        "all_required_passed": false,
+        "coverage_percent": null,
+        "coverage_state": "NOT_MEASURED",
+        "coverage_reason": "TEST_PASS_RATE_IS_NOT_COVERAGE",
+        "coverage_scope": "finite host-case linkage; not line coverage or universal preservation",
+        "requirements_with_passing_examples": 0,
+        "target_coverage_percent": 85,
+        "declared_requirements": 1,
+        "statically_verified_requirements": 0,
+        "static_requirement_verification_percent": 0.0,
+        "static_requirement_scope": "recognized static obligations only; not behavioral or code coverage",
+        "required_behavior_state": "NOT_APPLICABLE",
+        "required_behavior_scope": "No supported explicit numeric obligation"
+      },
+      "can_implement": false,
+      "limits": "Finite test results are observations, not universal proof or authorization."
+    },
+    "distilled_repair": "REPAIR_REQUIRED: TESTS_FAILED (HOST_TESTS_FAILED)\ntarget: src/werkzeug/wsgi.py\ntest_id: qk_public/test_contract.py::test_contract\nlocation: qk_public/test_contract.py:7 -> src/werkzeug/wsgi.py:76\nexception: ValueError: unexpected input\ntraceback:\n> assert f({\"SERVER_NAME\":\"local\",\"SERVER_PORT\":\"65536\"}) == (\"local\",None)\nqk_public/test_contract.py:7:\n> raise ValueError('unexpected input')\nsrc/werkzeug/wsgi.py:76: ValueError\nApply a surgical fix ONLY inside the authorized target function body under EXACT_FUNCTION_BODY_ONLY in the same checkout (preserve signature, module imports, and existing tests).",
+    "applied_reference": false
+  },
+  "D": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/wsgi.py",
+      "qualified_name": "_get_server",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "OUTSIDE_TARGET_TEXT_CHANGED",
+          "path": "src/werkzeug/wsgi.py",
+          "start_line": 74,
+          "end_line": 88,
+          "baseline_start_line": 73
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  },
+  "signature": {
+    "state": "PROPOSAL_REJECTED",
+    "host_tests": null,
+    "failure": null,
+    "scope_diagnostic": {
+      "schema": "qk_proposal_scope_diagnostic_v1",
+      "reason_code": "HOST_TARGET_BODY_CONTRACT_VIOLATION",
+      "path": "src/werkzeug/wsgi.py",
+      "qualified_name": "_get_server",
+      "allowed_change": "EXACT_FUNCTION_BODY_ONLY",
+      "differences": [
+        {
+          "kind": "TARGET_SIGNATURE_CHANGED",
+          "path": "src/werkzeug/wsgi.py",
+          "start_line": 73,
+          "end_line": 87,
+          "baseline_start_line": 73
+        }
+      ],
+      "can_retry_proposal": true,
+      "can_implement": false
+    },
+    "review_requirements": null,
+    "post_test_review": null,
+    "distilled_repair": null,
+    "applied_reference": false
+  }
+}

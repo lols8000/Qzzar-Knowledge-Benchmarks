@@ -1,0 +1,11 @@
+{
+  "id": "stream-descriptor",
+  "project": "werkzeug",
+  "path": "src/werkzeug/datastructures/file_storage.py",
+  "symbol": "_guess_filename",
+  "params": null,
+  "request": "Em _guess_filename() em src/werkzeug/datastructures/file_storage.py, edite apenas o corpo. Quando um fluxo identifica sua origem por um descritor numérico e nenhum nome foi fornecido, a identificação do arquivo gera uma exceção. Devolva nome ausente para descritores numéricos; um nome explícito deve ter prioridade e pseudônimos entre sinais angulares continuam ignorados.",
+  "positive_body": "    if filename is not None:\n        return fsdecode(filename)\n\n    filename = getattr(stream, \"name\", None)\n\n    if isinstance(filename, int):\n        return None\n\n    if filename is not None:\n        filename = fsdecode(filename)\n\n        # Python names special streams like `<stderr>`, ignore these.\n        if filename.startswith(\"<\") and filename.endswith(\">\"):\n            filename = None\n\n    return filename",
+  "public": "assert f(type(\"S\",(),{\"name\":1})(),None) is None",
+  "hidden": "assert f(type(\"S\",(),{\"name\":-1})(),None) is None\nassert f(type(\"S\",(),{\"name\":3})(),\"a\") == \"a\"\nassert f(type(\"S\",(),{\"name\":\"<stderr>\"})(),None) is None"
+}

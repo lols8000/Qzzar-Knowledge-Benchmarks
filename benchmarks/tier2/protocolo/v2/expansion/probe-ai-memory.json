@@ -1,0 +1,92 @@
+{
+  "project": "ai-memory",
+  "indexed_files": 1323,
+  "index_s": 78.14419458000339,
+  "peak_rss_index_kib": 574368,
+  "packets": [
+    {
+      "bytes": 5996,
+      "ms": 625.4498850030359,
+      "sha256": "a72a751341482b8692ba4d10e84888a90907416e557baa968935dd777facf4c0"
+    },
+    {
+      "bytes": 5996,
+      "ms": 297.87399400083814,
+      "sha256": "a72a751341482b8692ba4d10e84888a90907416e557baa968935dd777facf4c0"
+    }
+  ],
+  "cases": [
+    {
+      "task": "latency-saturating-total",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "crates/ai-memory-core/src/latency.rs",
+      "symbol": "LatencyHistogram::observe",
+      "correct_target": true
+    },
+    {
+      "task": "latency-saturating-total",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "marker-blank-delimiter",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "crates/ai-memory-core/src/routing_snippet.rs",
+      "symbol": "find_marker_line",
+      "correct_target": true
+    },
+    {
+      "task": "marker-blank-delimiter",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "reclaim-invalid-size",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "crates/ai-memory-core/src/fix_lines.rs",
+      "symbol": "reclaim_advised",
+      "correct_target": true
+    },
+    {
+      "task": "reclaim-invalid-size",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "truncate-small-budget",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "crates/ai-memory-core/src/sanitize.rs",
+      "symbol": "truncate_utf8_bytes",
+      "correct_target": true
+    },
+    {
+      "task": "truncate-small-budget",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    }
+  ]
+}

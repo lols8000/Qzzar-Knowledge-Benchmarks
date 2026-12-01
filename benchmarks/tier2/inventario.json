@@ -1,0 +1,36 @@
+{
+  "campaigns": [
+    {
+      "campaign": "campanha-tier2-v1.2.1-6858d163",
+      "engine": "6858d163c37853916eb070b4c7bf1f0072625673",
+      "cells": 72,
+      "complete_receipts": 71
+    },
+    {
+      "campaign": "campanha-tier2-v1.3.1-17efabe4",
+      "engine": "17efabe4323f3deeef9f0f9f795e31b1839d8a98",
+      "cells": 72,
+      "complete_receipts": 72
+    },
+    {
+      "campaign": "campanha-tier2-v1.3.2-53847b98",
+      "engine": "53847b98c5b770d9663232d04e9daec9979d631c",
+      "cells": 72,
+      "complete_receipts": 72
+    },
+    {
+      "campaign": "canario-tier2-v1.3-f1-c3906eac",
+      "engine": "c3906eacdea6899f68972dbf8956e68887768f70",
+      "cells": 8,
+      "complete_receipts": 8
+    },
+    {
+      "campaign": "canario-tier2-v1.3.1-17efabe4",
+      "engine": "17efabe4323f3deeef9f0f9f795e31b1839d8a98",
+      "cells": 8,
+      "complete_receipts": 8
+    }
+  ],
+  "total_cells": 232,
+  "complete_receipts": 231
+}

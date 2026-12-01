@@ -1,0 +1,11 @@
+{
+  "id": "language-padding",
+  "project": "werkzeug",
+  "path": "src/werkzeug/datastructures/accept.py",
+  "symbol": "_normalize_lang",
+  "params": null,
+  "request": "Em _normalize_lang() em src/werkzeug/datastructures/accept.py, edite apenas o corpo. Ao comparar preferências de idioma, espaços ou tabulações nas pontas de uma etiqueta impedem a correspondência. Ignore apenas esses dois caracteres nas pontas e preserve caixa normalizada, subtags e espaços internos.",
+  "positive_body": "    \"\"\"Process a language tag for matching.\"\"\"\n    return _locale_delim_re.split(value.strip(\" \\t\").lower())",
+  "public": "assert f(\" pt_BR\\t\") == [\"pt\", \"br\"]",
+  "hidden": "assert f(\" ES-Mx \") == [\"es\", \"mx\"]\nassert f(\"en US\") == [\"en us\"]\nassert f(\" \") == [\"\"]\nassert f(\"\\nen\") == [\"\\nen\"]"
+}

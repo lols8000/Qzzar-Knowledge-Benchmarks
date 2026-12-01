@@ -6,7 +6,7 @@
 
 Public benchmark evidence · Research preview · Proprietary engine
 
-[Results](#results) · [Methodology](METHODOLOGY.md) · [Data](data/) · [Limitations](LIMITATIONS.md) · [Português](README.pt-BR.md)
+[Results](#results) · [Methodology](METHODOLOGY.md) · [Data](data/) · [Original Tier 2 records](benchmarks/tier2/INDEX.md) · [Limitations](LIMITATIONS.md) · [Português](README.pt-BR.md)
 
 ![Reported Tier 2 token consumption and valid approvals](assets/tier2-results.svg)
 
@@ -27,12 +27,12 @@ Internal, author-reported experiments. These results have not been independently
 | Codex / Python (v1.0.0) | 114/128 | **126/128** | 70.22% |
 | Neon / Python (v1.0.0) | 21/27 | **27/27** | 35.16% |
 | Multilingual Tier 1 (v1.2 / v1.3) | 35/36 | **36/36** | 78.68% |
-| Multilingual Tier 2 (v1.3.0) | 23/36 | 23/36 | **78.78%** |
+| Multilingual Tier 2 (v1.3.2) | 23/36 | 23/36 | **78.78%** |
 | Tier 2 pooled, three campaigns | 65/108 | 74/108 | Not reported |
 
 Tier 1 refers to targeted edits; Tier 2 refers to open-ended symptoms without a file hint. Reported public third-party repositories: Werkzeug (Python), ai-memory (Rust) and Traccar (Java). The pooled row includes the latest Tier 2 campaign; it is not additional independent evidence.
 
-### v1.3.0 — Open-ended tasks
+### v1.3.2 — Open-ended tasks (53847b98)
 
 | Metric | Standalone Codex | Codex + QK | Change |
 |---|---:|---:|---:|
@@ -44,7 +44,7 @@ Tier 1 refers to targeted edits; Tier 2 refers to open-ended symptoms without a 
 | Final out-of-scope outcomes | 11 | 0 | 11 fewer |
 | Summed elapsed time | Reference | +21.84% | Slower |
 
-The QK arm includes discovery, implementation and repair tokens. Equal approval counts do not establish statistical equivalence. Token savings are not monetary savings: a normalized illustration using uncached input, cached input and output weights of 1, 0.1 and 8 yields a 47.33% reduction, not an actual invoice. The overview separately reports a 63.24% equivalent-cost metric whose formula was not supplied.
+The QK arm includes discovery, implementation and repair tokens. Equal approval counts do not establish statistical equivalence. Token savings are not monetary savings: a normalized illustration using uncached input, cached input and output weights of 1, 0.1 and 8 yields a 47.33% reduction, not an actual invoice. The frozen protocol uses weights 1, 0.25 and 4 respectively and reports equivalent cost 3,156,119 vs 1,160,164 (−63.24%). Neither weighting is an actual invoice. QK first-pass approvals were 18/36, increasing to 23/36 after repair; standalone first-pass and final were 23/36. Eleven intermediate QK out-of-scope proposals were preserved, with zero final outcomes of that type.
 
 ### Negative results matter
 
@@ -55,7 +55,7 @@ An earlier separate 384-attempt study (16 tasks × eight repetitions × three ar
 | Artifact | Purpose |
 |---|---|
 | [Campaign summary](data/campaign-summary.csv) | Reported release comparisons |
-| [Tier 2 token totals](data/tier2-v1.3.0.csv) | Exact aggregate counts |
+| [Tier 2 token totals](data/tier2-v1.3.2.csv) | Exact aggregate counts |
 | [Tier 2 project results](data/tier2-projects.csv) | Heterogeneous outcomes by repository |
 | [Historical patch campaign](data/historical-c4.38.1-patch.csv) | Earlier results, including failures |
 | [Methodology](METHODOLOGY.md) | Protocol and metric definitions |
@@ -67,7 +67,15 @@ An earlier separate 384-attempt study (16 tasks × eight repetitions × three ar
 python analysis/verify.py
 ```
 
-The initial package contains aggregate transcriptions, not per-attempt receipts, frozen tasks, patches, evaluators or the executable engine. The verification script checks arithmetic and file integrity, not experimental authenticity or independent reproducibility.
+The [Tier 2 evidence release](benchmarks/tier2/INDEX.md) adds original campaign records for 232 cells (231 complete receipts), reviewed per-attempt receipts, frozen task specifications, upstream commits, checksums and report arithmetic verification. It includes 216 official attempts and 16 transition canary attempts. The engine, raw traces, candidate patches and unlicensed harness sources remain private. The original report labels commit 53847b98 as v1.3.2; the earlier overview and initial public post used v1.3.0 for these same metrics. The version label has been corrected without changing the results.
+
+```bash
+cd benchmarks/tier2
+sha256sum -c SHA256SUMS
+python3 verificar_relatorios.py .
+```
+
+These checks establish internal consistency of the recorded data, not experimental authenticity or independent reproducibility.
 
 ## Research questions
 

@@ -1,0 +1,12 @@
+{
+  "id": "reclaim-invalid-size",
+  "project": "ai-memory",
+  "path": "crates/ai-memory-core/src/fix_lines.rs",
+  "symbol": "reclaim_advised",
+  "request": "Em reclaim_advised(), trate espaço recuperável maior que o tamanho do banco como medição inválida e retorne false. Mantenha os limites existentes e aceite a igualdade quando superar os mínimos. Restrinja a mudança ao corpo de reclaim_advised().",
+  "positive_body": "if database_bytes == 0 || reclaimable_bytes > database_bytes { return false; }\nlet pct = (reclaimable_bytes as f64 / database_bytes as f64) * 100.0;\npct >= RECLAIM_ADVICE_PCT && reclaimable_bytes >= RECLAIM_ADVICE_MIN_BYTES",
+  "public": "assert!(!reclaim_advised(80_000_000, 64_000_000));\nassert!(reclaim_advised(80_000_000, 80_000_000));",
+  "hidden": "assert!(!reclaim_advised(u64::MAX, u64::MAX - 1));\nassert!(!reclaim_advised(63_000_000, 63_000_000));\nassert!(reclaim_advised(80_000_000, 280_000_000));\nassert!(!reclaim_advised(80_000_000, 400_000_001));\nassert!(!reclaim_advised(0, 0));",
+  "params": null,
+  "module": true
+}

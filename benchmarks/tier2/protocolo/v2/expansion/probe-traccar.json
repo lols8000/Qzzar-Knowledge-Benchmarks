@@ -1,0 +1,92 @@
+{
+  "project": "traccar",
+  "indexed_files": 1560,
+  "index_s": 30.142591992000234,
+  "peak_rss_index_kib": 261896,
+  "packets": [
+    {
+      "bytes": 5993,
+      "ms": 72.25719899724936,
+      "sha256": "711d38b34438f42b1b13ef6367746b2282d96af4fda8345be354c020fab107ef"
+    },
+    {
+      "bytes": 5993,
+      "ms": 68.24303299799794,
+      "sha256": "711d38b34438f42b1b13ef6367746b2282d96af4fda8345be354c020fab107ef"
+    }
+  ],
+  "cases": [
+    {
+      "task": "bit-full-width",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/main/java/org/traccar/helper/BitUtil.java",
+      "symbol": "BitUtil.between(int,int,int)",
+      "correct_target": true
+    },
+    {
+      "task": "bit-full-width",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "date-surrounding-space",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/main/java/org/traccar/helper/DateUtil.java",
+      "symbol": "DateUtil.parseDate(String)",
+      "correct_target": true
+    },
+    {
+      "task": "date-surrounding-space",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "hex-null",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/main/java/org/traccar/helper/StringUtil.java",
+      "symbol": "StringUtil.containsHex(String)",
+      "correct_target": true
+    },
+    {
+      "task": "hex-null",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    },
+    {
+      "task": "minutes-overflow",
+      "tier": "surgical",
+      "pill_invoked": false,
+      "reason": "UNIQUE_CURRENT_DECLARATION",
+      "path": "src/main/java/org/traccar/helper/UnitsConverter.java",
+      "symbol": "UnitsConverter.msFromMinutes(long)",
+      "correct_target": true
+    },
+    {
+      "task": "minutes-overflow",
+      "tier": "open_symptom",
+      "pill_invoked": true,
+      "reason": "NO_UNIQUE_CURRENT_FUNCTION",
+      "path": null,
+      "symbol": null,
+      "correct_target": false
+    }
+  ]
+}

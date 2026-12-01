@@ -1,0 +1,244 @@
+[
+  {
+    "task": "language-padding",
+    "starts": 1,
+    "thread_ids": [
+      "01a22902-ec87-7e90-934b-4ccb57a2fd1a"
+    ],
+    "same_thread": true,
+    "select_calls": 2,
+    "recorded": 2,
+    "fallback": 0,
+    "discovery_denials": 0,
+    "implementation_denials": 0,
+    "forbidden": 0,
+    "last_pill_cache": {
+      "input_tokens": 19795,
+      "output_tokens": 160,
+      "cached_input_tokens": 17152,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_first_sample": {
+      "input_tokens": 15374,
+      "output_tokens": 110,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_cache": {
+      "input_tokens": 30882,
+      "output_tokens": 152,
+      "cached_input_tokens": 25088,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "rediscoveries": 0,
+    "rediscovery_totals": null,
+    "rediscovery_exact": null,
+    "rediscovery_last_cache": {},
+    "t2_cache": {},
+    "fabric": [
+      {
+        "event": "fabric",
+        "method": "load",
+        "source": "sqlite",
+        "preexisting": false,
+        "generated": true,
+        "elapsed_ms": 869.3069399996602
+      },
+      {
+        "event": "fabric",
+        "method": "load",
+        "source": "sqlite",
+        "preexisting": true,
+        "generated": false,
+        "elapsed_ms": 892.6539259991841
+      }
+    ]
+  },
+  {
+    "task": "endpoint-port-range",
+    "starts": 2,
+    "thread_ids": [
+      "01a22903-5180-72b1-aa06-813d812dcd5e",
+      "01a22903-ada1-7831-b3db-d31afb51eabd"
+    ],
+    "same_thread": true,
+    "select_calls": 6,
+    "recorded": 6,
+    "fallback": 0,
+    "discovery_denials": 0,
+    "implementation_denials": 0,
+    "forbidden": 0,
+    "last_pill_cache": {
+      "input_tokens": 22352,
+      "output_tokens": 168,
+      "cached_input_tokens": 20352,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_first_sample": {
+      "input_tokens": 16972,
+      "output_tokens": 231,
+      "cached_input_tokens": 11136,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_cache": {
+      "input_tokens": 34199,
+      "output_tokens": 274,
+      "cached_input_tokens": 27904,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "rediscoveries": 1,
+    "rediscovery_totals": [
+      57283,
+      57859,
+      67182,
+      182324
+    ],
+    "rediscovery_exact": true,
+    "rediscovery_last_cache": {
+      "input_tokens": 22143,
+      "output_tokens": 146,
+      "cached_input_tokens": 20480,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t2_cache": {
+      "input_tokens": 32539,
+      "output_tokens": 170,
+      "cached_input_tokens": 27008,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "fabric": [
+      {
+        "event": "fabric",
+        "method": "load",
+        "source": "sqlite",
+        "preexisting": false,
+        "generated": true,
+        "elapsed_ms": 940.004976997443
+      },
+      {
+        "event": "fabric",
+        "method": "load",
+        "source": "sqlite",
+        "preexisting": true,
+        "generated": false,
+        "elapsed_ms": 1016.7152829999395
+      }
+    ]
+  },
+  {
+    "task": "truncate-small-budget",
+    "starts": 1,
+    "thread_ids": [
+      "01a22904-bd11-7c53-963a-4d62871f71ec"
+    ],
+    "same_thread": true,
+    "select_calls": 1,
+    "recorded": 1,
+    "fallback": 0,
+    "discovery_denials": 0,
+    "implementation_denials": 0,
+    "forbidden": 0,
+    "last_pill_cache": {
+      "input_tokens": 17091,
+      "output_tokens": 162,
+      "cached_input_tokens": 8320,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_first_sample": {
+      "input_tokens": 12455,
+      "output_tokens": 204,
+      "cached_input_tokens": 8448,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_cache": {
+      "input_tokens": 25138,
+      "output_tokens": 252,
+      "cached_input_tokens": 20736,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "rediscoveries": 0,
+    "rediscovery_totals": null,
+    "rediscovery_exact": null,
+    "rediscovery_last_cache": {},
+    "t2_cache": {},
+    "fabric": [
+      {
+        "event": "fabric",
+        "method": "load",
+        "source": "sqlite",
+        "preexisting": false,
+        "generated": true,
+        "elapsed_ms": 24768.890636001743
+      },
+      {
+        "event": "fabric",
+        "method": "load",
+        "source": "sqlite",
+        "preexisting": true,
+        "generated": false,
+        "elapsed_ms": 26198.758972001087
+      }
+    ]
+  },
+  {
+    "task": "bit-full-width",
+    "starts": 1,
+    "thread_ids": [
+      "01a22905-0b2d-7141-89ea-f0bd9d81a922"
+    ],
+    "same_thread": true,
+    "select_calls": 3,
+    "recorded": 3,
+    "fallback": 0,
+    "discovery_denials": 0,
+    "implementation_denials": 0,
+    "forbidden": 0,
+    "last_pill_cache": {
+      "input_tokens": 22082,
+      "output_tokens": 176,
+      "cached_input_tokens": 20864,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_first_sample": {
+      "input_tokens": 14555,
+      "output_tokens": 101,
+      "cached_input_tokens": 11008,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "t1_cache": {
+      "input_tokens": 29235,
+      "output_tokens": 151,
+      "cached_input_tokens": 25344,
+      "reasoning_output_tokens": 0,
+      "cache_write_input_tokens": 0
+    },
+    "rediscoveries": 0,
+    "rediscovery_totals": null,
+    "rediscovery_exact": null,
+    "rediscovery_last_cache": {},
+    "t2_cache": {},
+    "fabric": [
+      {
+        "event": "fabric",
+        "method": "load",
+        "source": "sqlite",
+        "preexisting": false,
+        "generated": true,
+        "elapsed_ms": 10222.863566999877
+      }
+    ]
+  }
+]

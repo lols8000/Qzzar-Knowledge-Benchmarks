@@ -1,0 +1,23 @@
+{
+  "QK": {
+    "url": "https://github.com/lols8000/Qzzar-Knowledge",
+    "commits": [
+      "17efabe4323f3deeef9f0f9f795e31b1839d8a98",
+      "53847b98c5b770d9663232d04e9daec9979d631c",
+      "6858d163c37853916eb070b4c7bf1f0072625673",
+      "c3906eacdea6899f68972dbf8956e68887768f70"
+    ]
+  },
+  "werkzeug": {
+    "url": "https://github.com/pallets/werkzeug",
+    "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f"
+  },
+  "ai-memory": {
+    "url": "https://github.com/akitaonrails/ai-memory",
+    "commit": "0a05a18803320baf68ebf48b198fd0683ae79fdf"
+  },
+  "traccar": {
+    "url": "https://github.com/traccar/traccar",
+    "commit": "419e0f93785f4ec12e4935c0c61a963eda9a22bc"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "truncate-small-budget",
+  "project": "ai-memory",
+  "path": "crates/ai-memory-core/src/sanitize.rs",
+  "symbol": "truncate_utf8_bytes",
+  "request": "Em truncate_utf8_bytes(), quando o texto exceder um orçamento menor que os três bytes da reticência, devolva o maior prefixo UTF-8 completo que caiba sem reticência. Preserve o comportamento para orçamentos maiores e textos que já cabem. Edite apenas o corpo.",
+  "positive_body": "if input.len() <= max { return input.to_string(); }\nlet ellipsis = '…';\nlet suffix = if max < ellipsis.len_utf8() { \"\" } else { \"…\" };\nlet limit = max - suffix.len();\nlet mut end = limit;\nwhile !input.is_char_boundary(end) { end -= 1; }\nformat!(\"{}{}\", &input[..end], suffix)",
+  "public": "assert_eq!(truncate_utf8_bytes(\"abc\", 2), \"ab\");\nassert_eq!(truncate_utf8_bytes(\"éx\", 2), \"é\");",
+  "hidden": "assert_eq!(truncate_utf8_bytes(\"🙂a\", 2), \"\");\nassert_eq!(truncate_utf8_bytes(\"hello\", 0), \"\");\nassert_eq!(truncate_utf8_bytes(\"hello\", 3), \"…\");\nassert_eq!(truncate_utf8_bytes(\"éclair\", 5), \"é…\");\nassert_eq!(truncate_utf8_bytes(\"é\", 2), \"é\");",
+  "params": null,
+  "module": false
+}

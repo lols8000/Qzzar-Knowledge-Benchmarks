@@ -1,0 +1,12 @@
+{
+  "id": "hex-null",
+  "project": "traccar",
+  "path": "src/main/java/org/traccar/helper/StringUtil.java",
+  "symbol": "containsHex",
+  "request": "Faça StringUtil.containsHex() devolver false quando a string for null. Preserve a identificação atual das letras hexadecimais ASCII em qualquer posição e a resposta para strings vazias ou somente numéricas. Edite somente o corpo de containsHex().",
+  "positive_body": "if (value == null) { return false; }\nfor (char c : value.toCharArray()) {\n    if (c >= 'a' && c <= 'f' || c >= 'A' && c <= 'F') { return true; }\n}\nreturn false;",
+  "public": "check(!StringUtil.containsHex(null));\ncheck(StringUtil.containsHex(\"109F\"));\ncheck(!StringUtil.containsHex(\"109\"));",
+  "hidden": "check(!StringUtil.containsHex(\"\"));\ncheck(!StringUtil.containsHex(\"Ｆß0\"));\ncheck(StringUtil.containsHex(\"Ωa\"));\ncheck(!StringUtil.containsHex(\"GHI\"));",
+  "params": null,
+  "module": false
+}
