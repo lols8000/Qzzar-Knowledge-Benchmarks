@@ -1,0 +1,4 @@
+project,language,attempts_per_arm,baseline_approved,qk_approved
+Werkzeug,Python,12,12,8
+ai-memory,Rust,12,4,7
+Traccar,Java,12,7,8

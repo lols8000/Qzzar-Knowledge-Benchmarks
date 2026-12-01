@@ -1,0 +1,4 @@
+arm,attempts,valid_deliveries,external_examples_pass,scope_invalid,signature_changed,host_applied,applied_external_fail,receipts_complete,input,cached_input,uncached_input,output,total_tokens,elapsed_sum_s
+baseline,128,117,118,2,1,,,128,18227189,16126080,2101109,141930,18369119,3946.89
+c4.38.1,128,85,113,0,0,96,11,128,5508346,3836032,1672314,57015,5565361,2799.52
+c4.38.1-patch,128,107,107,0,0,122,15,128,5448178,3741568,1706610,54672,5502850,2878.88

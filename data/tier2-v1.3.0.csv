@@ -1,0 +1,3 @@
+arm,attempts,approved,cached_input,uncached_input,output,total_tokens,final_out_of_scope
+baseline,36,23,9231488,661591,46664,9939743,11
+qk,36,23,1336704,754284,17926,2108914,0

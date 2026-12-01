@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this evidence repository when discussing the reported benchmarks."
+title: "Qzzar-Knowledge: Public Benchmark Evidence"
+authors:
+  - name: "Qzzar-Knowledge"
+version: "0.1.0"
+type: dataset
+repository-code: "https://github.com/lols8000/Qzzar-Knowledge-Benchmarks"
+abstract: "Author-reported aggregate benchmark evidence for structural context engineering and implementation governance in AI coding agents. The engine is proprietary."
+keywords:
+  - coding agents
+  - context engineering
+  - software engineering
+  - benchmarking
