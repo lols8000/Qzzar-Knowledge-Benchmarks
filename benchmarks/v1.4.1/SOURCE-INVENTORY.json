@@ -1,0 +1,65 @@
+{
+  "source_commit": "fc37a8f4bae11c03560060df3ab70f417add95a2",
+  "scope": "Private source repository Qzzar-Knowledge; benchmark evidence only. No engine code or private project source.",
+  "originals": [
+    {
+      "path": "benchmarks/runs/v1.4.1-codex-tier2-r1/REPORT.md",
+      "git_blob_sha": "d7b78c7dd0497cb955e841c4e1237cc6761875d5",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-codex-tier2-r1/REPORT.md",
+      "transformed": false
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-codex-tier2-r1/summary.json",
+      "git_blob_sha": "2eef656582eae1927cd5d3be52075464874d0f10",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-codex-tier2-r1/summary.json",
+      "transformed": false
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-codex-tier2-r1/manifest.json",
+      "git_blob_sha": "56cb890facbd95826776a672555ee92be84437ef",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-codex-tier2-r1/manifest.json",
+      "transformed": false
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-codex-tier2-r1/offline-v14-scale.json",
+      "git_blob_sha": "63e869ee2a5c33d2efed8477812a8a6681484551",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-codex-tier2-r1/offline-v14-scale.json",
+      "transformed": false
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-neon-v7/REPORT.md",
+      "git_blob_sha": "0df71a845e96554a14d10fbfab54e694d9d38c44",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-neon-v7/REPORT.md",
+      "transformed": false
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-neon-v7/summary.json",
+      "git_blob_sha": "a5415139193da5ee1944bee420bbf7b0f098da9e",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-neon-v7/summary.json",
+      "transformed": false
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-neon-v7/manifest.json",
+      "git_blob_sha": "7db0d40826e7b410b334401cf46c4577577419a7",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-neon-v7/manifest-public.json",
+      "transformed": true
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-neon-v7/report-verification.json",
+      "git_blob_sha": "c0a895f82b428bbbe85c66d2e618081478394605",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-neon-v7/report-verification.json",
+      "transformed": false
+    },
+    {
+      "path": "benchmarks/runs/v1.4.1-neon-v7/task-results.csv",
+      "git_blob_sha": "4356798b1147a9d602810884ad0869c06817eaf9",
+      "public_path": "benchmarks/v1.4.1/v1.4.1-neon-v7/task-results.csv",
+      "transformed": false
+    }
+  ],
+  "missing": [
+    "Codex individual cells and receipts",
+    "Neon cells.json and failure-diagnostics.json (referenced in original report but not available in the source directory)",
+    "Raw traces, candidate patches, proprietary engine, executable evaluator and full Neon manifest"
+  ]
+}

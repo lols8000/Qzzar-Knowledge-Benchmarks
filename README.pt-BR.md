@@ -2,6 +2,30 @@
 
 [English](README.md) · [Dados](data/) · [Registros originais Tier 2](benchmarks/tier2/INDEX.md) · [Metodologia](METHODOLOGY.md) · [Limitações](LIMITATIONS.md)
 
+[Atualização v1.4.1 — relatório visual](benchmarks/v1.4.1/README.pt-BR.md)
+
+![Resultados v1.4.1](assets/v1.4.1-agent-results.svg)
+
+## Novos resultados — v1.4.1
+
+| Métrica | Neon v7 | Codex Tier 2 r1 |
+|---|---:|---:|
+| Aprovações finais, puro → QK | 22/27 → 27/27 | 7/12 → 8/12 |
+| Tokens totais | −63,53% | −67,74% |
+| Entrada sem cache | −28,04% | +19,96% |
+| Custo ponderado | −48,15% | −46,10% |
+| Tempo somado | −29,39% | +37,07% |
+
+![Vantagens e desvantagens](assets/v1.4.1-tradeoffs.svg)
+
+São 117 tentativas nas duas campanhas, com recibos completos reportados, mas sem auditoria de cada recibo nesta publicação. No Neon todos os braços passaram nos exemplos externos; a diferença de aprovação é de escopo. No Codex, QK teve 6/12 aprovações iniciais vs. 7/12 do puro. Políticas de reparo diferentes; apenas uma repetição por tarefa no Codex. O custo ponderado não é preço real.
+
+![Runtime local](assets/v1.4.1-runtime.svg)
+
+O IPC aquecido mostrou acelerações locais de 21,8× a 189,9× sobre SQLite frio; não representam a velocidade de toda a sessão do agente. Consulte as [amostras, relatórios e limitações](benchmarks/v1.4.1/README.pt-BR.md).
+
+## Resultados históricos
+
 ![Resultados Tier 2](assets/tier2-results.svg)
 
 O QK é uma tecnologia proprietária de engenharia de contexto estrutural, memória persistente e governança de implementação para agentes de programação. A hipótese é reduzir processamento redundante e melhorar a qualidade do contexto mediante mecanismos verificáveis.

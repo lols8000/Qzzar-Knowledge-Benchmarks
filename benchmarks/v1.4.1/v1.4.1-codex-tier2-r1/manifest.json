@@ -1,0 +1,39 @@
+{
+  "engine_commits": {
+    "pure": "53847b98c5b770d9663232d04e9daec9979d631c",
+    "v14": "3fc43acc7ecffc7acb31765dc47dec4495e36d98",
+    "v141": "21b55eaf7ce54f6f287ac4e4e37d7236161afacb"
+  },
+  "runner_sha256": "0843e8a50cfbe7243f5fe1a1eeca6bfd69911fae1a91b32b33a9f19d7e151aac",
+  "temporary_driver_sha256": "7bbc0d009393c3524659016f8ca001a1105735f42dcd601dc8bf097d0cb87386",
+  "suite_sha256": "8db9c3233d0d590b3ff7e215d7d7530b5028a7b9367ca3429ca719e31195ef53",
+  "external_ai_memory": false,
+  "base_commit": "1faacb580ccf15ca3ed3478ca447e3779dce5523",
+  "mode": "open_symptom",
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "repetitions": 1,
+  "cells": 36,
+  "max_corrections": {
+    "pure": 0,
+    "v14": 1,
+    "v141": 1
+  },
+  "original_sqlite_sha256": {
+    "ai-memory": "9cd2972a2313197cd2feeb2c808c8c4037067cfa96ec99deaf7b8c6c70805c77",
+    "werkzeug": "9ec199d780eab1aafbb4da4ac44761f12b5a682ae3a6facaa66139ef3ae9d75c",
+    "traccar": "3ae5b34bd678349d82b3258a5061d8cf9a2f9b3cbe408bfffc78ecb8f3ebe8a6"
+  },
+  "sidecar_sha256": {
+    "v14": {
+      "werkzeug": "0fce7c73eef9f7ade35b354127dca7ccda3ea0a7cc0f4e87c7d804ace2d8aba6",
+      "traccar": "4cab195e786574412219566cd6b0bd7faa9524044df275a5c12bd27215e31437",
+      "ai-memory": "2804a059295822dc7d39ca7866bc96628c6052c682425d0c8f0ec019e6982478"
+    },
+    "v141": {
+      "traccar": "4cab195e786574412219566cd6b0bd7faa9524044df275a5c12bd27215e31437",
+      "werkzeug": "0fce7c73eef9f7ade35b354127dca7ccda3ea0a7cc0f4e87c7d804ace2d8aba6",
+      "ai-memory": "2804a059295822dc7d39ca7866bc96628c6052c682425d0c8f0ec019e6982478"
+    }
+  }
+}

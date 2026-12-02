@@ -1,5 +1,7 @@
 # Tier 2 — original campaign records
 
+**New:** [v1.4.1 update](../v1.4.1/README.md), including Codex Tier 2 r1, Neon v7 and offline measurements. Kept separate from the original evidence below.
+
 **216 official attempts + 16 transition canary attempts = 232 recorded cells; 231 complete metering receipts.** All five arithmetic audits passed locally on the received archive. Original campaign records and reviewed receipts are preserved; no inference or evaluator was rerun.
 
 | Campaign | Standalone final | QK final | Complete receipts |

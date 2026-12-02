@@ -1,0 +1,2384 @@
+{
+  "schema_version": "qk_benchmark_summary_v2",
+  "campaign_id": "campanha-suite-completa-9tarefas-v7-v14-vs-v141",
+  "expected": 81,
+  "recorded": 81,
+  "complete": true,
+  "arms": [
+    {
+      "id": "neon-puro",
+      "kind": "pure",
+      "label": "Neon puro",
+      "max_corrections": 0,
+      "qk_ref": null
+    },
+    {
+      "id": "v1.4",
+      "kind": "qk",
+      "label": "QK v1.4 (resident RAM)",
+      "max_corrections": 1,
+      "qk_ref": "origin/v1.4"
+    },
+    {
+      "id": "v1.4.1",
+      "kind": "qk",
+      "label": "QK v1.4.1 (daemon IPC)",
+      "max_corrections": 1,
+      "qk_ref": "origin/v1.4.1"
+    }
+  ],
+  "projects": [
+    "qproxy",
+    "qzzarsend",
+    "autopsexec"
+  ],
+  "non_core_projects": [
+    "autopsexec",
+    "qproxy",
+    "qzzarsend"
+  ],
+  "tasks": [
+    "ascii_rule_hosts",
+    "malformed_header_line",
+    "quick_reply_malformed_entry",
+    "view_once_text",
+    "inf_anchor",
+    "literal_quotes",
+    "retry_schedule",
+    "dns_empty_labels",
+    "integer_nonfinite"
+  ],
+  "correction_manifest": {
+    "participants": {
+      "neon-puro": {
+        "allocated_correction_cap": 0,
+        "policy": "zero correções automáticas"
+      },
+      "v1.4": {
+        "allocated_correction_cap": 1,
+        "policy": "até 1 reparo condicional em cache"
+      },
+      "v1.4.1": {
+        "allocated_correction_cap": 1,
+        "policy": "até 1 reparo condicional em cache"
+      }
+    },
+    "header": "neon-puro: zero correções automáticas; v1.4: até 1 reparo condicional em cache; v1.4.1: até 1 reparo condicional em cache",
+    "all_zero": false
+  },
+  "overall": {
+    "Neon puro": {
+      "sessions": 27,
+      "accepted": 22,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 22,
+        "PROPOSAL_REJECTED": 5
+      },
+      "host_states": {
+        "None": 27
+      },
+      "scope_invalid": 5,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 3779215,
+      "elapsed_s": 1588.05,
+      "input_tokens": 3715380,
+      "cached_input_tokens": 3008470,
+      "non_cached_input_tokens": 706910,
+      "output_tokens": 63835,
+      "total_tokens": 3779215
+    },
+    "QK v1.4 (resident RAM)": {
+      "sessions": 27,
+      "accepted": 27,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 27
+      },
+      "host_states": {
+        "APPLIED": 27
+      },
+      "scope_invalid": 0,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 1423450,
+      "elapsed_s": 1093.62,
+      "input_tokens": 1377380,
+      "cached_input_tokens": 895337,
+      "non_cached_input_tokens": 482043,
+      "output_tokens": 46070,
+      "total_tokens": 1423450
+    },
+    "QK v1.4.1 (daemon IPC)": {
+      "sessions": 27,
+      "accepted": 27,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 27
+      },
+      "host_states": {
+        "APPLIED": 27
+      },
+      "scope_invalid": 0,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 1378405,
+      "elapsed_s": 1121.39,
+      "input_tokens": 1334990,
+      "cached_input_tokens": 826307,
+      "non_cached_input_tokens": 508683,
+      "output_tokens": 43415,
+      "total_tokens": 1378405
+    }
+  },
+  "complete_only_subtotal": {
+    "Neon puro": {
+      "sessions": 27,
+      "accepted": 22,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 22,
+        "PROPOSAL_REJECTED": 5
+      },
+      "host_states": {
+        "None": 27
+      },
+      "scope_invalid": 5,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 3779215,
+      "elapsed_s": 1588.05,
+      "input_tokens": 3715380,
+      "cached_input_tokens": 3008470,
+      "non_cached_input_tokens": 706910,
+      "output_tokens": 63835,
+      "total_tokens": 3779215
+    },
+    "QK v1.4 (resident RAM)": {
+      "sessions": 27,
+      "accepted": 27,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 27
+      },
+      "host_states": {
+        "APPLIED": 27
+      },
+      "scope_invalid": 0,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 1423450,
+      "elapsed_s": 1093.62,
+      "input_tokens": 1377380,
+      "cached_input_tokens": 895337,
+      "non_cached_input_tokens": 482043,
+      "output_tokens": 46070,
+      "total_tokens": 1423450
+    },
+    "QK v1.4.1 (daemon IPC)": {
+      "sessions": 27,
+      "accepted": 27,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 27
+      },
+      "host_states": {
+        "APPLIED": 27
+      },
+      "scope_invalid": 0,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 1378405,
+      "elapsed_s": 1121.39,
+      "input_tokens": 1334990,
+      "cached_input_tokens": 826307,
+      "non_cached_input_tokens": 508683,
+      "output_tokens": 43415,
+      "total_tokens": 1378405
+    }
+  },
+  "paired": {
+    "all_participants_complete": {
+      "pairs": 27,
+      "stats": {
+        "Neon puro": {
+          "sessions": 27,
+          "accepted": 22,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 22,
+            "PROPOSAL_REJECTED": 5
+          },
+          "host_states": {
+            "None": 27
+          },
+          "scope_invalid": 5,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 3779215,
+          "elapsed_s": 1588.05,
+          "input_tokens": 3715380,
+          "cached_input_tokens": 3008470,
+          "non_cached_input_tokens": 706910,
+          "output_tokens": 63835,
+          "total_tokens": 3779215
+        },
+        "QK v1.4 (resident RAM)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1423450,
+          "elapsed_s": 1093.62,
+          "input_tokens": 1377380,
+          "cached_input_tokens": 895337,
+          "non_cached_input_tokens": 482043,
+          "output_tokens": 46070,
+          "total_tokens": 1423450
+        },
+        "QK v1.4.1 (daemon IPC)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1378405,
+          "elapsed_s": 1121.39,
+          "input_tokens": 1334990,
+          "cached_input_tokens": 826307,
+          "non_cached_input_tokens": 508683,
+          "output_tokens": 43415,
+          "total_tokens": 1378405
+        }
+      }
+    },
+    "qk_inference": {
+      "pairs": 27,
+      "stats": {
+        "Neon puro": {
+          "sessions": 27,
+          "accepted": 22,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 22,
+            "PROPOSAL_REJECTED": 5
+          },
+          "host_states": {
+            "None": 27
+          },
+          "scope_invalid": 5,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 3779215,
+          "elapsed_s": 1588.05,
+          "input_tokens": 3715380,
+          "cached_input_tokens": 3008470,
+          "non_cached_input_tokens": 706910,
+          "output_tokens": 63835,
+          "total_tokens": 3779215
+        },
+        "QK v1.4 (resident RAM)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1423450,
+          "elapsed_s": 1093.62,
+          "input_tokens": 1377380,
+          "cached_input_tokens": 895337,
+          "non_cached_input_tokens": 482043,
+          "output_tokens": 46070,
+          "total_tokens": 1423450
+        },
+        "QK v1.4.1 (daemon IPC)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1378405,
+          "elapsed_s": 1121.39,
+          "input_tokens": 1334990,
+          "cached_input_tokens": 826307,
+          "non_cached_input_tokens": 508683,
+          "output_tokens": 43415,
+          "total_tokens": 1378405
+        }
+      }
+    },
+    "qk_approved": {
+      "pairs": 27,
+      "stats": {
+        "Neon puro": {
+          "sessions": 27,
+          "accepted": 22,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 22,
+            "PROPOSAL_REJECTED": 5
+          },
+          "host_states": {
+            "None": 27
+          },
+          "scope_invalid": 5,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 3779215,
+          "elapsed_s": 1588.05,
+          "input_tokens": 3715380,
+          "cached_input_tokens": 3008470,
+          "non_cached_input_tokens": 706910,
+          "output_tokens": 63835,
+          "total_tokens": 3779215
+        },
+        "QK v1.4 (resident RAM)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1423450,
+          "elapsed_s": 1093.62,
+          "input_tokens": 1377380,
+          "cached_input_tokens": 895337,
+          "non_cached_input_tokens": 482043,
+          "output_tokens": 46070,
+          "total_tokens": 1423450
+        },
+        "QK v1.4.1 (daemon IPC)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1378405,
+          "elapsed_s": 1121.39,
+          "input_tokens": 1334990,
+          "cached_input_tokens": 826307,
+          "non_cached_input_tokens": 508683,
+          "output_tokens": 43415,
+          "total_tokens": 1378405
+        }
+      }
+    }
+  },
+  "non_core": {
+    "Neon puro": {
+      "sessions": 27,
+      "accepted": 22,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 22,
+        "PROPOSAL_REJECTED": 5
+      },
+      "host_states": {
+        "None": 27
+      },
+      "scope_invalid": 5,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 3779215,
+      "elapsed_s": 1588.05,
+      "input_tokens": 3715380,
+      "cached_input_tokens": 3008470,
+      "non_cached_input_tokens": 706910,
+      "output_tokens": 63835,
+      "total_tokens": 3779215
+    },
+    "QK v1.4 (resident RAM)": {
+      "sessions": 27,
+      "accepted": 27,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 27
+      },
+      "host_states": {
+        "APPLIED": 27
+      },
+      "scope_invalid": 0,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 1423450,
+      "elapsed_s": 1093.62,
+      "input_tokens": 1377380,
+      "cached_input_tokens": 895337,
+      "non_cached_input_tokens": 482043,
+      "output_tokens": 46070,
+      "total_tokens": 1423450
+    },
+    "QK v1.4.1 (daemon IPC)": {
+      "sessions": 27,
+      "accepted": 27,
+      "examples_passed": 27,
+      "states": {
+        "PASS": 27
+      },
+      "host_states": {
+        "APPLIED": 27
+      },
+      "scope_invalid": 0,
+      "signature_changes": 0,
+      "applied_external_failed": 0,
+      "complete_receipts": 27,
+      "incomplete_receipts": 0,
+      "observed_minimum_tokens": 1378405,
+      "elapsed_s": 1121.39,
+      "input_tokens": 1334990,
+      "cached_input_tokens": 826307,
+      "non_cached_input_tokens": 508683,
+      "output_tokens": 43415,
+      "total_tokens": 1378405
+    }
+  },
+  "by_tier": {
+    "original": {
+      "heading": "Casos originais (9 tarefas)",
+      "task_count": 9,
+      "stats": {
+        "Neon puro": {
+          "sessions": 27,
+          "accepted": 22,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 22,
+            "PROPOSAL_REJECTED": 5
+          },
+          "host_states": {
+            "None": 27
+          },
+          "scope_invalid": 5,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 3779215,
+          "elapsed_s": 1588.05,
+          "input_tokens": 3715380,
+          "cached_input_tokens": 3008470,
+          "non_cached_input_tokens": 706910,
+          "output_tokens": 63835,
+          "total_tokens": 3779215
+        },
+        "QK v1.4 (resident RAM)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1423450,
+          "elapsed_s": 1093.62,
+          "input_tokens": 1377380,
+          "cached_input_tokens": 895337,
+          "non_cached_input_tokens": 482043,
+          "output_tokens": 46070,
+          "total_tokens": 1423450
+        },
+        "QK v1.4.1 (daemon IPC)": {
+          "sessions": 27,
+          "accepted": 27,
+          "examples_passed": 27,
+          "states": {
+            "PASS": 27
+          },
+          "host_states": {
+            "APPLIED": 27
+          },
+          "scope_invalid": 0,
+          "signature_changes": 0,
+          "applied_external_failed": 0,
+          "complete_receipts": 27,
+          "incomplete_receipts": 0,
+          "observed_minimum_tokens": 1378405,
+          "elapsed_s": 1121.39,
+          "input_tokens": 1334990,
+          "cached_input_tokens": 826307,
+          "non_cached_input_tokens": 508683,
+          "output_tokens": 43415,
+          "total_tokens": 1378405
+        }
+      }
+    }
+  },
+  "by_project": {
+    "qproxy": {
+      "Neon puro": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "None": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 521740,
+        "elapsed_s": 208.79,
+        "input_tokens": 514202,
+        "cached_input_tokens": 400536,
+        "non_cached_input_tokens": 113666,
+        "output_tokens": 7538,
+        "total_tokens": 521740
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 187665,
+        "elapsed_s": 151.15,
+        "input_tokens": 182516,
+        "cached_input_tokens": 115888,
+        "non_cached_input_tokens": 66628,
+        "output_tokens": 5149,
+        "total_tokens": 187665
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 187425,
+        "elapsed_s": 141.48,
+        "input_tokens": 182345,
+        "cached_input_tokens": 107823,
+        "non_cached_input_tokens": 74522,
+        "output_tokens": 5080,
+        "total_tokens": 187425
+      }
+    },
+    "qzzarsend": {
+      "Neon puro": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "None": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 472982,
+        "elapsed_s": 273.59,
+        "input_tokens": 458053,
+        "cached_input_tokens": 337127,
+        "non_cached_input_tokens": 120926,
+        "output_tokens": 14929,
+        "total_tokens": 472982
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 263281,
+        "elapsed_s": 244.97,
+        "input_tokens": 246078,
+        "cached_input_tokens": 174004,
+        "non_cached_input_tokens": 72074,
+        "output_tokens": 17203,
+        "total_tokens": 263281
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 219504,
+        "elapsed_s": 216.9,
+        "input_tokens": 204217,
+        "cached_input_tokens": 128294,
+        "non_cached_input_tokens": 75923,
+        "output_tokens": 15287,
+        "total_tokens": 219504
+      }
+    },
+    "autopsexec": {
+      "Neon puro": {
+        "sessions": 15,
+        "accepted": 10,
+        "examples_passed": 15,
+        "states": {
+          "PROPOSAL_REJECTED": 5,
+          "PASS": 10
+        },
+        "host_states": {
+          "None": 15
+        },
+        "scope_invalid": 5,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 15,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 2784493,
+        "elapsed_s": 1105.68,
+        "input_tokens": 2743125,
+        "cached_input_tokens": 2270807,
+        "non_cached_input_tokens": 472318,
+        "output_tokens": 41368,
+        "total_tokens": 2784493
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 15,
+        "accepted": 15,
+        "examples_passed": 15,
+        "states": {
+          "PASS": 15
+        },
+        "host_states": {
+          "APPLIED": 15
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 15,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 972504,
+        "elapsed_s": 697.49,
+        "input_tokens": 948786,
+        "cached_input_tokens": 605445,
+        "non_cached_input_tokens": 343341,
+        "output_tokens": 23718,
+        "total_tokens": 972504
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 15,
+        "accepted": 15,
+        "examples_passed": 15,
+        "states": {
+          "PASS": 15
+        },
+        "host_states": {
+          "APPLIED": 15
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 15,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 971476,
+        "elapsed_s": 763.0,
+        "input_tokens": 948428,
+        "cached_input_tokens": 590190,
+        "non_cached_input_tokens": 358238,
+        "output_tokens": 23048,
+        "total_tokens": 971476
+      }
+    }
+  },
+  "by_task": {
+    "ascii_rule_hosts": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 278473,
+        "elapsed_s": 103.82,
+        "input_tokens": 274934,
+        "cached_input_tokens": 223201,
+        "non_cached_input_tokens": 51733,
+        "output_tokens": 3539,
+        "total_tokens": 278473
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 94699,
+        "elapsed_s": 77.64,
+        "input_tokens": 91723,
+        "cached_input_tokens": 61659,
+        "non_cached_input_tokens": 30064,
+        "output_tokens": 2976,
+        "total_tokens": 94699
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 94318,
+        "elapsed_s": 79.29,
+        "input_tokens": 91514,
+        "cached_input_tokens": 53590,
+        "non_cached_input_tokens": 37924,
+        "output_tokens": 2804,
+        "total_tokens": 94318
+      }
+    },
+    "malformed_header_line": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 243267,
+        "elapsed_s": 104.97,
+        "input_tokens": 239268,
+        "cached_input_tokens": 177335,
+        "non_cached_input_tokens": 61933,
+        "output_tokens": 3999,
+        "total_tokens": 243267
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 92966,
+        "elapsed_s": 73.52,
+        "input_tokens": 90793,
+        "cached_input_tokens": 54229,
+        "non_cached_input_tokens": 36564,
+        "output_tokens": 2173,
+        "total_tokens": 92966
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 93107,
+        "elapsed_s": 62.19,
+        "input_tokens": 90831,
+        "cached_input_tokens": 54233,
+        "non_cached_input_tokens": 36598,
+        "output_tokens": 2276,
+        "total_tokens": 93107
+      }
+    },
+    "quick_reply_malformed_entry": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 218123,
+        "elapsed_s": 97.08,
+        "input_tokens": 214019,
+        "cached_input_tokens": 160366,
+        "non_cached_input_tokens": 53653,
+        "output_tokens": 4104,
+        "total_tokens": 218123
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 97306,
+        "elapsed_s": 67.89,
+        "input_tokens": 94487,
+        "cached_input_tokens": 63804,
+        "non_cached_input_tokens": 30683,
+        "output_tokens": 2819,
+        "total_tokens": 97306
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 97122,
+        "elapsed_s": 75.6,
+        "input_tokens": 94387,
+        "cached_input_tokens": 63472,
+        "non_cached_input_tokens": 30915,
+        "output_tokens": 2735,
+        "total_tokens": 97122
+      }
+    },
+    "view_once_text": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 254859,
+        "elapsed_s": 176.5,
+        "input_tokens": 244034,
+        "cached_input_tokens": 176761,
+        "non_cached_input_tokens": 67273,
+        "output_tokens": 10825,
+        "total_tokens": 254859
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 165975,
+        "elapsed_s": 177.08,
+        "input_tokens": 151591,
+        "cached_input_tokens": 110200,
+        "non_cached_input_tokens": 41391,
+        "output_tokens": 14384,
+        "total_tokens": 165975
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 122382,
+        "elapsed_s": 141.3,
+        "input_tokens": 109830,
+        "cached_input_tokens": 64822,
+        "non_cached_input_tokens": 45008,
+        "output_tokens": 12552,
+        "total_tokens": 122382
+      }
+    },
+    "inf_anchor": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 0,
+        "examples_passed": 3,
+        "states": {
+          "PROPOSAL_REJECTED": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 3,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 699486,
+        "elapsed_s": 279.7,
+        "input_tokens": 690214,
+        "cached_input_tokens": 575798,
+        "non_cached_input_tokens": 114416,
+        "output_tokens": 9272,
+        "total_tokens": 699486
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 134657,
+        "elapsed_s": 130.13,
+        "input_tokens": 131513,
+        "cached_input_tokens": 73347,
+        "non_cached_input_tokens": 58166,
+        "output_tokens": 3144,
+        "total_tokens": 134657
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 134476,
+        "elapsed_s": 155.35,
+        "input_tokens": 131440,
+        "cached_input_tokens": 72929,
+        "non_cached_input_tokens": 58511,
+        "output_tokens": 3036,
+        "total_tokens": 134476
+      }
+    },
+    "literal_quotes": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 1,
+        "examples_passed": 3,
+        "states": {
+          "PROPOSAL_REJECTED": 2,
+          "PASS": 1
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 2,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 637197,
+        "elapsed_s": 224.48,
+        "input_tokens": 630254,
+        "cached_input_tokens": 533165,
+        "non_cached_input_tokens": 97089,
+        "output_tokens": 6943,
+        "total_tokens": 637197
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 131013,
+        "elapsed_s": 134.59,
+        "input_tokens": 129128,
+        "cached_input_tokens": 62760,
+        "non_cached_input_tokens": 66368,
+        "output_tokens": 1885,
+        "total_tokens": 131013
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 131107,
+        "elapsed_s": 130.29,
+        "input_tokens": 129194,
+        "cached_input_tokens": 73316,
+        "non_cached_input_tokens": 55878,
+        "output_tokens": 1913,
+        "total_tokens": 131107
+      }
+    },
+    "retry_schedule": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 679677,
+        "elapsed_s": 259.46,
+        "input_tokens": 666699,
+        "cached_input_tokens": 560349,
+        "non_cached_input_tokens": 106350,
+        "output_tokens": 12978,
+        "total_tokens": 679677
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 145934,
+        "elapsed_s": 116.6,
+        "input_tokens": 140955,
+        "cached_input_tokens": 73291,
+        "non_cached_input_tokens": 67664,
+        "output_tokens": 4979,
+        "total_tokens": 145934
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 145198,
+        "elapsed_s": 114.22,
+        "input_tokens": 140568,
+        "cached_input_tokens": 69531,
+        "non_cached_input_tokens": 71037,
+        "output_tokens": 4630,
+        "total_tokens": 145198
+      }
+    },
+    "dns_empty_labels": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 424687,
+        "elapsed_s": 219.79,
+        "input_tokens": 417204,
+        "cached_input_tokens": 334238,
+        "non_cached_input_tokens": 82966,
+        "output_tokens": 7483,
+        "total_tokens": 424687
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 286716,
+        "elapsed_s": 167.46,
+        "input_tokens": 279028,
+        "cached_input_tokens": 201423,
+        "non_cached_input_tokens": 77605,
+        "output_tokens": 7688,
+        "total_tokens": 286716
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 286375,
+        "elapsed_s": 185.64,
+        "input_tokens": 278837,
+        "cached_input_tokens": 187465,
+        "non_cached_input_tokens": 91372,
+        "output_tokens": 7538,
+        "total_tokens": 286375
+      }
+    },
+    "integer_nonfinite": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 343446,
+        "elapsed_s": 122.25,
+        "input_tokens": 338754,
+        "cached_input_tokens": 267257,
+        "non_cached_input_tokens": 71497,
+        "output_tokens": 4692,
+        "total_tokens": 343446
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 274184,
+        "elapsed_s": 148.72,
+        "input_tokens": 268162,
+        "cached_input_tokens": 194624,
+        "non_cached_input_tokens": 73538,
+        "output_tokens": 6022,
+        "total_tokens": 274184
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 274320,
+        "elapsed_s": 177.5,
+        "input_tokens": 268389,
+        "cached_input_tokens": 186949,
+        "non_cached_input_tokens": 81440,
+        "output_tokens": 5931,
+        "total_tokens": 274320
+      }
+    }
+  },
+  "known_by_project": {
+    "qproxy": {
+      "Neon puro": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "None": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 521740,
+        "elapsed_s": 208.79,
+        "input_tokens": 514202,
+        "cached_input_tokens": 400536,
+        "non_cached_input_tokens": 113666,
+        "output_tokens": 7538,
+        "total_tokens": 521740,
+        "total_cells": 6
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 187665,
+        "elapsed_s": 151.15,
+        "input_tokens": 182516,
+        "cached_input_tokens": 115888,
+        "non_cached_input_tokens": 66628,
+        "output_tokens": 5149,
+        "total_tokens": 187665,
+        "total_cells": 6
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 187425,
+        "elapsed_s": 141.48,
+        "input_tokens": 182345,
+        "cached_input_tokens": 107823,
+        "non_cached_input_tokens": 74522,
+        "output_tokens": 5080,
+        "total_tokens": 187425,
+        "total_cells": 6
+      }
+    },
+    "qzzarsend": {
+      "Neon puro": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "None": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 472982,
+        "elapsed_s": 273.59,
+        "input_tokens": 458053,
+        "cached_input_tokens": 337127,
+        "non_cached_input_tokens": 120926,
+        "output_tokens": 14929,
+        "total_tokens": 472982,
+        "total_cells": 6
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 263281,
+        "elapsed_s": 244.97,
+        "input_tokens": 246078,
+        "cached_input_tokens": 174004,
+        "non_cached_input_tokens": 72074,
+        "output_tokens": 17203,
+        "total_tokens": 263281,
+        "total_cells": 6
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 6,
+        "accepted": 6,
+        "examples_passed": 6,
+        "states": {
+          "PASS": 6
+        },
+        "host_states": {
+          "APPLIED": 6
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 6,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 219504,
+        "elapsed_s": 216.9,
+        "input_tokens": 204217,
+        "cached_input_tokens": 128294,
+        "non_cached_input_tokens": 75923,
+        "output_tokens": 15287,
+        "total_tokens": 219504,
+        "total_cells": 6
+      }
+    },
+    "autopsexec": {
+      "Neon puro": {
+        "sessions": 15,
+        "accepted": 10,
+        "examples_passed": 15,
+        "states": {
+          "PROPOSAL_REJECTED": 5,
+          "PASS": 10
+        },
+        "host_states": {
+          "None": 15
+        },
+        "scope_invalid": 5,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 15,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 2784493,
+        "elapsed_s": 1105.68,
+        "input_tokens": 2743125,
+        "cached_input_tokens": 2270807,
+        "non_cached_input_tokens": 472318,
+        "output_tokens": 41368,
+        "total_tokens": 2784493,
+        "total_cells": 15
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 15,
+        "accepted": 15,
+        "examples_passed": 15,
+        "states": {
+          "PASS": 15
+        },
+        "host_states": {
+          "APPLIED": 15
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 15,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 972504,
+        "elapsed_s": 697.49,
+        "input_tokens": 948786,
+        "cached_input_tokens": 605445,
+        "non_cached_input_tokens": 343341,
+        "output_tokens": 23718,
+        "total_tokens": 972504,
+        "total_cells": 15
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 15,
+        "accepted": 15,
+        "examples_passed": 15,
+        "states": {
+          "PASS": 15
+        },
+        "host_states": {
+          "APPLIED": 15
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 15,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 971476,
+        "elapsed_s": 763.0,
+        "input_tokens": 948428,
+        "cached_input_tokens": 590190,
+        "non_cached_input_tokens": 358238,
+        "output_tokens": 23048,
+        "total_tokens": 971476,
+        "total_cells": 15
+      }
+    }
+  },
+  "known_by_task": {
+    "ascii_rule_hosts": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 278473,
+        "elapsed_s": 103.82,
+        "input_tokens": 274934,
+        "cached_input_tokens": 223201,
+        "non_cached_input_tokens": 51733,
+        "output_tokens": 3539,
+        "total_tokens": 278473,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 94699,
+        "elapsed_s": 77.64,
+        "input_tokens": 91723,
+        "cached_input_tokens": 61659,
+        "non_cached_input_tokens": 30064,
+        "output_tokens": 2976,
+        "total_tokens": 94699,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 94318,
+        "elapsed_s": 79.29,
+        "input_tokens": 91514,
+        "cached_input_tokens": 53590,
+        "non_cached_input_tokens": 37924,
+        "output_tokens": 2804,
+        "total_tokens": 94318,
+        "total_cells": 3
+      }
+    },
+    "malformed_header_line": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 243267,
+        "elapsed_s": 104.97,
+        "input_tokens": 239268,
+        "cached_input_tokens": 177335,
+        "non_cached_input_tokens": 61933,
+        "output_tokens": 3999,
+        "total_tokens": 243267,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 92966,
+        "elapsed_s": 73.52,
+        "input_tokens": 90793,
+        "cached_input_tokens": 54229,
+        "non_cached_input_tokens": 36564,
+        "output_tokens": 2173,
+        "total_tokens": 92966,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 93107,
+        "elapsed_s": 62.19,
+        "input_tokens": 90831,
+        "cached_input_tokens": 54233,
+        "non_cached_input_tokens": 36598,
+        "output_tokens": 2276,
+        "total_tokens": 93107,
+        "total_cells": 3
+      }
+    },
+    "quick_reply_malformed_entry": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 218123,
+        "elapsed_s": 97.08,
+        "input_tokens": 214019,
+        "cached_input_tokens": 160366,
+        "non_cached_input_tokens": 53653,
+        "output_tokens": 4104,
+        "total_tokens": 218123,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 97306,
+        "elapsed_s": 67.89,
+        "input_tokens": 94487,
+        "cached_input_tokens": 63804,
+        "non_cached_input_tokens": 30683,
+        "output_tokens": 2819,
+        "total_tokens": 97306,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 97122,
+        "elapsed_s": 75.6,
+        "input_tokens": 94387,
+        "cached_input_tokens": 63472,
+        "non_cached_input_tokens": 30915,
+        "output_tokens": 2735,
+        "total_tokens": 97122,
+        "total_cells": 3
+      }
+    },
+    "view_once_text": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 254859,
+        "elapsed_s": 176.5,
+        "input_tokens": 244034,
+        "cached_input_tokens": 176761,
+        "non_cached_input_tokens": 67273,
+        "output_tokens": 10825,
+        "total_tokens": 254859,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 165975,
+        "elapsed_s": 177.08,
+        "input_tokens": 151591,
+        "cached_input_tokens": 110200,
+        "non_cached_input_tokens": 41391,
+        "output_tokens": 14384,
+        "total_tokens": 165975,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 122382,
+        "elapsed_s": 141.3,
+        "input_tokens": 109830,
+        "cached_input_tokens": 64822,
+        "non_cached_input_tokens": 45008,
+        "output_tokens": 12552,
+        "total_tokens": 122382,
+        "total_cells": 3
+      }
+    },
+    "inf_anchor": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 0,
+        "examples_passed": 3,
+        "states": {
+          "PROPOSAL_REJECTED": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 3,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 699486,
+        "elapsed_s": 279.7,
+        "input_tokens": 690214,
+        "cached_input_tokens": 575798,
+        "non_cached_input_tokens": 114416,
+        "output_tokens": 9272,
+        "total_tokens": 699486,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 134657,
+        "elapsed_s": 130.13,
+        "input_tokens": 131513,
+        "cached_input_tokens": 73347,
+        "non_cached_input_tokens": 58166,
+        "output_tokens": 3144,
+        "total_tokens": 134657,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 134476,
+        "elapsed_s": 155.35,
+        "input_tokens": 131440,
+        "cached_input_tokens": 72929,
+        "non_cached_input_tokens": 58511,
+        "output_tokens": 3036,
+        "total_tokens": 134476,
+        "total_cells": 3
+      }
+    },
+    "literal_quotes": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 1,
+        "examples_passed": 3,
+        "states": {
+          "PROPOSAL_REJECTED": 2,
+          "PASS": 1
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 2,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 637197,
+        "elapsed_s": 224.48,
+        "input_tokens": 630254,
+        "cached_input_tokens": 533165,
+        "non_cached_input_tokens": 97089,
+        "output_tokens": 6943,
+        "total_tokens": 637197,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 131013,
+        "elapsed_s": 134.59,
+        "input_tokens": 129128,
+        "cached_input_tokens": 62760,
+        "non_cached_input_tokens": 66368,
+        "output_tokens": 1885,
+        "total_tokens": 131013,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 131107,
+        "elapsed_s": 130.29,
+        "input_tokens": 129194,
+        "cached_input_tokens": 73316,
+        "non_cached_input_tokens": 55878,
+        "output_tokens": 1913,
+        "total_tokens": 131107,
+        "total_cells": 3
+      }
+    },
+    "retry_schedule": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 679677,
+        "elapsed_s": 259.46,
+        "input_tokens": 666699,
+        "cached_input_tokens": 560349,
+        "non_cached_input_tokens": 106350,
+        "output_tokens": 12978,
+        "total_tokens": 679677,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 145934,
+        "elapsed_s": 116.6,
+        "input_tokens": 140955,
+        "cached_input_tokens": 73291,
+        "non_cached_input_tokens": 67664,
+        "output_tokens": 4979,
+        "total_tokens": 145934,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 145198,
+        "elapsed_s": 114.22,
+        "input_tokens": 140568,
+        "cached_input_tokens": 69531,
+        "non_cached_input_tokens": 71037,
+        "output_tokens": 4630,
+        "total_tokens": 145198,
+        "total_cells": 3
+      }
+    },
+    "dns_empty_labels": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 424687,
+        "elapsed_s": 219.79,
+        "input_tokens": 417204,
+        "cached_input_tokens": 334238,
+        "non_cached_input_tokens": 82966,
+        "output_tokens": 7483,
+        "total_tokens": 424687,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 286716,
+        "elapsed_s": 167.46,
+        "input_tokens": 279028,
+        "cached_input_tokens": 201423,
+        "non_cached_input_tokens": 77605,
+        "output_tokens": 7688,
+        "total_tokens": 286716,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 286375,
+        "elapsed_s": 185.64,
+        "input_tokens": 278837,
+        "cached_input_tokens": 187465,
+        "non_cached_input_tokens": 91372,
+        "output_tokens": 7538,
+        "total_tokens": 286375,
+        "total_cells": 3
+      }
+    },
+    "integer_nonfinite": {
+      "Neon puro": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "None": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 343446,
+        "elapsed_s": 122.25,
+        "input_tokens": 338754,
+        "cached_input_tokens": 267257,
+        "non_cached_input_tokens": 71497,
+        "output_tokens": 4692,
+        "total_tokens": 343446,
+        "total_cells": 3
+      },
+      "QK v1.4 (resident RAM)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 274184,
+        "elapsed_s": 148.72,
+        "input_tokens": 268162,
+        "cached_input_tokens": 194624,
+        "non_cached_input_tokens": 73538,
+        "output_tokens": 6022,
+        "total_tokens": 274184,
+        "total_cells": 3
+      },
+      "QK v1.4.1 (daemon IPC)": {
+        "sessions": 3,
+        "accepted": 3,
+        "examples_passed": 3,
+        "states": {
+          "PASS": 3
+        },
+        "host_states": {
+          "APPLIED": 3
+        },
+        "scope_invalid": 0,
+        "signature_changes": 0,
+        "applied_external_failed": 0,
+        "complete_receipts": 3,
+        "incomplete_receipts": 0,
+        "observed_minimum_tokens": 274320,
+        "elapsed_s": 177.5,
+        "input_tokens": 268389,
+        "cached_input_tokens": 186949,
+        "non_cached_input_tokens": 81440,
+        "output_tokens": 5931,
+        "total_tokens": 274320,
+        "total_cells": 3
+      }
+    }
+  },
+  "repairs": {
+    "Neon puro": {
+      "policy": "zero correções automáticas",
+      "triggered_cells": 0,
+      "repair_attempts": 0,
+      "rescued_cells": 0,
+      "rescue_rate_pct": null,
+      "usage_complete": true,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_hit_pct": null,
+      "non_cached_input_tokens": 0,
+      "output_tokens": 0
+    },
+    "QK v1.4 (resident RAM)": {
+      "policy": "até 1 reparo condicional em cache",
+      "triggered_cells": 7,
+      "repair_attempts": 7,
+      "rescued_cells": 7,
+      "rescue_rate_pct": 100.0,
+      "usage_complete": true,
+      "input_tokens": 326467,
+      "cached_input_tokens": 287155,
+      "cache_hit_pct": 87.96,
+      "non_cached_input_tokens": 39312,
+      "output_tokens": 9439
+    },
+    "QK v1.4.1 (daemon IPC)": {
+      "policy": "até 1 reparo condicional em cache",
+      "triggered_cells": 6,
+      "repair_attempts": 6,
+      "rescued_cells": 6,
+      "rescue_rate_pct": 100.0,
+      "usage_complete": true,
+      "input_tokens": 283334,
+      "cached_input_tokens": 236365,
+      "cache_hit_pct": 83.42,
+      "non_cached_input_tokens": 46969,
+      "output_tokens": 6159
+    }
+  },
+  "cache_counter_missing_in_some_cells": false
+}

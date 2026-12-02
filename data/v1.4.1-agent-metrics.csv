@@ -1,0 +1,7 @@
+campaign,arm,attempts,first_approval,first_approval_status,final_approval,external_examples_passed,final_scope_invalid,input,cached_input,uncached_input,output,total_tokens,summed_session_seconds,equivalent_cost,reference_cost
+neon-v7,standalone,27,22,reported,22,27,5,3715380,3008470,706910,63835,3779215,1588.05,1714367.50,1518437.00
+neon-v7,v1.4,27,20,inferred_from_rescues,27,27,0,1377380,895337,482043,46070,1423450,1093.62,890157.25,940136.70
+neon-v7,v1.4.1,27,21,inferred_from_rescues,27,27,0,1334990,826307,508683,43415,1378405,1121.39,888919.75,938633.70
+codex-tier2-r1,standalone,12,7,reported,7,,4,2334438,2074624,259814,12510,2346948,632.8375597299455,828510.00,567356.40
+codex-tier2-r1,v1.4,12,5,reported,6,,0,729688,414848,314840,5893,735581,774.4249366550212,442124.00,403468.80
+codex-tier2-r1,v1.4.1,12,6,reported,8,,0,750719,439040,311679,6290,757009,867.4072033330303,446599.00,405903.00

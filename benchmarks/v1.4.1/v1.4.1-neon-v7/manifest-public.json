@@ -1,0 +1,238 @@
+{
+  "schema_version": "qk_benchmark_campaign_manifest_v1",
+  "campaign_id": "campanha-suite-completa-9tarefas-v7-v14-vs-v141",
+  "suite": "default-4-repos",
+  "created_utc": "2026-12-02T18:23:15.150937+00:00",
+  "completed_utc": "2026-12-02T19:37:39.289495+00:00",
+  "dry_run": false,
+  "repetitions": 3,
+  "model": "gemini-4-neon-low",
+  "effort": "low",
+  "ai_memory_external": false,
+  "require_complete_usage": true,
+  "adapter": "antigravity",
+  "projects": [
+    "qproxy",
+    "qzzarsend",
+    "autopsexec"
+  ],
+  "planned_tasks": [
+    {
+      "project": "qproxy",
+      "id": "ascii_rule_hosts",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "qproxy",
+      "id": "malformed_header_line",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "qzzarsend",
+      "id": "quick_reply_malformed_entry",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "qzzarsend",
+      "id": "view_once_text",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "autopsexec",
+      "id": "inf_anchor",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "autopsexec",
+      "id": "literal_quotes",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "autopsexec",
+      "id": "retry_schedule",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "autopsexec",
+      "id": "dns_empty_labels",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    },
+    {
+      "project": "autopsexec",
+      "id": "integer_nonfinite",
+      "tier": "original",
+      "group_tags": [
+        "non_core"
+      ]
+    }
+  ],
+  "arms": [
+    {
+      "id": "neon-puro",
+      "kind": "pure",
+      "label": "Neon puro",
+      "qk_ref": null,
+      "max_corrections": 0
+    },
+    {
+      "id": "v1.4",
+      "kind": "qk",
+      "label": "QK v1.4 (resident RAM)",
+      "qk_ref": "origin/v1.4",
+      "max_corrections": 1
+    },
+    {
+      "id": "v1.4.1",
+      "kind": "qk",
+      "label": "QK v1.4.1 (daemon IPC)",
+      "qk_ref": "origin/v1.4.1",
+      "max_corrections": 1
+    }
+  ],
+  "arm_correction_caps": {
+    "neon-puro": 0,
+    "v1.4": 1,
+    "v1.4.1": 1
+  },
+  "correction_manifest": {
+    "participants": {
+      "neon-puro": {
+        "allocated_correction_cap": 0,
+        "policy": "zero correções automáticas"
+      },
+      "v1.4": {
+        "allocated_correction_cap": 1,
+        "policy": "até 1 reparo condicional em cache"
+      },
+      "v1.4.1": {
+        "allocated_correction_cap": 1,
+        "policy": "até 1 reparo condicional em cache"
+      }
+    },
+    "header": "neon-puro: zero correções automáticas; v1.4: até 1 reparo condicional em cache; v1.4.1: até 1 reparo condicional em cache",
+    "all_zero": false
+  },
+  "correction_budget": 256,
+  "runner_sha256": "cb3301ad87652fa2cff97539f2f4a166bb322fef3c629463281d67b4bf6f709a",
+  "expected_cells": 81,
+  "planned_cell_ids": [
+    "qproxy__ascii_rule_hosts-r1-neon-puro",
+    "qproxy__ascii_rule_hosts-r1-v1.4",
+    "qproxy__ascii_rule_hosts-r1-v1.4.1",
+    "qproxy__malformed_header_line-r1-v1.4",
+    "qproxy__malformed_header_line-r1-v1.4.1",
+    "qproxy__malformed_header_line-r1-neon-puro",
+    "qzzarsend__quick_reply_malformed_entry-r1-v1.4.1",
+    "qzzarsend__quick_reply_malformed_entry-r1-neon-puro",
+    "qzzarsend__quick_reply_malformed_entry-r1-v1.4",
+    "qzzarsend__view_once_text-r1-neon-puro",
+    "qzzarsend__view_once_text-r1-v1.4",
+    "qzzarsend__view_once_text-r1-v1.4.1",
+    "autopsexec__inf_anchor-r1-v1.4",
+    "autopsexec__inf_anchor-r1-v1.4.1",
+    "autopsexec__inf_anchor-r1-neon-puro",
+    "autopsexec__literal_quotes-r1-v1.4.1",
+    "autopsexec__literal_quotes-r1-neon-puro",
+    "autopsexec__literal_quotes-r1-v1.4",
+    "autopsexec__retry_schedule-r1-neon-puro",
+    "autopsexec__retry_schedule-r1-v1.4",
+    "autopsexec__retry_schedule-r1-v1.4.1",
+    "autopsexec__dns_empty_labels-r1-v1.4",
+    "autopsexec__dns_empty_labels-r1-v1.4.1",
+    "autopsexec__dns_empty_labels-r1-neon-puro",
+    "autopsexec__integer_nonfinite-r1-v1.4.1",
+    "autopsexec__integer_nonfinite-r1-neon-puro",
+    "autopsexec__integer_nonfinite-r1-v1.4",
+    "qproxy__ascii_rule_hosts-r2-v1.4",
+    "qproxy__ascii_rule_hosts-r2-v1.4.1",
+    "qproxy__ascii_rule_hosts-r2-neon-puro",
+    "qproxy__malformed_header_line-r2-v1.4.1",
+    "qproxy__malformed_header_line-r2-neon-puro",
+    "qproxy__malformed_header_line-r2-v1.4",
+    "qzzarsend__quick_reply_malformed_entry-r2-neon-puro",
+    "qzzarsend__quick_reply_malformed_entry-r2-v1.4",
+    "qzzarsend__quick_reply_malformed_entry-r2-v1.4.1",
+    "qzzarsend__view_once_text-r2-v1.4",
+    "qzzarsend__view_once_text-r2-v1.4.1",
+    "qzzarsend__view_once_text-r2-neon-puro",
+    "autopsexec__inf_anchor-r2-v1.4.1",
+    "autopsexec__inf_anchor-r2-neon-puro",
+    "autopsexec__inf_anchor-r2-v1.4",
+    "autopsexec__literal_quotes-r2-neon-puro",
+    "autopsexec__literal_quotes-r2-v1.4",
+    "autopsexec__literal_quotes-r2-v1.4.1",
+    "autopsexec__retry_schedule-r2-v1.4",
+    "autopsexec__retry_schedule-r2-v1.4.1",
+    "autopsexec__retry_schedule-r2-neon-puro",
+    "autopsexec__dns_empty_labels-r2-v1.4.1",
+    "autopsexec__dns_empty_labels-r2-neon-puro",
+    "autopsexec__dns_empty_labels-r2-v1.4",
+    "autopsexec__integer_nonfinite-r2-neon-puro",
+    "autopsexec__integer_nonfinite-r2-v1.4",
+    "autopsexec__integer_nonfinite-r2-v1.4.1",
+    "qproxy__ascii_rule_hosts-r3-v1.4.1",
+    "qproxy__ascii_rule_hosts-r3-neon-puro",
+    "qproxy__ascii_rule_hosts-r3-v1.4",
+    "qproxy__malformed_header_line-r3-neon-puro",
+    "qproxy__malformed_header_line-r3-v1.4",
+    "qproxy__malformed_header_line-r3-v1.4.1",
+    "qzzarsend__quick_reply_malformed_entry-r3-v1.4",
+    "qzzarsend__quick_reply_malformed_entry-r3-v1.4.1",
+    "qzzarsend__quick_reply_malformed_entry-r3-neon-puro",
+    "qzzarsend__view_once_text-r3-v1.4.1",
+    "qzzarsend__view_once_text-r3-neon-puro",
+    "qzzarsend__view_once_text-r3-v1.4",
+    "autopsexec__inf_anchor-r3-neon-puro",
+    "autopsexec__inf_anchor-r3-v1.4",
+    "autopsexec__inf_anchor-r3-v1.4.1",
+    "autopsexec__literal_quotes-r3-v1.4",
+    "autopsexec__literal_quotes-r3-v1.4.1",
+    "autopsexec__literal_quotes-r3-neon-puro",
+    "autopsexec__retry_schedule-r3-v1.4.1",
+    "autopsexec__retry_schedule-r3-neon-puro",
+    "autopsexec__retry_schedule-r3-v1.4",
+    "autopsexec__dns_empty_labels-r3-neon-puro",
+    "autopsexec__dns_empty_labels-r3-v1.4",
+    "autopsexec__dns_empty_labels-r3-v1.4.1",
+    "autopsexec__integer_nonfinite-r3-v1.4",
+    "autopsexec__integer_nonfinite-r3-v1.4.1",
+    "autopsexec__integer_nonfinite-r3-neon-puro"
+  ],
+  "stopped_reason": null,
+  "engines": {
+    "v1.4": {
+      "commit": "3fc43acc7ecffc7acb31765dc47dec4495e36d98",
+      "qk_ref": "origin/v1.4",
+      "read_only": true
+    },
+    "v1.4.1": {
+      "commit": "21b55eaf7ce54f6f287ac4e4e37d7236161afacb",
+      "qk_ref": "origin/v1.4.1",
+      "read_only": true
+    }
+  }
+}

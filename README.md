@@ -6,9 +6,9 @@
 
 Public benchmark evidence · Research preview · Proprietary engine
 
-[Results](#results) · [Methodology](METHODOLOGY.md) · [Data](data/) · [Original Tier 2 records](benchmarks/tier2/INDEX.md) · [Limitations](LIMITATIONS.md) · [Português](README.pt-BR.md)
+[Latest v1.4.1](benchmarks/v1.4.1/README.md) · [Results](#results) · [Methodology](METHODOLOGY.md) · [Data](data/) · [Original Tier 2 records](benchmarks/tier2/INDEX.md) · [Limitations](LIMITATIONS.md) · [Português](README.pt-BR.md)
 
-![Reported Tier 2 token consumption and valid approvals](assets/tier2-results.svg)
+![QK v1.4.1 agent campaign results](assets/v1.4.1-agent-results.svg)
 
 </div>
 
@@ -17,6 +17,27 @@ Public benchmark evidence · Research preview · Proprietary engine
 Qzzar-Knowledge is an independent research and engineering project that supplies AI coding agents with repository-aware context, persistent knowledge and implementation controls. Its hypothesis is that structural context and deterministic verification can reduce redundant model processing while preserving or improving task outcomes.
 
 The model generates proposals; external mechanisms provide context and verify supported constraints. This repository publishes experimental evidence, **not the proprietary QK engine**.
+
+## Latest release — v1.4.1
+
+Two new agent campaigns (117 attempts across three arms) and a separate offline runtime gate. See the [complete visual report](benchmarks/v1.4.1/README.md) and [Portuguese version](benchmarks/v1.4.1/README.pt-BR.md).
+
+| Metric | Neon v7 | Codex Tier 2 r1 |
+|---|---:|---:|
+| Standalone → QK final approvals | 22/27 → 27/27 | 7/12 → 8/12 |
+| Total tokens | −63.53% | −67.74% |
+| Uncached input | −28.04% | +19.96% |
+| Weighted token cost (1/.25/4) | −48.15% | −46.10% |
+| Summed session time | −29.39% | +37.07% |
+| Final scope violations | 5 → 0 | 4 → 0 |
+
+![Efficiency trade-offs](assets/v1.4.1-tradeoffs.svg)
+
+Neon external examples passed 27/27 in all arms. The QK arms could repair while standalone had no automatic repair. Codex first-pass approvals were 6/12 with QK and 7/12 standalone; the new sample has one repetition per task. These are aggregate author-reported results, not independent validation.
+
+![Offline local runtime](assets/v1.4.1-runtime.svg)
+
+Local warm IPC vs cold SQLite ranges from 21.8× to 189.9× on the three measured projects. These are operation-specific microbenchmarks, not end-to-end agent speedups. Warm medians use three samples; cold/overlay use one. Full details, including first-call latency and evidence limitations, are in the [v1.4.1 report](benchmarks/v1.4.1/README.md).
 
 ## Results
 
@@ -28,9 +49,11 @@ Internal, author-reported experiments. These results have not been independently
 | Neon / Python (v1.0.0) | 21/27 | **27/27** | 35.16% |
 | Multilingual Tier 1 (v1.2 / v1.3) | 35/36 | **36/36** | 78.68% |
 | Multilingual Tier 2 (v1.3.2) | 23/36 | 23/36 | **78.78%** |
-| Tier 2 pooled, three campaigns | 65/108 | 74/108 | Not reported |
+| Tier 2 pooled, three historical campaigns | 65/108 | 74/108 | Not reported |
+| Neon v7 (v1.4.1) | 22/27 | 27/27 | 63.53% |
+| Codex Tier 2 r1 (v1.4.1) | 7/12 | 8/12 | 67.74% |
 
-Tier 1 refers to targeted edits; Tier 2 refers to open-ended symptoms without a file hint. Reported public third-party repositories: Werkzeug (Python), ai-memory (Rust) and Traccar (Java). The pooled row includes the latest Tier 2 campaign; it is not additional independent evidence.
+Tier 1 refers to targeted edits; Tier 2 refers to open-ended symptoms without a file hint. Reported public third-party repositories: Werkzeug (Python), ai-memory (Rust) and Traccar (Java). The pooled row includes v1.3.2, but not the new v1.4.1 r1 sample; it is not additional independent evidence.
 
 ### v1.3.2 — Open-ended tasks (53847b98)
 
@@ -55,6 +78,9 @@ An earlier separate 384-attempt study (16 tasks × eight repetitions × three ar
 | Artifact | Purpose |
 |---|---|
 | [Campaign summary](data/campaign-summary.csv) | Reported release comparisons |
+| [v1.4.1 agent metrics](data/v1.4.1-agent-metrics.csv) | Six arms with token categories, approvals and weighted costs |
+| [v1.4.1 offline measurements](data/v1.4.1-offline.csv) | Local runtime timings and parity |
+| [v1.4.1 source reports](benchmarks/v1.4.1/README.md) | Two new campaigns, source inventory and scope |
 | [Tier 2 token totals](data/tier2-v1.3.2.csv) | Exact aggregate counts |
 | [Tier 2 project results](data/tier2-projects.csv) | Heterogeneous outcomes by repository |
 | [Historical patch campaign](data/historical-c4.38.1-patch.csv) | Earlier results, including failures |
